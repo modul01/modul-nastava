@@ -1,0 +1,65 @@
+{
+  "id": "TRIG-SV-L06",
+  "oznaka": "4.3.6",
+  "cjelina": "4.3",
+  "naziv": "Složi cijeli izraz",
+  "podnaslov": "Prvo svaki faktor, zatim račun.",
+  "redoslijed": 6,
+  "status": "uvezeno_za_provjeru",
+  "objava": "provjeriti",
+  "uvod": "lekcije/TRIG-SV-L06/uvod.tex",
+  "teorija": "lekcije/TRIG-SV-L06/teorija.tex",
+  "podsjetnik": "lekcije/TRIG-SV-L06/podsjetnik.tex",
+  "vizualizacija": "quadrant",
+  "primjer": {
+    "naziv": "Dva faktora s različitim predznacima",
+    "zadatak": "lekcije/TRIG-SV-L06/primjer-zadatak.tex",
+    "rjesenje": "lekcije/TRIG-SV-L06/primjer-rjesenje.tex"
+  },
+  "pitanja": [
+    {
+      "id": "e1",
+      "pitanje": "lekcije/TRIG-SV-L06/pitanja/e1/pitanje.tex",
+      "formula": "lekcije/TRIG-SV-L06/pitanja/e1/formula.tex",
+      "vrsta": "choice",
+      "tocan_indeks": 0,
+      "brojcana_vrijednost": null,
+      "opcije": [
+        "lekcije/TRIG-SV-L06/pitanja/e1/opcija-01.tex",
+        "lekcije/TRIG-SV-L06/pitanja/e1/opcija-02.tex",
+        "lekcije/TRIG-SV-L06/pitanja/e1/opcija-03.tex"
+      ],
+      "pomoc": "lekcije/TRIG-SV-L06/pitanja/e1/pomoc.tex",
+      "tocno": "lekcije/TRIG-SV-L06/pitanja/e1/tocno.tex",
+      "netocno": "lekcije/TRIG-SV-L06/pitanja/e1/netocno.tex"
+    },
+    {
+      "id": "e2",
+      "pitanje": "lekcije/TRIG-SV-L06/pitanja/e2/pitanje.tex",
+      "formula": "lekcije/TRIG-SV-L06/pitanja/e2/formula.tex",
+      "vrsta": "choice",
+      "tocan_indeks": 1,
+      "brojcana_vrijednost": null,
+      "opcije": [
+        "lekcije/TRIG-SV-L06/pitanja/e2/opcija-01.tex",
+        "lekcije/TRIG-SV-L06/pitanja/e2/opcija-02.tex",
+        "lekcije/TRIG-SV-L06/pitanja/e2/opcija-03.tex"
+      ],
+      "pomoc": "lekcije/TRIG-SV-L06/pitanja/e2/pomoc.tex",
+      "tocno": "lekcije/TRIG-SV-L06/pitanja/e2/tocno.tex",
+      "netocno": "lekcije/TRIG-SV-L06/pitanja/e2/netocno.tex"
+    },
+    {
+      "id": "e3",
+      "pitanje": "lekcije/TRIG-SV-L06/pitanja/e3/pitanje.tex",
+      "formula": "lekcije/TRIG-SV-L06/pitanja/e3/formula.tex",
+      "vrsta": "number",
+      "tocan_indeks": null,
+      "brojcana_vrijednost": -0.75,
+      "opcije": [],
+      "pomoc": "lekcije/TRIG-SV-L06/pitanja/e3/pomoc.tex",
+      "tocno": "lekcije/TRIG-SV-L06/pitanja/e3/tocno.tex",
+      "netocno": "lekcije/TRIG-SV-L06/pitanja/e3/netocno.tex"
+    }
+  ]
+}

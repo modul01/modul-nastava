@@ -1,0 +1,65 @@
+{
+  "id": "TRIG-SV-L03",
+  "oznaka": "4.3.3",
+  "cjelina": "4.3",
+  "naziv": "Temeljni period",
+  "podnaslov": "Nakon kojeg se pomaka cijeli graf ponavlja?",
+  "redoslijed": 3,
+  "status": "uvezeno_za_provjeru",
+  "objava": "provjeriti",
+  "uvod": "lekcije/TRIG-SV-L03/uvod.tex",
+  "teorija": "lekcije/TRIG-SV-L03/teorija.tex",
+  "podsjetnik": "lekcije/TRIG-SV-L03/podsjetnik.tex",
+  "vizualizacija": "period",
+  "primjer": {
+    "naziv": "Amplituda ne određuje period",
+    "zadatak": "lekcije/TRIG-SV-L03/primjer-zadatak.tex",
+    "rjesenje": "lekcije/TRIG-SV-L03/primjer-rjesenje.tex"
+  },
+  "pitanja": [
+    {
+      "id": "r1",
+      "pitanje": "lekcije/TRIG-SV-L03/pitanja/r1/pitanje.tex",
+      "formula": "lekcije/TRIG-SV-L03/pitanja/r1/formula.tex",
+      "vrsta": "choice",
+      "tocan_indeks": 1,
+      "brojcana_vrijednost": null,
+      "opcije": [
+        "lekcije/TRIG-SV-L03/pitanja/r1/opcija-01.tex",
+        "lekcije/TRIG-SV-L03/pitanja/r1/opcija-02.tex",
+        "lekcije/TRIG-SV-L03/pitanja/r1/opcija-03.tex"
+      ],
+      "pomoc": "lekcije/TRIG-SV-L03/pitanja/r1/pomoc.tex",
+      "tocno": "lekcije/TRIG-SV-L03/pitanja/r1/tocno.tex",
+      "netocno": "lekcije/TRIG-SV-L03/pitanja/r1/netocno.tex"
+    },
+    {
+      "id": "r2",
+      "pitanje": "lekcije/TRIG-SV-L03/pitanja/r2/pitanje.tex",
+      "formula": "lekcije/TRIG-SV-L03/pitanja/r2/formula.tex",
+      "vrsta": "number",
+      "tocan_indeks": null,
+      "brojcana_vrijednost": 2.0943951023931953,
+      "opcije": [],
+      "pomoc": "lekcije/TRIG-SV-L03/pitanja/r2/pomoc.tex",
+      "tocno": "lekcije/TRIG-SV-L03/pitanja/r2/tocno.tex",
+      "netocno": "lekcije/TRIG-SV-L03/pitanja/r2/netocno.tex"
+    },
+    {
+      "id": "r3",
+      "pitanje": "lekcije/TRIG-SV-L03/pitanja/r3/pitanje.tex",
+      "formula": "lekcije/TRIG-SV-L03/pitanja/r3/formula.tex",
+      "vrsta": "choice",
+      "tocan_indeks": 1,
+      "brojcana_vrijednost": null,
+      "opcije": [
+        "lekcije/TRIG-SV-L03/pitanja/r3/opcija-01.tex",
+        "lekcije/TRIG-SV-L03/pitanja/r3/opcija-02.tex",
+        "lekcije/TRIG-SV-L03/pitanja/r3/opcija-03.tex"
+      ],
+      "pomoc": "lekcije/TRIG-SV-L03/pitanja/r3/pomoc.tex",
+      "tocno": "lekcije/TRIG-SV-L03/pitanja/r3/tocno.tex",
+      "netocno": "lekcije/TRIG-SV-L03/pitanja/r3/netocno.tex"
+    }
+  ]
+}

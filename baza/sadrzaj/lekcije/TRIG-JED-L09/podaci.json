@@ -1,0 +1,15 @@
+{
+  "id": "TRIG-JED-L09",
+  "oznaka": "4.5.9",
+  "cjelina": "4.5",
+  "naziv": "Svođenje na kvadratnu – primjena identiteta",
+  "redoslijed": 9,
+  "status": "stariji_prototip",
+  "objava": "provjeriti",
+  "uvod": "lekcije/TRIG-JED-L09/uvod.tex",
+  "teorija": null,
+  "podsjetnik": null,
+  "vizualizacija": null,
+  "primjer": null,
+  "pitanja": []
+}

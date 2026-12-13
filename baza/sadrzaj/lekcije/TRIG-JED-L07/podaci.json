@@ -1,0 +1,15 @@
+{
+  "id": "TRIG-JED-L07",
+  "oznaka": "4.5.7",
+  "cjelina": "4.5",
+  "naziv": "Svođenje na kvadratnu – sinus i kosinus",
+  "redoslijed": 7,
+  "status": "stariji_prototip",
+  "objava": "provjeriti",
+  "uvod": "lekcije/TRIG-JED-L07/uvod.tex",
+  "teorija": null,
+  "podsjetnik": null,
+  "vizualizacija": null,
+  "primjer": null,
+  "pitanja": []
+}

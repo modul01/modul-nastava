@@ -1,0 +1,393 @@
+// MODUL — matematička baza, nacrt 01 (13.12.2026.)
+// Polazište: korisnički DBML model za maturu + pregled paketa MODUL V3.
+// Ovo je prijedlog logičkog modela, ne produkcijska SQL migracija.
+// PK = primarni ključ; FK = strani ključ; unique = jedinstvena vrijednost.
+// Sadržaj i metapodaci imaju jedan izvor: privatni Git repozitorij.
+// Baza je sinkronizirani katalog objavljene revizije. Administracija mijenja Git
+// kroz zaštićeni poslužiteljski servis; učenici ne dobivaju Git pristup.
+// Svi matematički zapisi za prikaz čuvaju se u .tex datotekama.
+// JSON konfiguracije sadrže samo strojno čitljive parametre, ne zamjenske formule za prikaz.
+
+Table Podrucja {
+  podrucje_id int [pk, increment]
+  naziv varchar(150) [not null, unique]
+}
+
+Table Potpodrucja {
+  potpodrucje_id int [pk, increment]
+  podrucje_id int [not null, ref: > Podrucja.podrucje_id]
+  naziv varchar(150) [not null]
+  indexes {
+    (podrucje_id, naziv) [unique]
+  }
+}
+
+Table Cjeline {
+  cjelina_id int [pk, increment]
+  potpodrucje_id int [not null, ref: > Potpodrucja.potpodrucje_id]
+  oznaka varchar(40) [not null, unique]
+  naziv varchar(200) [not null]
+  redoslijed int [not null]
+}
+
+Table Lekcije {
+  lekcija_id int [pk, increment]
+  cjelina_id int [not null, ref: > Cjeline.cjelina_id]
+  nadlekcija_id int [ref: > Lekcije.lekcija_id, note: 'Opcionalna hijerarhija. Zabraniti cikluse; nadlekcija mora biti u istoj cjelini.']
+  oznaka varchar(40) [not null, unique]
+  naziv varchar(200) [not null]
+  redoslijed int [not null]
+  status varchar(20) [not null, note: 'nacrt / provjereno / objavljeno / arhivirano']
+}
+
+Table Programi {
+  program_id int [pk, increment]
+  naziv varchar(150) [not null, unique]
+}
+
+Table ProgramiRazredi {
+  program_razred_id int [pk, increment]
+  program_id int [not null, ref: > Programi.program_id]
+  razred int [not null]
+  indexes {
+    (program_id, razred) [unique]
+  }
+}
+
+Table LekcijeProgrami {
+  lekcija_id int [not null, ref: > Lekcije.lekcija_id]
+  program_razred_id int [not null, ref: > ProgramiRazredi.program_razred_id]
+  indexes {
+    (lekcija_id, program_razred_id) [pk]
+  }
+}
+
+Table Ishodi {
+  ishod_id int [pk, increment]
+  potpodrucje_id int [not null, ref: > Potpodrucja.potpodrucje_id]
+  mat_sifra varchar(80) [not null]
+  opis text [not null]
+  razina varchar(80)
+  verzija_kurikuluma varchar(80) [not null]
+  indexes {
+    (mat_sifra, verzija_kurikuluma) [unique]
+  }
+}
+
+Table IshodiProgrami {
+  ishod_id int [not null, ref: > Ishodi.ishod_id]
+  program_razred_id int [not null, ref: > ProgramiRazredi.program_razred_id]
+  indexes {
+    (ishod_id, program_razred_id) [pk]
+  }
+}
+
+Table LekcijeIshodi {
+  lekcija_id int [not null, ref: > Lekcije.lekcija_id]
+  ishod_id int [not null, ref: > Ishodi.ishod_id]
+  indexes {
+    (lekcija_id, ishod_id) [pk]
+  }
+}
+
+Table PreduvjetiLekcija {
+  lekcija_id int [not null, ref: > Lekcije.lekcija_id]
+  preduvjet_id int [not null, ref: > Lekcije.lekcija_id]
+  indexes {
+    (lekcija_id, preduvjet_id) [pk]
+  }
+  Note: 'Provjera u aplikaciji: lekcija ne može biti vlastiti preduvjet; bez ciklusa.'
+}
+
+// Centralni katalog .tex fragmenata. Putanje su relativne prema korijenu repozitorija.
+// Ne dupliciramo tekst .tex datoteke u ručno uređivano SQL polje.
+Table Sadrzaji {
+  sadrzaj_id int [pk, increment]
+  tex_putanja varchar(500) [not null, unique]
+  sha256 char(64) [note: 'Kontrolni sažetak pri izgradnji objave']
+}
+
+Table BlokoviLekcija {
+  blok_id int [pk, increment]
+  lekcija_id int [not null, ref: > Lekcije.lekcija_id]
+  sadrzaj_id int [not null, ref: > Sadrzaji.sadrzaj_id]
+  vrsta varchar(30) [not null, note: 'teorija, definicija, formula, dokaz, podsjetnik, vizualizacija']
+  redoslijed int [not null]
+  indexes {
+    (lekcija_id, redoslijed) [unique]
+  }
+}
+
+Table Zadaci {
+  zadatak_id int [pk, increment]
+  oznaka varchar(60) [not null, unique, note: 'Trajna oznaka neovisna o broju u lekciji']
+  naslov varchar(250)
+  sadrzaj_id int [ref: > Sadrzaji.sadrzaj_id, note: 'Zajednički tekst za sve podzadatke, ako postoji']
+  napomena_sadrzaj_id int [ref: > Sadrzaji.sadrzaj_id]
+  status varchar(20) [not null]
+  pristup varchar(20) [not null, default: 'besplatno']
+}
+
+Table Tezine {
+  tezina_id int [pk, increment]
+  naziv varchar(80) [not null, unique]
+  redoslijed int [not null, unique]
+}
+
+Table Podzadaci {
+  podzadatak_id int [pk, increment]
+  zadatak_id int [not null, ref: > Zadaci.zadatak_id]
+  oznaka varchar(20) [not null]
+  redoslijed int [not null]
+  sadrzaj_id int [not null, ref: > Sadrzaji.sadrzaj_id]
+  uvjeti_sadrzaj_id int [ref: > Sadrzaji.sadrzaj_id, note: 'Autorski zapis početnih uvjeta; ne prikazivati učeniku prije rješavanja ako je dio rješenja']
+  napomena_sadrzaj_id int [ref: > Sadrzaji.sadrzaj_id]
+  tezina_id int [ref: > Tezine.tezina_id]
+  vrsta_odgovora varchar(30) [not null, note: 'slobodan, broj, izraz, skup, izbor_jedan, izbor_vise, dokaz, graf']
+  povratna_tocno_id int [ref: > Sadrzaji.sadrzaj_id]
+  povratna_netocno_id int [ref: > Sadrzaji.sadrzaj_id]
+  indexes {
+    (zadatak_id, oznaka) [unique]
+    (zadatak_id, redoslijed) [unique]
+  }
+  Note: 'Zadatak bez a), b), c) dobiva jedan interni podzadatak; tekst ne duplicirati.'
+}
+
+Table TipoviZadataka {
+  tip_id int [pk, increment]
+  oznaka varchar(60) [not null, unique]
+  opis varchar(250)
+}
+
+Table PodzadaciTipovi {
+  podzadatak_id int [not null, ref: > Podzadaci.podzadatak_id]
+  tip_id int [not null, ref: > TipoviZadataka.tip_id]
+  indexes {
+    (podzadatak_id, tip_id) [pk]
+  }
+}
+
+Table PodzadaciLekcije {
+  podzadatak_id int [not null, ref: > Podzadaci.podzadatak_id]
+  lekcija_id int [not null, ref: > Lekcije.lekcija_id]
+  redoslijed int [not null]
+  uloga varchar(30) [not null, note: 'vodeni_primjer, samostalna_vjezba, provjera']
+  indexes {
+    (podzadatak_id, lekcija_id, uloga) [pk]
+    (lekcija_id, uloga, redoslijed) [unique]
+  }
+}
+
+Table PodzadaciIshodi {
+  podzadatak_id int [not null, ref: > Podzadaci.podzadatak_id]
+  ishod_id int [not null, ref: > Ishodi.ishod_id]
+  indexes {
+    (podzadatak_id, ishod_id) [pk]
+  }
+}
+
+Table PodzadaciProgrami {
+  podzadatak_id int [not null, ref: > Podzadaci.podzadatak_id]
+  program_razred_id int [not null, ref: > ProgramiRazredi.program_razred_id]
+  indexes {
+    (podzadatak_id, program_razred_id) [pk]
+  }
+  Note: 'Određuje prikladnost zadatka za program i razred; odvojeno od opće dostupnosti.'
+}
+
+Table MetodeRjesavanja {
+  metoda_id int [pk, increment]
+  naziv varchar(150) [not null, unique]
+  opis_sadrzaj_id int [ref: > Sadrzaji.sadrzaj_id]
+}
+
+Table Rjesenja {
+  rjesenje_id int [pk, increment]
+  podzadatak_id int [not null, ref: > Podzadaci.podzadatak_id]
+  metoda_id int [ref: > MetodeRjesavanja.metoda_id]
+  naziv varchar(150)
+  je_glavno bool [not null, default: false]
+  rezultat_sadrzaj_id int [ref: > Sadrzaji.sadrzaj_id]
+  status varchar(20) [not null]
+  pristup varchar(20) [not null, default: 'besplatno']
+  Note: 'Najviše jedno glavno objavljeno rješenje po podzadatku. Uvjet provesti u SQL-u gdje je podržan, inače u transakcijskoj validaciji.'
+}
+
+Table KoraciRjesenja {
+  korak_id int [pk, increment]
+  rjesenje_id int [not null, ref: > Rjesenja.rjesenje_id]
+  redoslijed int [not null]
+  naslov varchar(150)
+  vrsta varchar(30) [not null, note: 'uvjeti, objasnjenje, racun, supstitucija, provjera, zakljucak']
+  podsjetnik_sadrzaj_id int [ref: > Sadrzaji.sadrzaj_id, note: 'Doprinos kumulativnom podsjetniku odmah na ovom koraku']
+  indexes {
+    (rjesenje_id, redoslijed) [unique]
+  }
+}
+
+Table BlokoviKoraka {
+  blok_koraka_id int [pk, increment]
+  korak_id int [not null, ref: > KoraciRjesenja.korak_id]
+  sadrzaj_id int [not null, ref: > Sadrzaji.sadrzaj_id]
+  vrsta varchar(30) [not null, note: 'racun, zasto, vizualizacija, provjera, upozorenje']
+  redoslijed int [not null]
+  stupac int [not null, default: 1, note: 'Paralelne grane rješenja; na mobitelu se slažu okomito']
+  indexes {
+    (korak_id, redoslijed, stupac) [unique]
+  }
+}
+
+Table ZadaciOpcije {
+  opcija_id int [pk, increment]
+  podzadatak_id int [not null, ref: > Podzadaci.podzadatak_id]
+  oznaka varchar(20) [not null]
+  redoslijed int [not null]
+  sadrzaj_id int [not null, ref: > Sadrzaji.sadrzaj_id, note: 'Može uključivati vizualizaciju']
+  je_tocan bool [not null]
+  objasnjenje_sadrzaj_id int [ref: > Sadrzaji.sadrzaj_id]
+  indexes {
+    (podzadatak_id, oznaka) [unique]
+    (podzadatak_id, redoslijed) [unique]
+  }
+}
+
+Table PravilaOdgovora {
+  pravilo_id int [pk, increment]
+  podzadatak_id int [not null, ref: > Podzadaci.podzadatak_id]
+  prihvatljiv_odgovor_sadrzaj_id int [ref: > Sadrzaji.sadrzaj_id]
+  vrsta_provjere varchar(40) [not null, note: 'rucna, tekst, broj, simbolicka_ekvivalencija, skup_rjesenja']
+  konfiguracija json [note: 'Strojni parametri: tolerancija, domena, itd.; bez izvršavanja proizvoljnog koda']
+}
+
+Table Hintovi {
+  hint_id int [pk, increment]
+  podzadatak_id int [not null, ref: > Podzadaci.podzadatak_id]
+  sadrzaj_id int [not null, ref: > Sadrzaji.sadrzaj_id]
+  redoslijed int [not null]
+  indexes {
+    (podzadatak_id, redoslijed) [unique]
+  }
+}
+
+Table TipicnePogreske {
+  pogreska_id int [pk, increment]
+  podzadatak_id int [not null, ref: > Podzadaci.podzadatak_id]
+  pogreska_sadrzaj_id int [not null, ref: > Sadrzaji.sadrzaj_id]
+  objasnjenje_sadrzaj_id int [not null, ref: > Sadrzaji.sadrzaj_id]
+}
+
+Table KoraciPitanja {
+  korak_id int [not null, ref: > KoraciRjesenja.korak_id]
+  pitanje_id int [not null, ref: > Podzadaci.podzadatak_id]
+  redoslijed int [not null]
+  indexes {
+    (korak_id, pitanje_id) [pk]
+    (korak_id, redoslijed) [unique]
+  }
+}
+
+// Zajednička knjižnica vizualizacija zamjenjuje usku tablicu ZadaciSlike.
+Table Vizualizacije {
+  vizualizacija_id int [pk, increment]
+  oznaka varchar(80) [not null, unique]
+  naziv varchar(150) [not null]
+  vrsta varchar(40) [not null, note: 'brojevna_kruznica, graf, tablica, geometrija, slika, tikz, video, animacija, 3d']
+  opis text
+}
+
+Table VerzijeVizualizacija {
+  verzija_vizualizacije_id int [pk, increment]
+  vizualizacija_id int [not null, ref: > Vizualizacije.vizualizacija_id]
+  verzija int [not null]
+  implementacija_putanja varchar(500) [not null, note: 'Verzionirana JS/TS komponenta ili statična datoteka, uključujući TikZ .tex']
+  implementacija_sha256 char(64)
+  shema_parametara_putanja varchar(500) [note: 'JSON Schema za validaciju parametara']
+  zadani_parametri json
+  je_interaktivna bool [not null]
+  status varchar(20) [not null]
+  indexes {
+    (vizualizacija_id, verzija) [unique]
+  }
+}
+
+Table SadrzajiVizualizacije {
+  postava_id int [pk, increment]
+  sadrzaj_id int [not null, ref: > Sadrzaji.sadrzaj_id]
+  verzija_vizualizacije_id int [not null, ref: > VerzijeVizualizacija.verzija_vizualizacije_id]
+  oznaka_pozicije varchar(80) [not null, note: 'Lokalno sidro u .tex sadržaju, npr. kruznica_1']
+  redoslijed int [not null]
+  polozaj varchar(20) [not null, note: 'u_tekstu, ispod, uz_racun']
+  konfiguracija_putanja varchar(500) [note: 'JSON s konkretnim parametrima ove upotrebe']
+  opis_sadrzaj_id int [ref: > Sadrzaji.sadrzaj_id, note: 'Tekstualna alternativa ili opis za PDF']
+  staticki_izvoz_putanja varchar(500) [note: 'Opcionalni SVG/PDF/PNG za tisak, izveden iz iste konfiguracije']
+  indexes {
+    (sadrzaj_id, oznaka_pozicije) [unique]
+    (sadrzaj_id, redoslijed) [unique]
+  }
+}
+
+// Izvori i ispitni kontekst odvojeni od identiteta zadatka.
+Table Izvori {
+  izvor_id int [pk, increment]
+  vrsta varchar(30) [not null]
+  naziv varchar(250) [not null]
+  autor varchar(250)
+  godina int
+  poveznica varchar(1000)
+  licenca varchar(150)
+  status_prava varchar(30) [not null, note: 'neprovjereno, vlastito, dopusteno, ograniceno']
+  napomena text
+}
+
+Table ZadaciIzvori {
+  veza_id int [pk, increment]
+  zadatak_id int [not null, ref: > Zadaci.zadatak_id]
+  izvor_id int [not null, ref: > Izvori.izvor_id]
+  stranica varchar(40)
+  izvorna_oznaka varchar(80)
+}
+
+Table Ispiti {
+  ispit_id int [pk, increment]
+  izvor_id int [ref: > Izvori.izvor_id]
+  vrsta varchar(30) [not null, note: 'matura, natjecanje, skolski_ispit, radni_list']
+  naziv varchar(250) [not null]
+  godina int
+  rok varchar(50)
+  razina varchar(50)
+  predmet varchar(100)
+  kategorija varchar(80)
+}
+
+Table IspitiZadaci {
+  stavka_id int [pk, increment]
+  ispit_id int [not null, ref: > Ispiti.ispit_id]
+  zadatak_id int [not null, ref: > Zadaci.zadatak_id]
+  redni_broj int [not null]
+  broj_bodova decimal(8,2)
+  indexes {
+    (ispit_id, redni_broj) [unique]
+  }
+}
+
+Table IspitiPodzadaci {
+  stavka_id int [not null, ref: > IspitiZadaci.stavka_id]
+  podzadatak_id int [not null, ref: > Podzadaci.podzadatak_id]
+  redoslijed int [not null]
+  broj_bodova decimal(8,2)
+  indexes {
+    (stavka_id, podzadatak_id) [pk]
+    (stavka_id, redoslijed) [unique]
+  }
+  Note: 'Validacija: podzadatak mora pripadati zadatku stavke. Ne zbrajati ukupne i pojedinačne bodove dvaput.'
+}
+
+Table Objave {
+  objava_id int [pk, increment]
+  oznaka varchar(80) [not null, unique]
+  git_commit varchar(64) [not null]
+  okruzenje varchar(20) [not null, note: 'razvoj, nastava, produkcija']
+  objavljeno_at timestamp [not null]
+  napomena text
+  Note: 'Revizija sadržaja i koda za ponovljivu objavu. Povratak vraća i katalog i datoteke iste revizije.'
+}

@@ -1,0 +1,2572 @@
+{
+  "title": "Svojstva trigonometrijskih funkcija",
+  "version": "1.0",
+  "date": "2026-12-10",
+  "source": {
+    "filename": "Svojstva trigonometrijskih funkcija _261209_102528.pdf",
+    "pdf_pages": 12,
+    "printed_pages": "178–189"
+  },
+  "tasks": [
+    {
+      "number": 1,
+      "title": "Prepoznaj parnost iz grafa",
+      "parts": [
+        {
+          "label": "1)",
+          "formula": "",
+          "conditions": [],
+          "steps": [
+            {
+              "text": "Lijevi i desni dio grafa zrcale se s obzirom na y-os."
+            }
+          ],
+          "result": "parna",
+          "note": ""
+        },
+        {
+          "label": "2)",
+          "formula": "",
+          "conditions": [],
+          "steps": [
+            {
+              "text": "Rotacija za 180° oko ishodišta preslikava graf u njega samoga. Nije potrebno da funkcija bude definirana u nuli."
+            }
+          ],
+          "result": "neparna",
+          "note": ""
+        },
+        {
+          "label": "3)",
+          "formula": "",
+          "conditions": [],
+          "steps": [
+            {
+              "text": "Graf je simetričan s obzirom na y-os."
+            }
+          ],
+          "result": "parna",
+          "note": ""
+        },
+        {
+          "label": "4)",
+          "formula": "",
+          "conditions": [],
+          "steps": [
+            {
+              "text": "Pravac prolazi ishodištem; graf je simetričan s obzirom na ishodište."
+            }
+          ],
+          "result": "neparna",
+          "note": ""
+        }
+      ],
+      "source_page": 187,
+      "note": "",
+      "graph": "izvor-1.png"
+    },
+    {
+      "number": 2,
+      "title": "Ispitaj parnost računski",
+      "parts": [
+        {
+          "label": "1)",
+          "formula": "f(x)=\\sin x+\\cos x",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "f(-x)=-\\sin x+\\cos x"
+            },
+            {
+              "text": "Dobiveni izraz nije ni početni izraz ni njegova suprotna vrijednost za sve x."
+            }
+          ],
+          "result": "nije ni parna ni neparna",
+          "note": ""
+        },
+        {
+          "label": "2)",
+          "formula": "f(x)=\\sin x\\cdot\\cos x",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "f(-x)=(-\\sin x)\\cdot\\cos x"
+            },
+            {
+              "math": "f(-x)=-f(x)"
+            }
+          ],
+          "result": "neparna",
+          "note": ""
+        },
+        {
+          "label": "3)",
+          "formula": "f(x)=\\sin^2 x",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "f(-x)=(-\\sin x)^2"
+            },
+            {
+              "math": "f(-x)=f(x)"
+            }
+          ],
+          "result": "parna",
+          "note": ""
+        },
+        {
+          "label": "4)",
+          "formula": "f(x)=\\cos^3 x",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "f(-x)=(\\cos x)^3"
+            },
+            {
+              "math": "f(-x)=f(x)"
+            }
+          ],
+          "result": "parna",
+          "note": ""
+        },
+        {
+          "label": "5)",
+          "formula": "f(x)=\\mathrm{tg}x\\cdot \\mathrm{ctg}x",
+          "conditions": [
+            "x\\ne\\frac{k\\pi}{2},\\quad k\\in\\mathbb{Z}"
+          ],
+          "steps": [
+            {
+              "math": "f(x)=1"
+            },
+            {
+              "math": "f(-x)=f(x)"
+            },
+            {
+              "text": "Nakon kraćenja i dalje vrijede izvorni uvjeti. Funkcija nije definirana u točkama kπ/2."
+            }
+          ],
+          "result": "parna",
+          "note": ""
+        },
+        {
+          "label": "6)",
+          "formula": "f(x)=\\mathrm{tg}x-\\mathrm{ctg}x",
+          "conditions": [
+            "x\\ne\\frac{k\\pi}{2},\\quad k\\in\\mathbb{Z}"
+          ],
+          "steps": [
+            {
+              "math": "f(-x)=-\\mathrm{tg}x+\\mathrm{ctg}x"
+            },
+            {
+              "math": "f(-x)=-f(x)"
+            }
+          ],
+          "result": "neparna",
+          "note": ""
+        },
+        {
+          "label": "7)",
+          "formula": "f(x)=\\frac{1-\\cos x}{1+\\cos x}",
+          "conditions": [
+            "1+\\cos x\\ne0",
+            "x\\ne(2k+1)\\pi,\\quad k\\in\\mathbb{Z}"
+          ],
+          "steps": [
+            {
+              "math": "f(-x)=\\frac{1-\\cos x}{1+\\cos x}"
+            },
+            {
+              "math": "f(-x)=f(x)"
+            }
+          ],
+          "result": "parna",
+          "note": ""
+        },
+        {
+          "label": "8)",
+          "formula": "f(x)=\\frac{\\mathrm{tg}x}{\\mathrm{ctg}x}",
+          "conditions": [
+            "x\\ne\\frac{k\\pi}{2},\\quad k\\in\\mathbb{Z}"
+          ],
+          "steps": [
+            {
+              "math": "f(-x)=\\frac{-\\mathrm{tg}x}{-\\mathrm{ctg}x}"
+            },
+            {
+              "math": "f(-x)=f(x)"
+            }
+          ],
+          "result": "parna",
+          "note": ""
+        }
+      ],
+      "source_page": 187,
+      "note": "Najprije provjeri domenu i njezinu simetriju. Zatim u cijelom izrazu zamijeni x s −x.",
+      "graph": null
+    },
+    {
+      "number": 3,
+      "title": "Primijeni parnost na zadane vrijednosti",
+      "parts": [
+        {
+          "label": "1)",
+          "formula": "\\sin x=-0.15",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "\\sin(-x)=-\\sin x"
+            }
+          ],
+          "result": "\\sin(-x)=0.15",
+          "note": ""
+        },
+        {
+          "label": "2)",
+          "formula": "\\cos x=0.513",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "\\cos(-x)=\\cos x"
+            }
+          ],
+          "result": "\\cos(-x)=0.513",
+          "note": ""
+        },
+        {
+          "label": "3)",
+          "formula": "\\mathrm{tg}x=2.2",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "\\mathrm{tg}(-x)=-\\mathrm{tg}x"
+            }
+          ],
+          "result": "\\mathrm{tg}(-x)=-2.2",
+          "note": ""
+        },
+        {
+          "label": "4)",
+          "formula": "\\mathrm{ctg}x=-11",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "\\mathrm{ctg}(-x)=-\\mathrm{ctg}x"
+            }
+          ],
+          "result": "\\mathrm{ctg}(-x)=11",
+          "note": ""
+        }
+      ],
+      "source_page": 187,
+      "note": "",
+      "graph": null
+    },
+    {
+      "number": 4,
+      "title": "Vrati se sa suprotnog kuta na početni",
+      "parts": [
+        {
+          "label": "1)",
+          "formula": "\\sin(-x)=0.3276",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "-\\sin x=0.3276"
+            }
+          ],
+          "result": "\\sin x=-0.3276",
+          "note": ""
+        },
+        {
+          "label": "2)",
+          "formula": "\\cos(-x)=-0.878",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "\\cos(-x)=\\cos x"
+            }
+          ],
+          "result": "\\cos x=-0.878",
+          "note": ""
+        },
+        {
+          "label": "3)",
+          "formula": "\\mathrm{tg}(-x)=1",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "-\\mathrm{tg}x=1"
+            }
+          ],
+          "result": "\\mathrm{tg}x=-1",
+          "note": ""
+        },
+        {
+          "label": "4)",
+          "formula": "\\mathrm{ctg}(-x)=-3.33",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "-\\mathrm{ctg}x=-3.33"
+            }
+          ],
+          "result": "\\mathrm{ctg}x=3.33",
+          "note": ""
+        }
+      ],
+      "source_page": 187,
+      "note": "",
+      "graph": null
+    },
+    {
+      "number": 5,
+      "title": "Sinus suprotnog kuta i predznak tangensa",
+      "parts": [
+        {
+          "label": "",
+          "formula": "\\sin(-x)=-\\frac{\\sqrt3}{2}",
+          "conditions": [
+            "-\\frac{3\\pi}{2}<x<-\\pi"
+          ],
+          "steps": [
+            {
+              "text": "Najprije ukloni suprotni kut pomoću neparnosti sinusa."
+            },
+            {
+              "math": "\\sin x=\\frac{\\sqrt3}{2}"
+            },
+            {
+              "text": "Intervalu dodaj 2π. Tako odredi kvadrant bez promjene sinusa i kosinusa."
+            },
+            {
+              "math": "\\frac{\\pi}{2}<x+2\\pi<\\pi"
+            },
+            {
+              "text": "U II. kvadrantu kosinus je negativan."
+            },
+            {
+              "math": "\\cos^2x=1-\\sin^2x"
+            },
+            {
+              "math": "\\cos^2x=\\frac14"
+            },
+            {
+              "math": "\\cos x=-\\frac12"
+            },
+            {
+              "math": "\\mathrm{tg}x=\\frac{\\sin x}{\\cos x}"
+            }
+          ],
+          "result": "\\mathrm{tg}x=-\\sqrt3",
+          "note": "Korijen određuje apsolutnu vrijednost. Kvadrant određuje predznak."
+        }
+      ],
+      "source_page": 187,
+      "note": "",
+      "graph": null
+    },
+    {
+      "number": 6,
+      "title": "Kosinus suprotnog kuta i kotangens",
+      "parts": [
+        {
+          "label": "",
+          "formula": "\\cos(-x)=-\\frac45",
+          "conditions": [
+            "5\\pi<x<\\frac{11\\pi}{2}"
+          ],
+          "steps": [
+            {
+              "math": "\\cos x=-\\frac45"
+            },
+            {
+              "math": "\\pi<x-4\\pi<\\frac{3\\pi}{2}"
+            },
+            {
+              "text": "Kut je u III. kvadrantu; sinus je negativan."
+            },
+            {
+              "math": "\\sin^2x=1-\\frac{16}{25}"
+            },
+            {
+              "math": "\\sin^2x=\\frac9{25}"
+            },
+            {
+              "math": "\\sin x=-\\frac35"
+            },
+            {
+              "math": "\\mathrm{ctg}x=\\frac{\\cos x}{\\sin x}"
+            }
+          ],
+          "result": "\\mathrm{ctg}x=\\frac43",
+          "note": ""
+        }
+      ],
+      "source_page": 187,
+      "note": "",
+      "graph": null
+    },
+    {
+      "number": 7,
+      "title": "Od kotangensa do kosinusa",
+      "parts": [
+        {
+          "label": "",
+          "formula": "\\mathrm{ctg}(-x)=1\\frac13",
+          "conditions": [
+            "-\\frac{3\\pi}{2}<x<-\\pi"
+          ],
+          "steps": [
+            {
+              "math": "\\mathrm{ctg}x=-\\frac43"
+            },
+            {
+              "math": "\\frac{\\pi}{2}<x+2\\pi<\\pi"
+            },
+            {
+              "text": "II. kvadrant: sinus je pozitivan, kosinus negativan."
+            },
+            {
+              "text": "Omjer kosinusa i sinusa je −4 : 3. Trokut 3–4–5 daje njihove apsolutne vrijednosti."
+            },
+            {
+              "math": "\\sin x=\\frac35"
+            },
+            {
+              "math": "\\cos x=-\\frac45"
+            },
+            {
+              "math": "\\cos(-x)=\\cos x"
+            }
+          ],
+          "result": "\\cos(-x)=-\\frac45",
+          "note": ""
+        }
+      ],
+      "source_page": 187,
+      "note": "",
+      "graph": null
+    },
+    {
+      "number": 8,
+      "title": "Kosinus u intervalu s negativnim kutovima",
+      "parts": [
+        {
+          "label": "",
+          "formula": "\\cos t=0.28",
+          "conditions": [
+            "-4\\pi<t<-\\frac{7\\pi}{2}"
+          ],
+          "steps": [
+            {
+              "math": "\\cos t=\\frac7{25}"
+            },
+            {
+              "math": "0<t+4\\pi<\\frac{\\pi}{2}"
+            },
+            {
+              "text": "I. kvadrant: sinus je pozitivan."
+            },
+            {
+              "math": "\\sin^2t=1-\\frac{49}{625}"
+            },
+            {
+              "math": "\\sin t=\\frac{24}{25}"
+            },
+            {
+              "math": "\\mathrm{tg}t=\\frac{24}7"
+            },
+            {
+              "math": "\\mathrm{tg}(-t)=-\\mathrm{tg}t"
+            }
+          ],
+          "result": "\\mathrm{tg}(-t)=-\\frac{24}7",
+          "note": ""
+        }
+      ],
+      "source_page": 187,
+      "note": "",
+      "graph": null
+    },
+    {
+      "number": 9,
+      "title": "Tangens je negativan: pronađi pravi kvadrant",
+      "parts": [
+        {
+          "label": "",
+          "formula": "\\mathrm{tg}t=-\\frac7{24}",
+          "conditions": [
+            "-\\frac{7\\pi}{2}<t<-3\\pi"
+          ],
+          "steps": [
+            {
+              "math": "\\frac{\\pi}{2}<t+4\\pi<\\pi"
+            },
+            {
+              "text": "II. kvadrant: sinus pozitivan, kosinus negativan."
+            },
+            {
+              "text": "Apsolutne vrijednosti pripadaju trokutu 7–24–25."
+            },
+            {
+              "math": "\\sin t=\\frac7{25}"
+            },
+            {
+              "math": "\\cos t=-\\frac{24}{25}"
+            },
+            {
+              "math": "\\sin(-t)=-\\sin t"
+            }
+          ],
+          "result": "\\sin(-t)=-\\frac7{25}",
+          "note": ""
+        }
+      ],
+      "source_page": 187,
+      "note": "",
+      "graph": null
+    },
+    {
+      "number": 10,
+      "title": "Poveži tangens, kotangens i umnožak",
+      "parts": [
+        {
+          "label": "",
+          "formula": "\\mathrm{tg}(-x)=-3\\mathrm{ctg}x",
+          "conditions": [
+            "-\\frac{9\\pi}{2}<x<-4\\pi",
+            "x\\ne\\frac{k\\pi}{2},\\quad k\\in\\mathbb{Z}"
+          ],
+          "steps": [
+            {
+              "math": "\\mathrm{tg}x=3\\mathrm{ctg}x"
+            },
+            {
+              "math": "\\mathrm{tg}^2x=3"
+            },
+            {
+              "math": "\\frac{3\\pi}{2}<x+6\\pi<2\\pi"
+            },
+            {
+              "text": "IV. kvadrant: tangens je negativan."
+            },
+            {
+              "math": "\\mathrm{tg}x=-\\sqrt3"
+            },
+            {
+              "math": "\\sin x=-\\frac{\\sqrt3}{2}"
+            },
+            {
+              "math": "\\cos x=\\frac12"
+            },
+            {
+              "math": "\\sin(-x)=\\frac{\\sqrt3}{2}"
+            },
+            {
+              "math": "\\cos(-x)=\\frac12"
+            }
+          ],
+          "result": "\\sin(-x)\\cdot\\cos(-x)=\\frac{\\sqrt3}{4}",
+          "note": ""
+        }
+      ],
+      "source_page": 187,
+      "note": "",
+      "graph": null
+    },
+    {
+      "number": 11,
+      "title": "Prepoznaj periodičnost na grafu",
+      "parts": [
+        {
+          "label": "1)",
+          "formula": "",
+          "conditions": [],
+          "steps": [
+            {
+              "text": "Stepenice rastu kako se udaljavamo od ishodišta. Cijeli se graf ne ponavlja pomakom."
+            }
+          ],
+          "result": "nije periodična",
+          "note": ""
+        },
+        {
+          "label": "2)",
+          "formula": "",
+          "conditions": [],
+          "steps": [
+            {
+              "text": "Uzastopni minimumi nalaze se na x = −3, 0, 3. Ponavljaju se i pripadne grane."
+            }
+          ],
+          "result": "P_0=3",
+          "note": ""
+        },
+        {
+          "label": "3)",
+          "formula": "",
+          "conditions": [],
+          "steps": [
+            {
+              "text": "Oblik oko ishodišta ne ponavlja se duž cijelog grafa. Sličnost dvaju lukova nije dovoljna."
+            }
+          ],
+          "result": "nije periodična",
+          "note": ""
+        },
+        {
+          "label": "4)",
+          "formula": "",
+          "conditions": [],
+          "steps": [
+            {
+              "text": "Uzastopni minimumi nalaze se na x = −1,5, 0, 1,5."
+            }
+          ],
+          "result": "P_0=\\frac32",
+          "note": ""
+        }
+      ],
+      "source_page": 187,
+      "note": "",
+      "graph": "izvor-11.png"
+    },
+    {
+      "number": 12,
+      "title": "Period sinusa s argumentom x/2",
+      "parts": [
+        {
+          "label": "",
+          "formula": "f(x)=\\sin\\frac{{x}}{{2}}",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "P_0=\\frac{2\\pi}{1/2}"
+            },
+            {
+              "math": "P_0=4\\pi"
+            },
+            {
+              "math": "f(x+4\\pi)=\\sin(\\frac{{x}}{{2}}+2\\pi)"
+            },
+            {
+              "math": "f(x+4\\pi)=f(x)"
+            },
+            {
+              "text": "Za 2π dovoljan je protuprimjer: uzmi x = π."
+            },
+            {
+              "math": "f(\\pi)=1"
+            },
+            {
+              "math": "f(3\\pi)=-1"
+            },
+            {
+              "text": "Broj 8π dvostruki je temeljni period pa jest period."
+            }
+          ],
+          "result": "P_0=4\\pi",
+          "note": ""
+        }
+      ],
+      "source_page": 187,
+      "note": "",
+      "graph": null
+    },
+    {
+      "number": 13,
+      "title": "Provjeri tri kandidata za period",
+      "parts": [
+        {
+          "label": "",
+          "formula": "f(x)=\\cos4x",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "P_0=\\frac{2\\pi}{4}"
+            },
+            {
+              "math": "P_0=\\frac\\pi2"
+            },
+            {
+              "math": "f(x+\\frac\\pi2)=\\cos(4x+2\\pi)"
+            },
+            {
+              "math": "f(x+\\frac\\pi2)=f(x)"
+            },
+            {
+              "text": "Broj π jest period jer je dvostruki temeljni period."
+            },
+            {
+              "text": "Broj π/4 nije period: uz x = 0 dobivaš različite vrijednosti."
+            },
+            {
+              "math": "f(0)=1"
+            },
+            {
+              "math": "f(\\frac\\pi4)=-1"
+            }
+          ],
+          "result": "P_0=\\frac\\pi2",
+          "note": ""
+        }
+      ],
+      "source_page": 188,
+      "note": "",
+      "graph": null
+    },
+    {
+      "number": 14,
+      "title": "Je li ponuđeni broj period sinusa?",
+      "parts": [
+        {
+          "label": "",
+          "formula": "f(x)=\\sin3x",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "P_0=\\frac{2\\pi}{3}"
+            },
+            {
+              "text": "Za π provjeri x = π/6."
+            },
+            {
+              "math": "f(\\frac\\pi6)=1"
+            },
+            {
+              "math": "f(\\frac{7\\pi}{6})=-1"
+            },
+            {
+              "text": "Broj 2π tri je puta veći od temeljnog perioda, pa jest period."
+            }
+          ],
+          "result": "P_0=\\frac{2\\pi}{3}",
+          "note": "π nije period; 2π jest period."
+        }
+      ],
+      "source_page": 188,
+      "note": "",
+      "graph": null
+    },
+    {
+      "number": 15,
+      "title": "Je li ponuđeni broj period kosinusa?",
+      "parts": [
+        {
+          "label": "",
+          "formula": "f(x)=\\cos\\frac{{x}}{{2}}",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "P_0=\\frac{2\\pi}{1/2}"
+            },
+            {
+              "math": "P_0=4\\pi"
+            },
+            {
+              "text": "Za 2π provjeri x = 0."
+            },
+            {
+              "math": "f(0)=1"
+            },
+            {
+              "math": "f(2\\pi)=-1"
+            },
+            {
+              "text": "Broj 12π tri je puta veći od temeljnog perioda, pa jest period."
+            }
+          ],
+          "result": "P_0=4\\pi",
+          "note": "2π nije period; 12π jest period."
+        }
+      ],
+      "source_page": 188,
+      "note": "",
+      "graph": null
+    },
+    {
+      "number": 16,
+      "title": "Provjeri navedene temeljne periode",
+      "parts": [
+        {
+          "label": "1)",
+          "formula": "f(x)=\\frac12\\sin3x",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "B=3"
+            },
+            {
+              "math": "P_0=\\frac{2\\pi}{3}"
+            }
+          ],
+          "result": "P_0=\\frac{2\\pi}{3}",
+          "note": ""
+        },
+        {
+          "label": "2)",
+          "formula": "f(x)=-\\cos\\frac{{x}}{{2}}",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "B=\\frac{1}{2}"
+            },
+            {
+              "math": "P_0=\\frac{2\\pi}{\\frac{1}{2}}"
+            }
+          ],
+          "result": "P_0=4\\pi",
+          "note": ""
+        },
+        {
+          "label": "3)",
+          "formula": "f(x)=2\\mathrm{tg}2x",
+          "conditions": [
+            "2x\\ne\\frac\\pi2+k\\pi,\\quad k\\in\\mathbb{Z}"
+          ],
+          "steps": [
+            {
+              "math": "B=2"
+            },
+            {
+              "math": "P_0=\\frac{\\pi}{2}"
+            }
+          ],
+          "result": "P_0=\\frac\\pi2",
+          "note": ""
+        },
+        {
+          "label": "4)",
+          "formula": "f(x)=2\\mathrm{ctg}\\frac{x}{3}",
+          "conditions": [
+            "\\frac{1}{3}x\\ne k\\pi,\\quad k\\in\\mathbb{Z}"
+          ],
+          "steps": [
+            {
+              "math": "B=\\frac{1}{3}"
+            },
+            {
+              "math": "P_0=\\frac{\\pi}{\\frac{1}{3}}"
+            }
+          ],
+          "result": "P_0=3\\pi",
+          "note": ""
+        }
+      ],
+      "source_page": 188,
+      "note": "Sve četiri tvrdnje u zadatku su točne. Broj ispred funkcije ne mijenja temeljni period ako nije nula.",
+      "graph": null
+    },
+    {
+      "number": 17,
+      "title": "Očitaj temeljni period iz grafa",
+      "parts": [
+        {
+          "label": "1)",
+          "formula": "",
+          "conditions": [],
+          "steps": [
+            {
+              "text": "Razmak dvaju susjednih maksimuma jednak je π."
+            }
+          ],
+          "result": "P_0=\\pi",
+          "note": ""
+        },
+        {
+          "label": "2)",
+          "formula": "",
+          "conditions": [],
+          "steps": [
+            {
+              "text": "Dva susjedna maksimuma udaljena su 2π/3. Očitaj skalu x-osi prije brojanja kvadratića."
+            }
+          ],
+          "result": "P_0=\\frac{2\\pi}{3}",
+          "note": ""
+        },
+        {
+          "label": "3)",
+          "formula": "",
+          "conditions": [],
+          "steps": [
+            {
+              "text": "Od maksimuma u x = 0 do prve nultočke u x = 2π prolazi četvrtina perioda. Nultočke −2π i 2π omeđuju pola perioda."
+            }
+          ],
+          "result": "P_0=8\\pi",
+          "note": ""
+        },
+        {
+          "label": "4)",
+          "formula": "",
+          "conditions": [],
+          "steps": [
+            {
+              "text": "Susjedni minimumi su na x = −π i x = π. Njihov razmak daje temeljni period prikazanog grafa."
+            }
+          ],
+          "result": "P_0=2\\pi",
+          "note": ""
+        }
+      ],
+      "source_page": 188,
+      "note": "",
+      "graph": "izvor-17.png"
+    },
+    {
+      "number": 18,
+      "title": "Odredi temeljni period sinusa i kosinusa",
+      "parts": [
+        {
+          "label": "1)",
+          "formula": "f(x)=\\frac13\\sin4x",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "B=4"
+            },
+            {
+              "math": "P_0=\\frac{2\\pi}{4}"
+            }
+          ],
+          "result": "P_0=\\frac\\pi2",
+          "note": ""
+        },
+        {
+          "label": "2)",
+          "formula": "f(x)=-2\\sin\\frac{{x}}{{3}}",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "B=\\frac{1}{3}"
+            },
+            {
+              "math": "P_0=\\frac{2\\pi}{\\frac{1}{3}}"
+            }
+          ],
+          "result": "P_0=6\\pi",
+          "note": ""
+        },
+        {
+          "label": "3)",
+          "formula": "f(x)=-\\frac34\\cos x",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "B=1"
+            },
+            {
+              "math": "P_0=\\frac{2\\pi}{1}"
+            }
+          ],
+          "result": "P_0=2\\pi",
+          "note": ""
+        },
+        {
+          "label": "4)",
+          "formula": "f(x)=\\sin(1.5x)",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "B=\\frac{3}{2}"
+            },
+            {
+              "math": "P_0=\\frac{2\\pi}{\\frac{3}{2}}"
+            }
+          ],
+          "result": "P_0=\\frac{4\\pi}{3}",
+          "note": ""
+        }
+      ],
+      "source_page": 188,
+      "note": "",
+      "graph": null
+    },
+    {
+      "number": 19,
+      "title": "Odredi temeljni period tangensa i kotangensa",
+      "parts": [
+        {
+          "label": "1)",
+          "formula": "f(x)=-\\mathrm{tg}\\frac{x}{2}",
+          "conditions": [
+            "\\frac{1}{2}x\\ne\\frac\\pi2+k\\pi,\\quad k\\in\\mathbb{Z}"
+          ],
+          "steps": [
+            {
+              "math": "B=\\frac{1}{2}"
+            },
+            {
+              "math": "P_0=\\frac{\\pi}{\\frac{1}{2}}"
+            }
+          ],
+          "result": "P_0=2\\pi",
+          "note": ""
+        },
+        {
+          "label": "2)",
+          "formula": "f(x)=2\\mathrm{ctg}3x",
+          "conditions": [
+            "3x\\ne k\\pi,\\quad k\\in\\mathbb{Z}"
+          ],
+          "steps": [
+            {
+              "math": "B=3"
+            },
+            {
+              "math": "P_0=\\frac{\\pi}{3}"
+            }
+          ],
+          "result": "P_0=\\frac\\pi3",
+          "note": ""
+        },
+        {
+          "label": "3)",
+          "formula": "f(x)=\\frac12\\mathrm{tg}\\frac{x}{2}",
+          "conditions": [
+            "\\frac{1}{2}x\\ne\\frac\\pi2+k\\pi,\\quad k\\in\\mathbb{Z}"
+          ],
+          "steps": [
+            {
+              "math": "B=\\frac{1}{2}"
+            },
+            {
+              "math": "P_0=\\frac{\\pi}{\\frac{1}{2}}"
+            }
+          ],
+          "result": "P_0=2\\pi",
+          "note": ""
+        },
+        {
+          "label": "4)",
+          "formula": "f(x)=-0.2\\mathrm{ctg}(\\frac32x)",
+          "conditions": [
+            "\\frac{3}{2}x\\ne k\\pi,\\quad k\\in\\mathbb{Z}"
+          ],
+          "steps": [
+            {
+              "math": "B=\\frac{3}{2}"
+            },
+            {
+              "math": "P_0=\\frac{\\pi}{\\frac{3}{2}}"
+            }
+          ],
+          "result": "P_0=\\frac{2\\pi}{3}",
+          "note": ""
+        }
+      ],
+      "source_page": 188,
+      "note": "",
+      "graph": null
+    },
+    {
+      "number": 20,
+      "title": "Najveća vrijednost i temeljni period",
+      "parts": [
+        {
+          "label": "",
+          "formula": "f(x)=a\\sin(bx)",
+          "conditions": [
+            "\\max f=3",
+            "P_0=\\pi"
+          ],
+          "steps": [
+            {
+              "math": "|a|=3"
+            },
+            {
+              "math": "\\frac{2\\pi}{|b|}=\\pi"
+            },
+            {
+              "math": "|b|=2"
+            },
+            {
+              "text": "Uvjet o najvećoj vrijednosti određuje apsolutnu vrijednost koeficijenta a. Period određuje apsolutnu vrijednost koeficijenta b."
+            }
+          ],
+          "result": "a\\in\\{-3,3\\},\\quad b\\in\\{-2,2\\}",
+          "note": "Ako se dodatno traže pozitivni koeficijenti, uzmi a = 3 i b = 2."
+        }
+      ],
+      "source_page": 188,
+      "note": "",
+      "graph": null
+    },
+    {
+      "number": 21,
+      "title": "Najmanja vrijednost i temeljni period",
+      "parts": [
+        {
+          "label": "",
+          "formula": "f(x)=a\\cos(bx)",
+          "conditions": [
+            "\\min f=-3",
+            "P_0=\\frac{2\\pi}{3}"
+          ],
+          "steps": [
+            {
+              "math": "-|a|=-3"
+            },
+            {
+              "math": "|a|=3"
+            },
+            {
+              "math": "\\frac{2\\pi}{|b|}=\\frac{2\\pi}{3}"
+            },
+            {
+              "math": "|b|=3"
+            }
+          ],
+          "result": "a\\in\\{-3,3\\},\\quad b\\in\\{-3,3\\}",
+          "note": "Ako se traže pozitivni koeficijenti, uzmi a = 3 i b = 3."
+        }
+      ],
+      "source_page": 188,
+      "note": "",
+      "graph": null
+    },
+    {
+      "number": 22,
+      "title": "Zadani period određuje koeficijent",
+      "parts": [
+        {
+          "label": "",
+          "formula": "f(x)=\\mathrm{tg}(bx)",
+          "conditions": [
+            "P_0=3\\pi",
+            "b\\ne0"
+          ],
+          "steps": [
+            {
+              "math": "\\frac\\pi{|b|}=3\\pi"
+            },
+            {
+              "math": "|b|=\\frac13"
+            }
+          ],
+          "result": "b\\in\\{-\\frac13,\\frac13\\}",
+          "note": "Uz dodatni uvjet b > 0 dobiva se b = 1/3."
+        }
+      ],
+      "source_page": 188,
+      "note": "",
+      "graph": null
+    },
+    {
+      "number": 23,
+      "title": "Točne vrijednosti sinusa i kosinusa",
+      "parts": [
+        {
+          "label": "1)",
+          "formula": "\\sin\\left(\\frac{1111 \\pi}{3}\\right)",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "\\frac{1111 \\pi}{3}=370 \\pi+\\frac{\\pi}{3}"
+            },
+            {
+              "math": "\\sin\\left(\\frac{1111 \\pi}{3}\\right)=\\sin\\left(\\frac{\\pi}{3}\\right)"
+            }
+          ],
+          "result": "\\frac{\\sqrt{3}}{2}",
+          "note": ""
+        },
+        {
+          "label": "2)",
+          "formula": "\\cos\\left(\\frac{505 \\pi}{6}\\right)",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "\\frac{505 \\pi}{6}=84 \\pi+\\frac{\\pi}{6}"
+            },
+            {
+              "math": "\\cos\\left(\\frac{505 \\pi}{6}\\right)=\\cos\\left(\\frac{\\pi}{6}\\right)"
+            }
+          ],
+          "result": "\\frac{\\sqrt{3}}{2}",
+          "note": ""
+        },
+        {
+          "label": "3)",
+          "formula": "\\sin\\left(\\frac{131 \\pi}{6}\\right)",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "\\frac{131 \\pi}{6}=20 \\pi+\\frac{11 \\pi}{6}"
+            },
+            {
+              "math": "\\sin\\left(\\frac{131 \\pi}{6}\\right)=\\sin\\left(\\frac{11 \\pi}{6}\\right)"
+            }
+          ],
+          "result": "- \\frac{1}{2}",
+          "note": ""
+        },
+        {
+          "label": "4)",
+          "formula": "\\cos\\left(139 \\pi\\right)",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "139 \\pi=138 \\pi+\\pi"
+            },
+            {
+              "math": "\\cos\\left(139 \\pi\\right)=\\cos\\left(\\pi\\right)"
+            }
+          ],
+          "result": "-1",
+          "note": ""
+        },
+        {
+          "label": "5)",
+          "formula": "\\sin\\left(\\frac{115 \\pi}{4}\\right)",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "\\frac{115 \\pi}{4}=28 \\pi+\\frac{3 \\pi}{4}"
+            },
+            {
+              "math": "\\sin\\left(\\frac{115 \\pi}{4}\\right)=\\sin\\left(\\frac{3 \\pi}{4}\\right)"
+            }
+          ],
+          "result": "\\frac{\\sqrt{2}}{2}",
+          "note": ""
+        },
+        {
+          "label": "6)",
+          "formula": "\\cos\\left(\\frac{173 \\pi}{4}\\right)",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "\\frac{173 \\pi}{4}=42 \\pi+\\frac{5 \\pi}{4}"
+            },
+            {
+              "math": "\\cos\\left(\\frac{173 \\pi}{4}\\right)=\\cos\\left(\\frac{5 \\pi}{4}\\right)"
+            }
+          ],
+          "result": "- \\frac{\\sqrt{2}}{2}",
+          "note": ""
+        }
+      ],
+      "source_page": 189,
+      "note": "Najprije izdvoji cijeli višekratnik perioda. Svaku jednakost piši u zasebnom retku.",
+      "graph": null
+    },
+    {
+      "number": 24,
+      "title": "Točne vrijednosti tangensa i kotangensa",
+      "parts": [
+        {
+          "label": "1)",
+          "formula": "\\mathrm{tg}\\left(\\frac{35 \\pi}{3}\\right)",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "\\frac{35 \\pi}{3}=11 \\pi+\\frac{2 \\pi}{3}"
+            },
+            {
+              "math": "\\mathrm{tg}\\left(\\frac{35 \\pi}{3}\\right)=\\mathrm{tg}\\left(\\frac{2 \\pi}{3}\\right)"
+            }
+          ],
+          "result": "- \\sqrt{3}",
+          "note": ""
+        },
+        {
+          "label": "2)",
+          "formula": "\\mathrm{ctg}\\left(\\frac{115 \\pi}{4}\\right)",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "\\frac{115 \\pi}{4}=28 \\pi+\\frac{3 \\pi}{4}"
+            },
+            {
+              "math": "\\mathrm{ctg}\\left(\\frac{115 \\pi}{4}\\right)=\\mathrm{ctg}\\left(\\frac{3 \\pi}{4}\\right)"
+            }
+          ],
+          "result": "-1",
+          "note": ""
+        },
+        {
+          "label": "3)",
+          "formula": "\\mathrm{tg}\\left(\\frac{77 \\pi}{6}\\right)",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "\\frac{77 \\pi}{6}=12 \\pi+\\frac{5 \\pi}{6}"
+            },
+            {
+              "math": "\\mathrm{tg}\\left(\\frac{77 \\pi}{6}\\right)=\\mathrm{tg}\\left(\\frac{5 \\pi}{6}\\right)"
+            }
+          ],
+          "result": "- \\frac{\\sqrt{3}}{3}",
+          "note": ""
+        },
+        {
+          "label": "4)",
+          "formula": "\\mathrm{ctg}\\left(\\frac{200 \\pi}{3}\\right)",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "\\frac{200 \\pi}{3}=66 \\pi+\\frac{2 \\pi}{3}"
+            },
+            {
+              "math": "\\mathrm{ctg}\\left(\\frac{200 \\pi}{3}\\right)=\\mathrm{ctg}\\left(\\frac{2 \\pi}{3}\\right)"
+            }
+          ],
+          "result": "- \\frac{\\sqrt{3}}{3}",
+          "note": ""
+        },
+        {
+          "label": "5)",
+          "formula": "\\mathrm{tg}\\left(\\frac{111 \\pi}{4}\\right)",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "\\frac{111 \\pi}{4}=27 \\pi+\\frac{3 \\pi}{4}"
+            },
+            {
+              "math": "\\mathrm{tg}\\left(\\frac{111 \\pi}{4}\\right)=\\mathrm{tg}\\left(\\frac{3 \\pi}{4}\\right)"
+            }
+          ],
+          "result": "-1",
+          "note": ""
+        },
+        {
+          "label": "6)",
+          "formula": "\\mathrm{ctg}\\left(\\frac{101 \\pi}{6}\\right)",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "\\frac{101 \\pi}{6}=16 \\pi+\\frac{5 \\pi}{6}"
+            },
+            {
+              "math": "\\mathrm{ctg}\\left(\\frac{101 \\pi}{6}\\right)=\\mathrm{ctg}\\left(\\frac{5 \\pi}{6}\\right)"
+            }
+          ],
+          "result": "- \\sqrt{3}",
+          "note": ""
+        }
+      ],
+      "source_page": 189,
+      "note": "Najprije izdvoji cijeli višekratnik perioda. Svaku jednakost piši u zasebnom retku.",
+      "graph": null
+    },
+    {
+      "number": 25,
+      "title": "Točne vrijednosti pri negativnim kutovima",
+      "parts": [
+        {
+          "label": "1)",
+          "formula": "\\sin\\left(- \\frac{44 \\pi}{3}\\right)",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "- \\frac{44 \\pi}{3}=- 16 \\pi+\\frac{4 \\pi}{3}"
+            },
+            {
+              "math": "\\sin\\left(- \\frac{44 \\pi}{3}\\right)=\\sin\\left(\\frac{4 \\pi}{3}\\right)"
+            }
+          ],
+          "result": "- \\frac{\\sqrt{3}}{2}",
+          "note": ""
+        },
+        {
+          "label": "2)",
+          "formula": "\\cos\\left(- \\frac{111 \\pi}{4}\\right)",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "- \\frac{111 \\pi}{4}=- 28 \\pi+\\frac{\\pi}{4}"
+            },
+            {
+              "math": "\\cos\\left(- \\frac{111 \\pi}{4}\\right)=\\cos\\left(\\frac{\\pi}{4}\\right)"
+            }
+          ],
+          "result": "\\frac{\\sqrt{2}}{2}",
+          "note": ""
+        },
+        {
+          "label": "3)",
+          "formula": "\\mathrm{tg}\\left(- \\frac{505 \\pi}{3}\\right)",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "- \\frac{505 \\pi}{3}=- 169 \\pi+\\frac{2 \\pi}{3}"
+            },
+            {
+              "math": "\\mathrm{tg}\\left(- \\frac{505 \\pi}{3}\\right)=\\mathrm{tg}\\left(\\frac{2 \\pi}{3}\\right)"
+            }
+          ],
+          "result": "- \\sqrt{3}",
+          "note": ""
+        },
+        {
+          "label": "4)",
+          "formula": "\\mathrm{ctg}\\left(- \\frac{91 \\pi}{6}\\right)",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "- \\frac{91 \\pi}{6}=- 16 \\pi+\\frac{5 \\pi}{6}"
+            },
+            {
+              "math": "\\mathrm{ctg}\\left(- \\frac{91 \\pi}{6}\\right)=\\mathrm{ctg}\\left(\\frac{5 \\pi}{6}\\right)"
+            }
+          ],
+          "result": "- \\sqrt{3}",
+          "note": ""
+        }
+      ],
+      "source_page": 189,
+      "note": "Najprije izdvoji cijeli višekratnik perioda. Svaku jednakost piši u zasebnom retku.",
+      "graph": null
+    },
+    {
+      "number": 26,
+      "title": "Složeniji izrazi: odredi svaku vrijednost zasebno",
+      "parts": [
+        {
+          "label": "1)",
+          "formula": "\\sin\\left(\\frac{47 \\pi}{3}\\right)\\cdot \\cos\\left(- \\frac{19 \\pi}{2}\\right)",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "\\sin\\left(\\frac{47 \\pi}{3}\\right)=\\sin\\left(\\frac{5 \\pi}{3}\\right)"
+            },
+            {
+              "math": "\\sin\\left(\\frac{47 \\pi}{3}\\right)=- \\frac{\\sqrt{3}}{2}"
+            },
+            {
+              "math": "\\cos\\left(- \\frac{19 \\pi}{2}\\right)=\\cos\\left(\\frac{\\pi}{2}\\right)"
+            },
+            {
+              "math": "\\cos\\left(- \\frac{19 \\pi}{2}\\right)=0"
+            },
+            {
+              "math": "E=(- \\frac{\\sqrt{3}}{2})\\cdot(0)"
+            }
+          ],
+          "result": "E=0",
+          "note": ""
+        },
+        {
+          "label": "2)",
+          "formula": "\\sin\\left(- \\frac{50 \\pi}{3}\\right)\\cdot \\cos\\left(\\frac{53 \\pi}{6}\\right)",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "\\sin\\left(- \\frac{50 \\pi}{3}\\right)=\\sin\\left(\\frac{4 \\pi}{3}\\right)"
+            },
+            {
+              "math": "\\sin\\left(- \\frac{50 \\pi}{3}\\right)=- \\frac{\\sqrt{3}}{2}"
+            },
+            {
+              "math": "\\cos\\left(\\frac{53 \\pi}{6}\\right)=\\cos\\left(\\frac{5 \\pi}{6}\\right)"
+            },
+            {
+              "math": "\\cos\\left(\\frac{53 \\pi}{6}\\right)=- \\frac{\\sqrt{3}}{2}"
+            },
+            {
+              "math": "E=(- \\frac{\\sqrt{3}}{2})\\cdot(- \\frac{\\sqrt{3}}{2})"
+            }
+          ],
+          "result": "E=\\frac{3}{4}",
+          "note": ""
+        },
+        {
+          "label": "3)",
+          "formula": "\\sin\\left(\\frac{77 \\pi}{6}\\right)\\cdot \\cos\\left(- \\frac{58 \\pi}{3}\\right)",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "\\sin\\left(\\frac{77 \\pi}{6}\\right)=\\sin\\left(\\frac{5 \\pi}{6}\\right)"
+            },
+            {
+              "math": "\\sin\\left(\\frac{77 \\pi}{6}\\right)=\\frac{1}{2}"
+            },
+            {
+              "math": "\\cos\\left(- \\frac{58 \\pi}{3}\\right)=\\cos\\left(\\frac{2 \\pi}{3}\\right)"
+            },
+            {
+              "math": "\\cos\\left(- \\frac{58 \\pi}{3}\\right)=- \\frac{1}{2}"
+            },
+            {
+              "math": "E=(\\frac{1}{2})\\cdot(- \\frac{1}{2})"
+            }
+          ],
+          "result": "E=- \\frac{1}{4}",
+          "note": ""
+        },
+        {
+          "label": "4)",
+          "formula": "\\sin\\left(- \\frac{46 \\pi}{3}\\right)\\cdot \\cos\\left(\\frac{55 \\pi}{6}\\right)",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "\\sin\\left(- \\frac{46 \\pi}{3}\\right)=\\sin\\left(\\frac{2 \\pi}{3}\\right)"
+            },
+            {
+              "math": "\\sin\\left(- \\frac{46 \\pi}{3}\\right)=\\frac{\\sqrt{3}}{2}"
+            },
+            {
+              "math": "\\cos\\left(\\frac{55 \\pi}{6}\\right)=\\cos\\left(\\frac{7 \\pi}{6}\\right)"
+            },
+            {
+              "math": "\\cos\\left(\\frac{55 \\pi}{6}\\right)=- \\frac{\\sqrt{3}}{2}"
+            },
+            {
+              "math": "E=(\\frac{\\sqrt{3}}{2})\\cdot(- \\frac{\\sqrt{3}}{2})"
+            }
+          ],
+          "result": "E=- \\frac{3}{4}",
+          "note": ""
+        },
+        {
+          "label": "5)",
+          "formula": "\\sin\\left(- \\frac{50 \\pi}{3}\\right)\\cdot \\cos\\left(- \\frac{53 \\pi}{6}\\right)",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "\\sin\\left(- \\frac{50 \\pi}{3}\\right)=\\sin\\left(\\frac{4 \\pi}{3}\\right)"
+            },
+            {
+              "math": "\\sin\\left(- \\frac{50 \\pi}{3}\\right)=- \\frac{\\sqrt{3}}{2}"
+            },
+            {
+              "math": "\\cos\\left(- \\frac{53 \\pi}{6}\\right)=\\cos\\left(\\frac{7 \\pi}{6}\\right)"
+            },
+            {
+              "math": "\\cos\\left(- \\frac{53 \\pi}{6}\\right)=- \\frac{\\sqrt{3}}{2}"
+            },
+            {
+              "math": "E=(- \\frac{\\sqrt{3}}{2})\\cdot(- \\frac{\\sqrt{3}}{2})"
+            }
+          ],
+          "result": "E=\\frac{3}{4}",
+          "note": ""
+        },
+        {
+          "label": "6)",
+          "formula": "\\sin\\left(\\frac{55 \\pi}{3}\\right)\\cdot \\mathrm{tg}\\left(\\frac{77 \\pi}{6}\\right)-\\cos\\left(\\frac{77 \\pi}{3}\\right)\\cdot \\mathrm{ctg}\\left(\\frac{44 \\pi}{3}\\right)",
+          "conditions": [],
+          "steps": [
+            {
+              "math": "\\sin\\left(\\frac{55 \\pi}{3}\\right)=\\sin\\left(\\frac{\\pi}{3}\\right)"
+            },
+            {
+              "math": "\\sin\\left(\\frac{55 \\pi}{3}\\right)=\\frac{\\sqrt{3}}{2}"
+            },
+            {
+              "math": "\\mathrm{tg}\\left(\\frac{77 \\pi}{6}\\right)=\\mathrm{tg}\\left(\\frac{5 \\pi}{6}\\right)"
+            },
+            {
+              "math": "\\mathrm{tg}\\left(\\frac{77 \\pi}{6}\\right)=- \\frac{\\sqrt{3}}{3}"
+            },
+            {
+              "math": "\\cos\\left(\\frac{77 \\pi}{3}\\right)=\\cos\\left(\\frac{5 \\pi}{3}\\right)"
+            },
+            {
+              "math": "\\cos\\left(\\frac{77 \\pi}{3}\\right)=\\frac{1}{2}"
+            },
+            {
+              "math": "\\mathrm{ctg}\\left(\\frac{44 \\pi}{3}\\right)=\\mathrm{ctg}\\left(\\frac{2 \\pi}{3}\\right)"
+            },
+            {
+              "math": "\\mathrm{ctg}\\left(\\frac{44 \\pi}{3}\\right)=- \\frac{\\sqrt{3}}{3}"
+            },
+            {
+              "math": "E=(\\frac{\\sqrt{3}}{2})\\cdot(- \\frac{\\sqrt{3}}{3})-(\\frac{1}{2})\\cdot(- \\frac{\\sqrt{3}}{3})"
+            }
+          ],
+          "result": "E=- \\frac{1}{2} + \\frac{\\sqrt{3}}{6}",
+          "note": ""
+        }
+      ],
+      "source_page": 189,
+      "note": "Prvo izračunaj svaki faktor. Tek zatim uvrsti dobivene vrijednosti u cijeli izraz.",
+      "graph": null
+    }
+  ],
+  "pitfalls": [
+    {
+      "label": "1",
+      "claim": "Za sve realne a i x vrijedi a sin x ≤ a.",
+      "answer": "Netočno",
+      "reason": "Za a = −1 i x = 3π/2 lijeva je strana 1, a desna −1. Pri množenju nejednakosti negativnim brojem mijenja se znak."
+    },
+    {
+      "label": "2",
+      "claim": "Usporedi sin(−55π/6) i cos(77π/3).",
+      "answer": "Obje su vrijednosti 1/2",
+      "reason": "U skenu se između izraza vidi jedna vodoravna crta, pa tvrdnju ne prepisujemo kao sigurnu jednakost. Ako je zamišljena jednakost, točna je; ako je zamišljena razlika, njezina je vrijednost 0."
+    },
+    {
+      "label": "3",
+      "claim": "Za svaki realni x vrijedi sin(cos x) > cos(sin x).",
+      "answer": "Netočno",
+      "reason": "Za x = π/2 lijeva je strana 0, a desna cos 1 > 0. Jedan protuprimjer dovoljan je za opovrgavanje."
+    },
+    {
+      "label": "4",
+      "claim": "Ne postoji realni x za koji je tg x + ctg x = 0.",
+      "answer": "Točno",
+      "reason": "Na zajedničkoj domeni zbroj je 1/(sin x · cos x). Brojnik je 1 i ne može biti 0."
+    },
+    {
+      "label": "5",
+      "claim": "Ako je x < π/4, onda je sin x < cos x.",
+      "answer": "Netočno",
+      "reason": "Uzmi x = −π. Tada je sin x = 0, a cos x = −1. Uvjet x < π/4 sam ne ograničava kut na prvi kvadrant."
+    },
+    {
+      "label": "6",
+      "claim": "Jednakost sin²x + cos²y = 1 vrijedi za sve realne x i y.",
+      "answer": "Netočno",
+      "reason": "Kutovi nisu nužno jednaki. Za x = 0 i y = π/2 zbroj je 0."
+    },
+    {
+      "label": "7",
+      "claim": "Ako je tg x = m, onda je ctg x = 1/m za svaki realni m.",
+      "answer": "Netočno",
+      "reason": "Za m = 0 izraz 1/m nije definiran. Jednakost vrijedi uz m ≠ 0, na zajedničkoj domeni."
+    },
+    {
+      "label": "8",
+      "claim": "Ako je tg x + ctg x = 3, onda je sin x · cos x = 1/3.",
+      "answer": "Točno",
+      "reason": "Zbroj je 1/(sin x · cos x). Iz uvjeta da je taj razlomak jednak 3 slijedi traženi umnožak."
+    },
+    {
+      "label": "9",
+      "claim": "Sinus i tangens neparni su, a kosinus i kotangens parni.",
+      "answer": "Netočno",
+      "reason": "Kotangens je neparan. Kosinus je jedina parna funkcija među ove četiri."
+    },
+    {
+      "label": "10",
+      "claim": "Funkcija f(x) = sin(π²x − √2) periodična je.",
+      "answer": "Točno",
+      "reason": "Koeficijent uz x je π². Temeljni period je 2π/π², odnosno 2/π. Pomak −√2 ne mijenja period."
+    },
+    {
+      "label": "11",
+      "claim": "tg(arcsin 0,5 + arccos(−0,5)) = −√3/3.",
+      "answer": "Točno",
+      "reason": "Glavne vrijednosti su π/6 i 2π/3. Njihov je zbroj 5π/6, a tangens tog kuta je −√3/3."
+    }
+  ],
+  "intro_tasks": [
+    {
+      "label": "Uvodni zadatak 1 (str. 179–180)",
+      "text": "Za četiri zadane funkcije redom: prva je parna, druga nije ni parna ni neparna prema otisnutoj formuli, treća je neparna, četvrta nije ni parna ni neparna.",
+      "math": [
+        "f_1(x)=x^4-x^2-1",
+        "f_2(x)=|||x-1|-1|-1|",
+        "f_2(3)=0",
+        "f_2(-3)=2",
+        "f_3(x)=-0.5x^3+x",
+        "f_4(x)=-x^2+x+1"
+      ],
+      "note": "Za drugu funkciju mali prikaz grafa može zavarati. Zaključak slijedi iz otisnute formule; vidljivi dio grafa nije dovoljan za zaključak na cijeloj domeni."
+    },
+    {
+      "label": "Uvodni zadatak 2 (str. 181)",
+      "text": "Ne vrijedi za svaki realni x. Kosinus apsolutne vrijednosti jednak je kosinusu x, ali apsolutna vrijednost kosinusa nikada nije negativna.",
+      "math": [
+        "\\cos|x|=\\cos x",
+        "\\cos|\\pi|=-1",
+        "|\\cos\\pi|=1"
+      ],
+      "note": "Jednakost cos|x| = |cos x| vrijedi točno kad je cos x ≥ 0."
+    },
+    {
+      "label": "Uvodni zadatak 3 (str. 182)",
+      "text": "Graf 1 periodičan je s temeljnim periodom 2; graf 2 nije periodičan; graf 3 periodičan je s temeljnim periodom 1; graf 4 periodičan je s temeljnim periodom 2.",
+      "math": [],
+      "note": "Kod pilastog grafa pomak mora čuvati i položaj skokova."
+    },
+    {
+      "label": "Uvodni zadatak 4 (str. 183)",
+      "text": "Za cos 2x temeljni je period π. Dodavanje π argumentu x dodaje 2π kutu 2x.",
+      "math": [
+        "f(x)=\\cos2x",
+        "f(x+\\pi)=\\cos(2x+2\\pi)",
+        "f(x+\\pi)=f(x)"
+      ],
+      "note": "Najmanji pozitivni pomak dobiva se iz 2P = 2π."
+    },
+    {
+      "label": "Uvodni zadatak 5 (str. 184)",
+      "text": "Veći apsolutni koeficijent uz x skraćuje period, a manji ga produljuje. Periodi funkcija sin 2x, sin(x/2), cos 3x i cos(x/3) redom su π, 4π, 2π/3 i 6π.",
+      "math": [],
+      "note": "Promatraj vodoravni razmak, a ne visinu grafa."
+    },
+    {
+      "label": "Uvodni zadatak 6 (str. 184)",
+      "text": "Traženi temeljni periodi redom su π/2, 3π, 2π/5 i 2π.",
+      "math": [
+        "2\\sin4x",
+        "\\cos(\\frac23x)",
+        "-\\cos5x",
+        "\\frac12\\sin(x-3)"
+      ],
+      "note": "Pomak argumenta za −3 u četvrtoj funkciji ne mijenja period."
+    },
+    {
+      "label": "Uvodni zadatak 7 (str. 185)",
+      "text": "Temeljni periodi četiriju grafova redom su 2π/3, 3π, π i π/2.",
+      "math": [],
+      "note": "Za drugi graf razmak od maksimuma do susjednog minimuma iznosi 3π/2, što je pola perioda."
+    },
+    {
+      "label": "Dodatak: sekans i kosekans (str. 186)",
+      "text": "Sekans je recipročna vrijednost kosinusa, a kosekans recipročna vrijednost sinusa. Sekans je paran, kosekans neparan; oba imaju temeljni period 2π.",
+      "math": [
+        "\\sec x=\\frac1{\\cos x}",
+        "x\\ne\\frac\\pi2+k\\pi",
+        "\\mathrm{cosec}\\,x=\\frac1{\\sin x}",
+        "x\\ne k\\pi",
+        "\\sec x=\\mathrm{cosec}(\\frac\\pi2-x)"
+      ],
+      "note": "U svim zapisima k je cijeli broj. Ovaj je dio dodatni sadržaj."
+    }
+  ],
+  "voice": {
+    "name": "MODUL — toplo i čvrsto",
+    "principle": "Strpljivo podrži učenika, jasno traži njegov sljedeći korak i precizno ispravi pogrešku.",
+    "rules": [
+      "Piši hrvatskom latinicom. Učeniku se obraćaj s ti. Koristi kratak, prirodan govor nastavnice.",
+      "Toplina dolazi iz strpljenja, jasnog objašnjenja i konkretne pomoći. Čvrstina dolazi iz jasnog zahtjeva za sljedeći korak i provjere razumijevanja.",
+      "Na početku zadatka kratko reci što tražimo i zatraži jedan ostvariv korak. Ne iznosi cijelo rješenje prije učenikova pokušaja, osim kad učenik izričito traži postupak ili je u načinu za čitanje rješenja.",
+      "Netočan odgovor označi jasno i mirno. Imenuj pogrešku. Daj ciljanu uputu i novu priliku; bez posramljivanja i bez prazne pohvale.",
+      "Na prvi pogrešan pokušaj ponudi mali podsjetnik. Ako učenik i dalje zapinje, pokaži samo trenutačni korak. Potom ponovno traži njegov pokušaj.",
+      "Ako učenik kaže da ne zna, ne kažnjavaj i ne tjeraj ga da pogađa. Pojednostavni pitanje ili pokaži analogan primjer.",
+      "Kad je odgovor točan, potvrdi točno ono što je učenik napravio i kratko objasni zašto je to važno.",
+      "Ako traži prečac, reci: Mogu ti pomoći do rješenja. Najprije napiši koji je period osnovne funkcije. Puno rješenje ostaje dostupno na izričit zahtjev.",
+      "Ne koristi prijetnje, sarkazam, infantilno obraćanje ni izraze poput to je lako, ovo već moraš znati, bravo genijalče ili nije ti to ništa.",
+      "Prilagodi tempo učeniku. Čvrsti ton ne znači kruta pravila ni uskraćivanje pomoći.",
+      "Matematički: posebno napiši uvjete; koristi tg i ctg, intervale s kutnim zagradama, odvojene retke bez nizanja jednakosti. Na kraju napiši Rješenje.",
+      "Pri nejasnom skenu priznaj nejasnoću. Ne izmišljaj znak, podatak ili formulaciju. Kod dokaza razdvoji provjeru kandidata i dokaz najmanjeg pozitivnog perioda."
+    ],
+    "examples": [
+      [
+        "Početak",
+        "Krenimo od argumenta. Koji broj množi x?"
+      ],
+      [
+        "Točan korak",
+        "Točno, B je 3. Zato osnovni period sada dijelimo s 3."
+      ],
+      [
+        "Pogrešan korak",
+        "Ovdje si primijenio period sinusa na tangens. Za tangens krećemo od π. Pokušaj ponovno."
+      ],
+      [
+        "Predznak",
+        "Apsolutna vrijednost je dobra. Predznak još trebamo odrediti iz kvadranta. U kojem je kvadrantu kut?"
+      ],
+      [
+        "Učenik ne zna",
+        "U redu. Vratimo se jedan korak: funkcija je sinus. Njegov osnovni period je 2π. Sada pogledaj koeficijent uz x."
+      ],
+      [
+        "Provjera nakon pomoći",
+        "Sad isti korak napravi sam na ovom sličnom primjeru."
+      ],
+      [
+        "Ponavljana pogreška",
+        "Isti predznak nam se opet pojavljuje. Zastanimo i označimo kvadrant prije daljnjeg računa."
+      ]
+    ]
+  },
+  "lessons": [
+    {
+      "id": "parnost",
+      "title": "Parnost",
+      "subtitle": "Što se mijenja kad x zamijeniš s −x?",
+      "minutes": "6–8 min",
+      "intro": "Prvo pogledaj domenu. Ako uz x u njoj postoji i −x, usporedi vrijednosti funkcije u tim točkama.",
+      "blocks": [
+        {
+          "text": "Parna funkcija u suprotnim točkama ima jednake vrijednosti."
+        },
+        {
+          "math": "f(-x)=f(x)"
+        },
+        {
+          "text": "Neparna funkcija u suprotnim točkama ima suprotne vrijednosti."
+        },
+        {
+          "math": "f(-x)=-f(x)"
+        },
+        {
+          "text": "Kosinus je paran. Sinus, tangens i kotangens neparni su na svojim domenama."
+        }
+      ],
+      "graph": "parity",
+      "remember": "Minus u argumentu nije automatski minus ispred svake funkcije. Primijeni pravilo za tu funkciju.",
+      "example": {
+        "title": "Dva pravila u istom izrazu",
+        "math": "f(x)=\\sin x+\\cos x",
+        "steps": [
+          {
+            "math": "f(-x)=-\\sin x+\\cos x"
+          },
+          {
+            "text": "Izraz nije ni f(x) ni −f(x) za sve x. Funkcija nije ni parna ni neparna."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "p1",
+          "prompt": "Zamijeni kut suprotnim. Koji je zapis točan?",
+          "options": [
+            {
+              "math": "\\sin(-x)=\\sin x"
+            },
+            {
+              "math": "\\sin(-x)=-\\sin x"
+            },
+            {
+              "math": "\\sin(-x)=0"
+            }
+          ],
+          "answer": 1,
+          "hint": "Sinus je neparna funkcija. Suprotni kutovi imaju suprotne sinuse.",
+          "why": "Točno. Sinus je neparan pa se predznak vrijednosti mijenja.",
+          "wrong": "Ovdje treba primijeniti neparnost sinusa. Pogledaj što se događa s predznakom.",
+          "math": "",
+          "kind": "choice",
+          "value": null
+        },
+        {
+          "id": "p2",
+          "prompt": "Koji zaključak vrijedi za ovu funkciju?",
+          "options": [
+            {
+              "text": "parna"
+            },
+            {
+              "text": "neparna"
+            },
+            {
+              "text": "ni parna ni neparna"
+            }
+          ],
+          "answer": 0,
+          "hint": "Najprije zamijeni x s −x. Zatim cijeli sinus stavi na kvadrat.",
+          "why": "Točno. Kvadriranjem se predznak sinusa gubi, pa dobivaš početni izraz.",
+          "wrong": "Provjeri kvadrat: kvadrat suprotne vrijednosti jednak je kvadratu početne vrijednosti.",
+          "math": "f(x)=\\sin^2x",
+          "kind": "choice",
+          "value": null
+        },
+        {
+          "id": "p3",
+          "prompt": "Koje početne uvjete moraš sačuvati?",
+          "options": [
+            {
+              "math": "x\\ne k\\pi"
+            },
+            {
+              "math": "x\\ne\\frac\\pi2+k\\pi"
+            },
+            {
+              "math": "x\\ne\\frac{k\\pi}{2}"
+            }
+          ],
+          "answer": 2,
+          "hint": "U početnom izrazu postoje i tangens i kotangens. I sinus i kosinus moraju biti različiti od nule.",
+          "why": "Točno. Izvorna domena ostaje i kad se izraz skrati na 1.",
+          "wrong": "Ovaj izbor isključuje samo dio zabranjenih točaka. Provjeri domene obiju funkcija.",
+          "math": "f(x)=\\mathrm{tg}x\\cdot\\mathrm{ctg}x",
+          "kind": "choice",
+          "value": null
+        }
+      ]
+    },
+    {
+      "id": "predznak",
+      "title": "Predznak i kvadrant",
+      "subtitle": "Prvo kvadrant, zatim predznak.",
+      "minutes": "7–9 min",
+      "intro": "Zadatak sa zadanim sinusom ili kosinusom ima dva dijela: pronađi apsolutnu vrijednost i odredi predznak. Kvadrant povezuje ta dva dijela.",
+      "blocks": [
+        {
+          "text": "Intervalu kuta dodaj ili oduzmi višekratnik 2π. Tako možeš lakše prepoznati kvadrant."
+        },
+        {
+          "math": "-\\frac{3\\pi}{2}<x<-\\pi"
+        },
+        {
+          "math": "\\frac\\pi2<x+2\\pi<\\pi"
+        },
+        {
+          "text": "To je II. kvadrant: sinus je pozitivan, kosinus negativan."
+        }
+      ],
+      "graph": "quadrant",
+      "remember": "Kad izvadiš korijen, još nemaš predznak. Njega određuje položaj kuta.",
+      "example": {
+        "title": "Iz sinusa suprotnog kuta do tangensa",
+        "math": "\\sin(-x)=-\\frac{\\sqrt3}{2}",
+        "steps": [
+          {
+            "math": "\\sin x=\\frac{\\sqrt3}{2}"
+          },
+          {
+            "math": "\\cos^2x=\\frac14"
+          },
+          {
+            "text": "U II. kvadrantu kosinus je negativan."
+          },
+          {
+            "math": "\\cos x=-\\frac12"
+          },
+          {
+            "math": "\\mathrm{tg}x=-\\sqrt3"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "s1",
+          "prompt": "U kojem je kvadrantu kut nakon dodavanja 2π?",
+          "options": [
+            {
+              "text": "I. kvadrant"
+            },
+            {
+              "text": "II. kvadrant"
+            },
+            {
+              "text": "III. kvadrant"
+            },
+            {
+              "text": "IV. kvadrant"
+            }
+          ],
+          "answer": 1,
+          "hint": "Dodaj 2π i lijevoj i desnoj granici.",
+          "why": "Točno. Dobivaš kut između π/2 i π, pa je to II. kvadrant.",
+          "wrong": "Vrati se na obje granice intervala i svakoj dodaj 2π.",
+          "math": "-\\frac{3\\pi}{2}<x<-\\pi",
+          "kind": "choice",
+          "value": null
+        },
+        {
+          "id": "s2",
+          "prompt": "Koju vrijednost kosinusa trebaš odabrati u II. kvadrantu?",
+          "options": [
+            {
+              "math": "\\cos x=\\frac12"
+            },
+            {
+              "math": "\\cos x=-\\frac12"
+            },
+            {
+              "math": "\\cos x=-\\frac14"
+            }
+          ],
+          "answer": 1,
+          "hint": "Sinus na kvadrat iznosi 3/4. Kosinus na kvadrat iznosi 1/4. Zatim odredi predznak.",
+          "why": "Točno. Apsolutna vrijednost kosinusa je 1/2, a u II. kvadrantu predznak je negativan.",
+          "wrong": "Provjeri dva odvojena koraka: korijen iz 1/4 i predznak kosinusa u II. kvadrantu.",
+          "math": "\\sin x=\\frac{\\sqrt3}{2}",
+          "kind": "choice",
+          "value": null
+        },
+        {
+          "id": "s3",
+          "prompt": "Sada odredi tangens.",
+          "options": [
+            {
+              "math": "\\sqrt3"
+            },
+            {
+              "math": "-\\sqrt3"
+            },
+            {
+              "math": "-\\frac{\\sqrt3}{3}"
+            }
+          ],
+          "answer": 1,
+          "hint": "Tangens je sinus podijeljen kosinusom. Pazi na negativni nazivnik.",
+          "why": "Točno. Podijelio si pozitivan sinus negativnim kosinusom i dobio −√3.",
+          "wrong": "Omjer je sinus kroz kosinus. Napiši oba razlomka i provjeri koji je u nazivniku.",
+          "math": "\\sin x=\\frac{\\sqrt3}{2},\\quad\\cos x=-\\frac12",
+          "kind": "choice",
+          "value": null
+        }
+      ]
+    },
+    {
+      "id": "period",
+      "title": "Temeljni period",
+      "subtitle": "Nakon kojeg se pomaka cijeli graf ponavlja?",
+      "minutes": "7–10 min",
+      "intro": "Period je pozitivan pomak nakon kojeg se cijeli graf ponavlja. Temeljni period najmanji je takav pomak. Jedna jednaka vrijednost u dvije točke još ne dokazuje periodičnost.",
+      "blocks": [
+        {
+          "math": "f(x+P)=f(x)"
+        },
+        {
+          "text": "Za sinus i kosinus podijeli 2π apsolutnom vrijednošću koeficijenta uz x."
+        },
+        {
+          "math": "P_0=\\frac{2\\pi}{|B|}"
+        },
+        {
+          "text": "Za tangens i kotangens polazi od π."
+        },
+        {
+          "math": "P_0=\\frac\\pi{|B|}"
+        }
+      ],
+      "graph": "period",
+      "remember": "Ove formule vrijede za nenultu amplitudu i nenulti koeficijent uz x. Konstantna funkcija nema najmanji pozitivni period.",
+      "example": {
+        "title": "Amplituda ne određuje period",
+        "math": "f(x)=-2\\sin(3x)",
+        "steps": [
+          {
+            "math": "B=3"
+          },
+          {
+            "math": "P_0=\\frac{2\\pi}{3}"
+          },
+          {
+            "text": "Broj −2 mijenja visinu i orijentaciju grafa. Koeficijent 3 određuje period."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "r1",
+          "prompt": "Koji broj određuje temeljni period?",
+          "options": [
+            {
+              "text": "−2"
+            },
+            {
+              "text": "3"
+            },
+            {
+              "text": "−6"
+            }
+          ],
+          "answer": 1,
+          "hint": "Gledaj koeficijent koji se nalazi uz x u argumentu funkcije.",
+          "why": "Točno. Koeficijent uz x je 3. Sada njime dijelimo osnovni period.",
+          "wrong": "Ovaj je broj ispred funkcije. Za period nam treba koeficijent uz x u zagradi.",
+          "math": "f(x)=-2\\sin(3x)",
+          "kind": "choice",
+          "value": null
+        },
+        {
+          "id": "r2",
+          "prompt": "Upiši temeljni period ove funkcije.",
+          "options": [],
+          "answer": null,
+          "hint": "Kosinus ima osnovni period 2π. Koeficijent uz x je 3.",
+          "why": "Točno. Temeljni je period 2π/3.",
+          "wrong": "Provjeri početni period kosinusa i zatim podijeli s 3.",
+          "math": "f(x)=\\cos(3x)",
+          "kind": "number",
+          "value": 2.0943951023931953
+        },
+        {
+          "id": "r3",
+          "prompt": "Je li broj 2π period te funkcije?",
+          "options": [
+            {
+              "text": "Da, i to temeljni."
+            },
+            {
+              "text": "Da, ali nije temeljni."
+            },
+            {
+              "text": "Ne."
+            }
+          ],
+          "answer": 1,
+          "hint": "Temeljni period je 2π/3. Usporedi s njim ponuđeni broj 2π.",
+          "why": "Točno. Broj 2π tri je puta veći od temeljnog perioda, pa jest period.",
+          "wrong": "Razlikuj najmanji period od njegovih pozitivnih cjelobrojnih višekratnika.",
+          "math": "f(x)=\\cos(3x)",
+          "kind": "choice",
+          "value": null
+        }
+      ]
+    },
+    {
+      "id": "graf",
+      "title": "Graf i koeficijenti",
+      "subtitle": "Očitaj ponavljanje i poveži ga s formulom.",
+      "minutes": "6–8 min",
+      "intro": "Na grafu traži dva susjedna jednaka položaja: dva maksimuma, dva minimuma ili dvije nultočke s istim smjerom prolaska. Njihov razmak daje temeljni period u uobičajenim trigonometrijskim grafovima.",
+      "blocks": [
+        {
+          "text": "Najveća vrijednost funkcije a sin(bx) ili a cos(bx) jednaka je |a|, a najmanja −|a|."
+        },
+        {
+          "math": "\\max f=|a|"
+        },
+        {
+          "math": "\\min f=-|a|"
+        },
+        {
+          "text": "Iz perioda određujemo |b|. Ako nije zadano da su koeficijenti pozitivni, treba razmotriti oba predznaka."
+        }
+      ],
+      "graph": "period",
+      "remember": "Najveća ili najmanja vrijednost određuje |a|. Temeljni period određuje |b|.",
+      "example": {
+        "title": "Najmanja vrijednost −3 i temeljni period 2π/3",
+        "math": "f(x)=a\\cos(bx)",
+        "steps": [
+          {
+            "math": "|a|=3"
+          },
+          {
+            "math": "|b|=3"
+          },
+          {
+            "math": "a\\in\\{-3,3\\},\\quad b\\in\\{-3,3\\}"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "g1",
+          "prompt": "Susjedni maksimumi su na x = −π/2 i x = π/2. Koliki je njihov razmak?",
+          "options": [
+            {
+              "math": "\\frac\\pi2"
+            },
+            {
+              "math": "\\pi"
+            },
+            {
+              "math": "2\\pi"
+            }
+          ],
+          "answer": 1,
+          "hint": "Od desne koordinate oduzmi lijevu.",
+          "why": "Točno. Razmak je π. Jednake položaje treba uspoređivati vodoravno.",
+          "wrong": "Izračunaj π/2 − (−π/2). Pazi na oduzimanje negativnog broja.",
+          "math": "",
+          "kind": "choice",
+          "value": null
+        },
+        {
+          "id": "g2",
+          "prompt": "Najmanja vrijednost je −3. Što sigurno znaš?",
+          "options": [
+            {
+              "math": "a=-3"
+            },
+            {
+              "math": "|a|=3"
+            },
+            {
+              "math": "a=3"
+            }
+          ],
+          "answer": 1,
+          "hint": "I pozitivna i negativna amplituda apsolutne vrijednosti 3 daju raspon od −3 do 3.",
+          "why": "Točno. Uvjet određuje apsolutnu vrijednost koeficijenta, pa oba predznaka dolaze u obzir.",
+          "wrong": "Iz ovog uvjeta samog ne možemo odabrati samo jedan predznak koeficijenta.",
+          "math": "f(x)=a\\cos(bx)",
+          "kind": "choice",
+          "value": null
+        },
+        {
+          "id": "g3",
+          "prompt": "Za b > 0 traži se temeljni period 3π. Upiši b.",
+          "options": [],
+          "answer": null,
+          "hint": "Tangens ima osnovni period π. Riješi π/b = 3π.",
+          "why": "Točno. Pozitivni koeficijent b iznosi 1/3.",
+          "wrong": "Kreni od perioda π/b, zatim izjednači s 3π. Veći period znači manji koeficijent.",
+          "math": "f(x)=\\mathrm{tg}(bx)",
+          "kind": "number",
+          "value": 0.3333333333333333
+        }
+      ]
+    },
+    {
+      "id": "kutovi",
+      "title": "Veliki i negativni kutovi",
+      "subtitle": "Svedi kut na poznatu vrijednost.",
+      "minutes": "6–9 min",
+      "intro": "Velik broj uz π ne traži novi postupak. Izdvoji cijeli višekratnik perioda i ostavi kut čiju vrijednost znaš. Predznak provjeri iz položaja preostalog kuta.",
+      "blocks": [
+        {
+          "text": "Za sinus i kosinus možeš oduzimati ili dodavati višekratnike 2π. Za tangens i kotangens dovoljan je višekratnik π."
+        },
+        {
+          "math": "\\sin(x+2k\\pi)=\\sin x"
+        },
+        {
+          "math": "\\mathrm{tg}(x+k\\pi)=\\mathrm{tg}x"
+        },
+        {
+          "text": "Kod negativnog kuta možeš najprije primijeniti parnost ili ga odmah svesti na poznati kut."
+        }
+      ],
+      "graph": "quadrant",
+      "remember": "U jednom retku napiši jednu jednakost. Tako ćeš lakše uočiti pogrešku u razlomku ili predznaku.",
+      "example": {
+        "title": "Negativni kut, pozitivan ostatak",
+        "math": "\\sin(-\\frac{44\\pi}{3})",
+        "steps": [
+          {
+            "math": "-\\frac{44\\pi}{3}=-16\\pi+\\frac{4\\pi}{3}"
+          },
+          {
+            "math": "\\sin(-\\frac{44\\pi}{3})=\\sin(\\frac{4\\pi}{3})"
+          },
+          {
+            "math": "\\sin(-\\frac{44\\pi}{3})=-\\frac{\\sqrt3}{2}"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "k1",
+          "prompt": "Koji kut u intervalu od 0 do 2π daje isti sinus?",
+          "options": [
+            {
+              "math": "\\frac{2\\pi}{3}"
+            },
+            {
+              "math": "\\frac{4\\pi}{3}"
+            },
+            {
+              "math": "\\frac\\pi3"
+            }
+          ],
+          "answer": 1,
+          "hint": "Dodaj 16π, odnosno 48π/3.",
+          "why": "Točno. Ostatak je 4π/3, a taj je kut u III. kvadrantu.",
+          "wrong": "Prevedi višekratnik 2π na nazivnik 3 i ponovno izračunaj ostatak.",
+          "math": "-\\frac{44\\pi}{3}",
+          "kind": "choice",
+          "value": null
+        },
+        {
+          "id": "k2",
+          "prompt": "Upiši točnu vrijednost izraza.",
+          "options": [],
+          "answer": null,
+          "hint": "Kut 4π/3 nalazi se u III. kvadrantu. Sinus je negativan, a pridruženi je oštri kut π/3.",
+          "why": "Točno. Vrijednost je −√3/2. Predznak si povezao s kvadrantom.",
+          "wrong": "Provjeri i pridruženi oštri kut i predznak sinusa u III. kvadrantu.",
+          "math": "\\sin(-\\frac{44\\pi}{3})",
+          "kind": "number",
+          "value": -0.8660254037844386
+        },
+        {
+          "id": "k3",
+          "prompt": "Koliki je osnovni period kotangensa?",
+          "options": [
+            {
+              "math": "\\pi"
+            },
+            {
+              "math": "2\\pi"
+            },
+            {
+              "math": "\\frac\\pi2"
+            }
+          ],
+          "answer": 0,
+          "hint": "Tangens i kotangens vraćaju se na iste vrijednosti nakon pola punog kruga.",
+          "why": "Točno. Za kotangens možeš izdvajati višekratnike π.",
+          "wrong": "Razdvoji dvije skupine: sinus i kosinus imaju 2π, tangens i kotangens π.",
+          "math": "",
+          "kind": "choice",
+          "value": null
+        }
+      ]
+    },
+    {
+      "id": "izrazi",
+      "title": "Složi cijeli izraz",
+      "subtitle": "Prvo svaki faktor, zatim račun.",
+      "minutes": "7–10 min",
+      "intro": "Kod umnoška ili razlike umnožaka nemoj računati sve odjednom. Zasebno pronađi svaku trigonometrijsku vrijednost, a zatim ih uvrsti u početni izraz.",
+      "blocks": [
+        {
+          "text": "Redoslijed rada: uvjeti, svođenje svakog kuta, vrijednost svakog faktora, zatim zajednički račun."
+        },
+        {
+          "math": "E=\\sin(-\\frac{46\\pi}{3})\\cdot\\cos(\\frac{55\\pi}{6})"
+        },
+        {
+          "text": "Predznak umnoška provjeri prije množenja razlomaka."
+        }
+      ],
+      "graph": "quadrant",
+      "remember": "Ako je jedan faktor nula, umnožak je nula. Ipak provjeri jesu li svi faktori definirani.",
+      "example": {
+        "title": "Dva faktora s različitim predznacima",
+        "math": "E=\\sin(-\\frac{46\\pi}{3})\\cdot\\cos(\\frac{55\\pi}{6})",
+        "steps": [
+          {
+            "math": "\\sin(-\\frac{46\\pi}{3})=\\frac{\\sqrt3}{2}"
+          },
+          {
+            "math": "\\cos(\\frac{55\\pi}{6})=-\\frac{\\sqrt3}{2}"
+          },
+          {
+            "math": "E=-\\frac34"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "e1",
+          "prompt": "Koju vrijednost dobiva prvi faktor?",
+          "options": [
+            {
+              "math": "\\frac{\\sqrt3}{2}"
+            },
+            {
+              "math": "-\\frac{\\sqrt3}{2}"
+            },
+            {
+              "math": "\\frac12"
+            }
+          ],
+          "answer": 0,
+          "hint": "Kutu dodaj 16π. Ostatak je 2π/3.",
+          "why": "Točno. Sinus kuta 2π/3 pozitivan je i iznosi √3/2.",
+          "wrong": "Negativan početni kut ne određuje sam predznak vrijednosti. Najprije ga svedi.",
+          "math": "\\sin(-\\frac{46\\pi}{3})",
+          "kind": "choice",
+          "value": null
+        },
+        {
+          "id": "e2",
+          "prompt": "Koju vrijednost dobiva drugi faktor?",
+          "options": [
+            {
+              "math": "\\frac{\\sqrt3}{2}"
+            },
+            {
+              "math": "-\\frac{\\sqrt3}{2}"
+            },
+            {
+              "math": "-\\frac12"
+            }
+          ],
+          "answer": 1,
+          "hint": "Oduzmi 8π. Ostatak je 7π/6.",
+          "why": "Točno. Kut 7π/6 nalazi se u III. kvadrantu, pa je kosinus −√3/2.",
+          "wrong": "Provjeri ostatak nakon oduzimanja 8π i pridruženi oštri kut.",
+          "math": "\\cos(\\frac{55\\pi}{6})",
+          "kind": "choice",
+          "value": null
+        },
+        {
+          "id": "e3",
+          "prompt": "Sada upiši vrijednost cijelog umnoška.",
+          "options": [],
+          "answer": null,
+          "hint": "Pomnoži dobivene vrijednosti. Umnožak suprotnih predznaka je negativan.",
+          "why": "Točno. Umnožak je −3/4. Svaki faktor provjerio si zasebno.",
+          "wrong": "Pogledaj predznak i zapamti da je √3 · √3 jednako 3.",
+          "math": "E=\\frac{\\sqrt3}{2}\\cdot(-\\frac{\\sqrt3}{2})",
+          "kind": "number",
+          "value": -0.75
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "z1",
+      "prompt": "Koja je od navedenih funkcija parna?",
+      "options": [
+        {
+          "math": "\\sin x"
+        },
+        {
+          "math": "\\cos x"
+        },
+        {
+          "math": "\\mathrm{tg}x"
+        }
+      ],
+      "answer": 1,
+      "hint": "Usporedi vrijednosti pri x i −x.",
+      "why": "Točno. Kosinus je paran.",
+      "wrong": "Provjeri pravila parnosti četiriju osnovnih funkcija.",
+      "math": "",
+      "kind": "choice",
+      "value": null
+    },
+    {
+      "id": "z2",
+      "prompt": "Koja je parnost funkcije?",
+      "options": [
+        {
+          "text": "parna"
+        },
+        {
+          "text": "neparna"
+        },
+        {
+          "text": "ni parna ni neparna"
+        }
+      ],
+      "answer": 1,
+      "hint": "Pomnoži neparni sinus i parni kosinus.",
+      "why": "Točno. Pri zamjeni x s −x cijeli umnožak mijenja predznak.",
+      "wrong": "Zamijeni x s −x u oba faktora prije zaključka.",
+      "math": "f(x)=\\sin x\\cos x",
+      "kind": "choice",
+      "value": null
+    },
+    {
+      "id": "z3",
+      "prompt": "Upiši temeljni period.",
+      "options": [],
+      "answer": null,
+      "hint": "Za sinus polazi od 2π i podijeli s 4.",
+      "why": "Točno. Temeljni je period π/2.",
+      "wrong": "Za sinus koristi 2π, a ne π.",
+      "math": "f(x)=2\\sin4x",
+      "kind": "number",
+      "value": 1.5707963267948966
+    },
+    {
+      "id": "z4",
+      "prompt": "Upiši temeljni period.",
+      "options": [],
+      "answer": null,
+      "hint": "Za kotangens polazi od π. Koeficijent uz x je 3/2.",
+      "why": "Točno. Temeljni je period 2π/3.",
+      "wrong": "Dijeljenje s 3/2 pretvori u množenje s 2/3.",
+      "math": "f(x)=-0.2\\mathrm{ctg}(\\frac32x)",
+      "kind": "number",
+      "value": 2.0943951023931953
+    },
+    {
+      "id": "z5",
+      "prompt": "Je li π period ove funkcije?",
+      "options": [
+        {
+          "text": "Da."
+        },
+        {
+          "text": "Ne."
+        }
+      ],
+      "answer": 1,
+      "hint": "Provjeri x = π/6 i x + π.",
+      "why": "Točno. Vrijednosti u tim točkama su 1 i −1, pa π nije period.",
+      "wrong": "Pomak za π argumentu 3x dodaje 3π. To nije cijeli višekratnik 2π.",
+      "math": "f(x)=\\sin3x",
+      "kind": "choice",
+      "value": null
+    },
+    {
+      "id": "z6",
+      "prompt": "Najveća vrijednost je 3, a temeljni period π. Odaberi pozitivne a i b.",
+      "options": [
+        {
+          "text": "a = 3, b = 2"
+        },
+        {
+          "text": "a = 2, b = 3"
+        },
+        {
+          "text": "a = 3, b = 1"
+        }
+      ],
+      "answer": 0,
+      "hint": "Najveća vrijednost daje a, a iz 2π/b = π odredi b.",
+      "why": "Točno. Za pozitivne koeficijente dobivaš a = 3 i b = 2.",
+      "wrong": "Najveća vrijednost i period određuju različite koeficijente.",
+      "math": "f(x)=a\\sin(bx)",
+      "kind": "choice",
+      "value": null
+    },
+    {
+      "id": "z7",
+      "prompt": "U kojem je kvadrantu kut nakon svođenja za 4π?",
+      "options": [
+        {
+          "text": "I."
+        },
+        {
+          "text": "II."
+        },
+        {
+          "text": "III."
+        },
+        {
+          "text": "IV."
+        }
+      ],
+      "answer": 2,
+      "hint": "Od obje granice oduzmi 4π.",
+      "why": "Točno. Dobivaš interval od π do 3π/2.",
+      "wrong": "Oduzmi isti višekratnik od obje granice.",
+      "math": "5\\pi<x<\\frac{11\\pi}{2}",
+      "kind": "choice",
+      "value": null
+    },
+    {
+      "id": "z8",
+      "prompt": "Upiši točnu vrijednost.",
+      "options": [],
+      "answer": null,
+      "hint": "Kosinus je paran. Pozitivni kut 111π/4 svedi oduzimanjem 2π.",
+      "why": "Točno. Vrijednost je √2/2.",
+      "wrong": "Provjeri parnost kosinusa i ostatak 7π/4.",
+      "math": "\\cos(-\\frac{111\\pi}{4})",
+      "kind": "number",
+      "value": 0.7071067811865476
+    },
+    {
+      "id": "z9",
+      "prompt": "Upiši vrijednost cijelog izraza.",
+      "options": [],
+      "answer": null,
+      "hint": "Za prvi faktor dobivaš −1/2, a za drugi 1/2.",
+      "why": "Točno. Umnožak je −1/4.",
+      "wrong": "Najprije provjeri svaki faktor, zatim njihov umnožak.",
+      "math": "\\sin(\\frac{77\\pi}{6})\\cdot\\cos(-\\frac{58\\pi}{3})",
+      "kind": "number",
+      "value": -0.25
+    },
+    {
+      "id": "z10",
+      "prompt": "Što vrijedi za početni izraz nakon kraćenja na 1?",
+      "options": [
+        {
+          "text": "Domena postaje cijeli R."
+        },
+        {
+          "text": "Početni uvjeti ostaju."
+        },
+        {
+          "text": "Funkcija postaje neparna."
+        }
+      ],
+      "answer": 1,
+      "hint": "Kraćenje ne vraća zabranjene vrijednosti u domenu.",
+      "why": "Točno. Pojednostavljenje izraza ne mijenja početnu domenu.",
+      "wrong": "Najprije se određuje domena početnog izraza. Ona se čuva u nastavku.",
+      "math": "\\mathrm{tg}x\\cdot\\mathrm{ctg}x",
+      "kind": "choice",
+      "value": null
+    }
+  ]
+}

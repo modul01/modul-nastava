@@ -1,0 +1,70 @@
+{
+  "id": "TRIG-SV-L02",
+  "oznaka": "4.3.2",
+  "cjelina": "4.3",
+  "naziv": "Predznak i kvadrant",
+  "podnaslov": "Prvo kvadrant, zatim predznak.",
+  "redoslijed": 2,
+  "status": "uvezeno_za_provjeru",
+  "objava": "provjeriti",
+  "uvod": "lekcije/TRIG-SV-L02/uvod.tex",
+  "teorija": "lekcije/TRIG-SV-L02/teorija.tex",
+  "podsjetnik": "lekcije/TRIG-SV-L02/podsjetnik.tex",
+  "vizualizacija": "quadrant",
+  "primjer": {
+    "naziv": "Iz sinusa suprotnog kuta do tangensa",
+    "zadatak": "lekcije/TRIG-SV-L02/primjer-zadatak.tex",
+    "rjesenje": "lekcije/TRIG-SV-L02/primjer-rjesenje.tex"
+  },
+  "pitanja": [
+    {
+      "id": "s1",
+      "pitanje": "lekcije/TRIG-SV-L02/pitanja/s1/pitanje.tex",
+      "formula": "lekcije/TRIG-SV-L02/pitanja/s1/formula.tex",
+      "vrsta": "choice",
+      "tocan_indeks": 1,
+      "brojcana_vrijednost": null,
+      "opcije": [
+        "lekcije/TRIG-SV-L02/pitanja/s1/opcija-01.tex",
+        "lekcije/TRIG-SV-L02/pitanja/s1/opcija-02.tex",
+        "lekcije/TRIG-SV-L02/pitanja/s1/opcija-03.tex",
+        "lekcije/TRIG-SV-L02/pitanja/s1/opcija-04.tex"
+      ],
+      "pomoc": "lekcije/TRIG-SV-L02/pitanja/s1/pomoc.tex",
+      "tocno": "lekcije/TRIG-SV-L02/pitanja/s1/tocno.tex",
+      "netocno": "lekcije/TRIG-SV-L02/pitanja/s1/netocno.tex"
+    },
+    {
+      "id": "s2",
+      "pitanje": "lekcije/TRIG-SV-L02/pitanja/s2/pitanje.tex",
+      "formula": "lekcije/TRIG-SV-L02/pitanja/s2/formula.tex",
+      "vrsta": "choice",
+      "tocan_indeks": 1,
+      "brojcana_vrijednost": null,
+      "opcije": [
+        "lekcije/TRIG-SV-L02/pitanja/s2/opcija-01.tex",
+        "lekcije/TRIG-SV-L02/pitanja/s2/opcija-02.tex",
+        "lekcije/TRIG-SV-L02/pitanja/s2/opcija-03.tex"
+      ],
+      "pomoc": "lekcije/TRIG-SV-L02/pitanja/s2/pomoc.tex",
+      "tocno": "lekcije/TRIG-SV-L02/pitanja/s2/tocno.tex",
+      "netocno": "lekcije/TRIG-SV-L02/pitanja/s2/netocno.tex"
+    },
+    {
+      "id": "s3",
+      "pitanje": "lekcije/TRIG-SV-L02/pitanja/s3/pitanje.tex",
+      "formula": "lekcije/TRIG-SV-L02/pitanja/s3/formula.tex",
+      "vrsta": "choice",
+      "tocan_indeks": 1,
+      "brojcana_vrijednost": null,
+      "opcije": [
+        "lekcije/TRIG-SV-L02/pitanja/s3/opcija-01.tex",
+        "lekcije/TRIG-SV-L02/pitanja/s3/opcija-02.tex",
+        "lekcije/TRIG-SV-L02/pitanja/s3/opcija-03.tex"
+      ],
+      "pomoc": "lekcije/TRIG-SV-L02/pitanja/s3/pomoc.tex",
+      "tocno": "lekcije/TRIG-SV-L02/pitanja/s3/tocno.tex",
+      "netocno": "lekcije/TRIG-SV-L02/pitanja/s3/netocno.tex"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4d36aa">
+  <title>Od vrijednosti do kuta · MODUL</title>
+  <meta name="description" content="Sinus, kosinus, tangens i kotangens: kalkulator, brojevna kružnica i sva rješenja, korak po korak.">
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+  <a class="skip" href="#lesson">Preskoči na objašnjenje</a>
+  <header class="topbar">
+    <a class="brand" href="../"><span class="brand-icon" aria-hidden="true">m</span>MODUL</a>
+    <span class="header-note">matematika s razumijevanjem</span>
+    <a href="../" class="back-link">Svojstva funkcija</a>
+  </header>
+  <main>
+    <section class="intro">
+      <p class="eyebrow">Trigonometrijske jednadžbe</p>
+      <h1>Od vrijednosti do kuta</h1>
+      <p>Prvo rješenje pronađi kalkulatorom. Na kružnici pogledaj zašto ih ima još.</p>
+    </section>
+    <section class="controls" aria-label="Odabir jednadžbe">
+      <div class="function-tabs" role="tablist" aria-label="Trigonometrijska funkcija">
+        <button role="tab" id="tab-sin" data-fn="sin" aria-controls="lesson" aria-selected="false">sin x</button>
+        <button role="tab" id="tab-cos" data-fn="cos" aria-controls="lesson" aria-selected="true">cos x</button>
+        <button role="tab" id="tab-tg" data-fn="tg" aria-controls="lesson" aria-selected="false">tg x</button>
+        <button role="tab" id="tab-ctg" data-fn="ctg" aria-controls="lesson" aria-selected="false">ctg x</button>
+      </div>
+      <div class="value-controls">
+        <div class="value-group"><span class="control-label" id="value-label">Zadana vrijednost</span><div id="values" class="chips" role="group" aria-labelledby="value-label"></div></div>
+      </div>
+    </section>
+    <nav id="steps" class="step-nav" aria-label="Koraci rješavanja">
+      <button data-step="0" aria-current="step">Vrijednost + kalkulator</button><button data-step="1">Točke</button><button data-step="2">Sva rješenja</button>
+    </nav>
+    <section id="lesson" role="tabpanel" aria-labelledby="tab-cos" class="lesson-grid">
+      <article class="explanation">
+        <div id="step-content" aria-live="polite" aria-atomic="true"></div>
+        <div id="period-control" hidden>
+          <label for="period">Promijeni cijeli broj <i>k</i>: <output id="period-output">0</output></label>
+          <input type="range" id="period" min="-3" max="3" step="1" value="0">
+          <div class="period-result" id="period-result"></div>
+          <button id="animate" class="secondary">Prikaži obilazak</button>
+        </div>
+        <div class="navigation"><button id="prev" class="secondary">Prethodni korak</button><button id="next" class="primary">Sljedeći korak</button></div>
+      </article>
+      <figure class="circle-card">
+        <div class="figure-heading"><div id="equation" class="equation"></div><button id="enlarge" class="quiet">Uvećaj kružnicu</button></div>
+        <svg id="circle" viewBox="0 0 900 820" role="img" aria-labelledby="circle-title circle-description"></svg>
+        <div id="point-readout" class="point-readout"></div>
+        <figcaption id="caption"></figcaption>
+        <div class="legend"><span><i class="swatch blue"></i>Prvi kut</span><span><i class="swatch red"></i>Drugi kut</span><span><i class="swatch green"></i>Zadana vrijednost</span></div>
+        <label class="shade-toggle"><input type="checkbox" id="show-range" checked>Prikaži dio kružnice koji bira kalkulator</label>
+      </figure>
+    </section>
+    <details class="reference"><summary>Podsjetnik: kalkulator i dopušteni kutovi</summary><div id="reference-content"></div><p class="source">Izvori: <a href="https://support.casio.com/global/en/calc/manual/fx-570CW_991CW_en/advanced_calculations/hyperbolic_trigonometric.html" target="_blank" rel="noopener">Casio – tipke i kutne jedinice</a>, <a href="https://education.casio.co.uk/app/uploads/2022/08/Inverse-Trigonometric-Functions-Investigation-fx-CG50-7.pdf" target="_blank" rel="noopener">Casio – inverzne funkcije</a>. Za tan⁻¹ krajevi intervala nisu uključeni jer tangens ondje nije definiran.</p></details>
+  </main>
+  <footer>MODUL · Pogledaj kružnicu, obrazloži korak, zapiši sva rješenja.</footer>
+  <dialog id="circle-dialog"><div class="dialog-bar"><strong>Brojevna kružnica</strong><button id="close-dialog" class="secondary">Zatvori</button></div><div id="large-circle"></div><p id="large-caption"></p></dialog>
+  <script src="app.js?v=3"></script>
+</body>
+</html>

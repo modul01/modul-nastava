@@ -1,0 +1,103 @@
+{
+  "id": "TRIG-JED-0806",
+  "naziv": "Zadatak 8. (6)",
+  "oznaka_izvora": "4.5.8. (6)",
+  "izvor_id": "IZV-JED-STARI",
+  "stranica": null,
+  "lekcije": [
+    "TRIG-JED-L08"
+  ],
+  "programi": [],
+  "ishodi": [],
+  "status": "stariji_prototip",
+  "objava": "provjeriti",
+  "napomena": "zadaci/TRIG-JED-0806/napomena.tex",
+  "vizualizacije": [],
+  "podzadaci": [
+    {
+      "id": "TRIG-JED-0806-P01",
+      "oznaka": "",
+      "redoslijed": 1,
+      "tezina": null,
+      "tipovi": [],
+      "zadatak": "zadaci/TRIG-JED-0806/TRIG-JED-0806-P01/zadatak.tex",
+      "uvjeti": [],
+      "napomena": null,
+      "rjesenja": [
+        {
+          "id": "TRIG-JED-0806-P01-R01",
+          "metoda_id": null,
+          "glavno": true,
+          "rezultat": "zadaci/TRIG-JED-0806/TRIG-JED-0806-P01/rezultat.tex",
+          "koraci": [
+            {
+              "id": "TRIG-JED-0806-P01-R01-K01",
+              "redoslijed": 1,
+              "naslov": "Uvjeti",
+              "sadrzaj": "zadaci/TRIG-JED-0806/TRIG-JED-0806-P01/rjesenje/korak-01.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-JED-0806-P01-R01-K02",
+              "redoslijed": 2,
+              "naslov": "Uvodimo supstituciju",
+              "sadrzaj": "zadaci/TRIG-JED-0806/TRIG-JED-0806-P01/rjesenje/korak-02.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-JED-0806-P01-R01-K03",
+              "redoslijed": 3,
+              "naslov": "Rješavamo kvadratnu jednadžbu",
+              "sadrzaj": "zadaci/TRIG-JED-0806/TRIG-JED-0806-P01/rjesenje/korak-03.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-JED-0806-P01-R01-K04",
+              "redoslijed": 4,
+              "naslov": "Provjeravamo dobivene vrijednosti",
+              "sadrzaj": "zadaci/TRIG-JED-0806/TRIG-JED-0806-P01/rjesenje/korak-04.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-JED-0806-P01-R01-K05",
+              "redoslijed": 5,
+              "naslov": "Vraćamo supstituciju i rješavamo osnovne jednadžbe",
+              "sadrzaj": "zadaci/TRIG-JED-0806/TRIG-JED-0806-P01/rjesenje/korak-05.tex",
+              "podsjetnik": null,
+              "vizualizacije": [
+                {
+                  "id": "VIZ-JED-SVG",
+                  "pozicija": "uz_korak",
+                  "redoslijed": 1,
+                  "parametri": {
+                    "datoteka": "vizualizacije/stari-prototip/TRIG-JED-0806-K05-01.svg"
+                  }
+                },
+                {
+                  "id": "VIZ-JED-SVG",
+                  "pozicija": "uz_korak",
+                  "redoslijed": 2,
+                  "parametri": {
+                    "datoteka": "vizualizacije/stari-prototip/TRIG-JED-0806-K05-02.svg"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "TRIG-JED-0806-P01-R01-K06",
+              "redoslijed": 6,
+              "naslov": "Konačno rješenje",
+              "sadrzaj": "zadaci/TRIG-JED-0806/TRIG-JED-0806-P01/rjesenje/korak-06.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

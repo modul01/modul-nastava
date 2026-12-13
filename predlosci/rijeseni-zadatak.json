@@ -1,0 +1,11 @@
+{
+  "_opis": "Univerzalni predložak svih riješenih zadataka. Na mobitelu podsjetnik je uvijek ispod postupka; prethodni rezultati ostaju vidljivi.",
+  "racunalo": {"udio_postupka": 75, "podsjetnik": "desno", "navigacija": "dolje"},
+  "tablet": {"udio_postupka": 75, "podsjetnik": "desno", "navigacija": "dolje"},
+  "mobitel": {"udio_postupka": 70, "podsjetnik": "dolje", "navigacija": "dolje"},
+  "tekst_prethodni": "Prethodni korak",
+  "tekst_sljedeci": "Sljedeći korak →",
+  "polozaj_gumba": "rasporedi",
+  "prikazi_podsjetnik": true,
+  "prikaz_vizualizacije": "uz_korak"
+}

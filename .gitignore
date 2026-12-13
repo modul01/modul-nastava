@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+baza/katalog.sqlite
+web/
+objava/

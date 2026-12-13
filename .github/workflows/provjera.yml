@@ -1,0 +1,14 @@
+# Provjera izvornog koda na GitHubu, bez automatske javne objave.
+name: Provjera MODUL-a
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  provjera:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python skripte/izradi.py
+      - run: node --check web-izvor/app.js && node --check studio/studio.js
+      - run: python skripte/izradi.py --objava

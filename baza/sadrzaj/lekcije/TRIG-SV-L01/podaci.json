@@ -1,0 +1,69 @@
+{
+  "id": "TRIG-SV-L01",
+  "oznaka": "4.3.1",
+  "cjelina": "4.3",
+  "naziv": "Parnost",
+  "podnaslov": "Što se mijenja kad x zamijeniš s −x?",
+  "redoslijed": 1,
+  "status": "uvezeno_za_provjeru",
+  "objava": "provjeriti",
+  "uvod": "lekcije/TRIG-SV-L01/uvod.tex",
+  "teorija": "lekcije/TRIG-SV-L01/teorija.tex",
+  "podsjetnik": "lekcije/TRIG-SV-L01/podsjetnik.tex",
+  "vizualizacija": "parity",
+  "primjer": {
+    "naziv": "Dva pravila u istom izrazu",
+    "zadatak": "lekcije/TRIG-SV-L01/primjer-zadatak.tex",
+    "rjesenje": "lekcije/TRIG-SV-L01/primjer-rjesenje.tex"
+  },
+  "pitanja": [
+    {
+      "id": "p1",
+      "pitanje": "lekcije/TRIG-SV-L01/pitanja/p1/pitanje.tex",
+      "formula": null,
+      "vrsta": "choice",
+      "tocan_indeks": 1,
+      "brojcana_vrijednost": null,
+      "opcije": [
+        "lekcije/TRIG-SV-L01/pitanja/p1/opcija-01.tex",
+        "lekcije/TRIG-SV-L01/pitanja/p1/opcija-02.tex",
+        "lekcije/TRIG-SV-L01/pitanja/p1/opcija-03.tex"
+      ],
+      "pomoc": "lekcije/TRIG-SV-L01/pitanja/p1/pomoc.tex",
+      "tocno": "lekcije/TRIG-SV-L01/pitanja/p1/tocno.tex",
+      "netocno": "lekcije/TRIG-SV-L01/pitanja/p1/netocno.tex"
+    },
+    {
+      "id": "p2",
+      "pitanje": "lekcije/TRIG-SV-L01/pitanja/p2/pitanje.tex",
+      "formula": "lekcije/TRIG-SV-L01/pitanja/p2/formula.tex",
+      "vrsta": "choice",
+      "tocan_indeks": 0,
+      "brojcana_vrijednost": null,
+      "opcije": [
+        "lekcije/TRIG-SV-L01/pitanja/p2/opcija-01.tex",
+        "lekcije/TRIG-SV-L01/pitanja/p2/opcija-02.tex",
+        "lekcije/TRIG-SV-L01/pitanja/p2/opcija-03.tex"
+      ],
+      "pomoc": "lekcije/TRIG-SV-L01/pitanja/p2/pomoc.tex",
+      "tocno": "lekcije/TRIG-SV-L01/pitanja/p2/tocno.tex",
+      "netocno": "lekcije/TRIG-SV-L01/pitanja/p2/netocno.tex"
+    },
+    {
+      "id": "p3",
+      "pitanje": "lekcije/TRIG-SV-L01/pitanja/p3/pitanje.tex",
+      "formula": "lekcije/TRIG-SV-L01/pitanja/p3/formula.tex",
+      "vrsta": "choice",
+      "tocan_indeks": 2,
+      "brojcana_vrijednost": null,
+      "opcije": [
+        "lekcije/TRIG-SV-L01/pitanja/p3/opcija-01.tex",
+        "lekcije/TRIG-SV-L01/pitanja/p3/opcija-02.tex",
+        "lekcije/TRIG-SV-L01/pitanja/p3/opcija-03.tex"
+      ],
+      "pomoc": "lekcije/TRIG-SV-L01/pitanja/p3/pomoc.tex",
+      "tocno": "lekcije/TRIG-SV-L01/pitanja/p3/tocno.tex",
+      "netocno": "lekcije/TRIG-SV-L01/pitanja/p3/netocno.tex"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "TRIG-SV-L05",
+  "oznaka": "4.3.5",
+  "cjelina": "4.3",
+  "naziv": "Veliki i negativni kutovi",
+  "podnaslov": "Svedi kut na poznatu vrijednost.",
+  "redoslijed": 5,
+  "status": "uvezeno_za_provjeru",
+  "objava": "provjeriti",
+  "uvod": "lekcije/TRIG-SV-L05/uvod.tex",
+  "teorija": "lekcije/TRIG-SV-L05/teorija.tex",
+  "podsjetnik": "lekcije/TRIG-SV-L05/podsjetnik.tex",
+  "vizualizacija": "quadrant",
+  "primjer": {
+    "naziv": "Negativni kut, pozitivan ostatak",
+    "zadatak": "lekcije/TRIG-SV-L05/primjer-zadatak.tex",
+    "rjesenje": "lekcije/TRIG-SV-L05/primjer-rjesenje.tex"
+  },
+  "pitanja": [
+    {
+      "id": "k1",
+      "pitanje": "lekcije/TRIG-SV-L05/pitanja/k1/pitanje.tex",
+      "formula": "lekcije/TRIG-SV-L05/pitanja/k1/formula.tex",
+      "vrsta": "choice",
+      "tocan_indeks": 1,
+      "brojcana_vrijednost": null,
+      "opcije": [
+        "lekcije/TRIG-SV-L05/pitanja/k1/opcija-01.tex",
+        "lekcije/TRIG-SV-L05/pitanja/k1/opcija-02.tex",
+        "lekcije/TRIG-SV-L05/pitanja/k1/opcija-03.tex"
+      ],
+      "pomoc": "lekcije/TRIG-SV-L05/pitanja/k1/pomoc.tex",
+      "tocno": "lekcije/TRIG-SV-L05/pitanja/k1/tocno.tex",
+      "netocno": "lekcije/TRIG-SV-L05/pitanja/k1/netocno.tex"
+    },
+    {
+      "id": "k2",
+      "pitanje": "lekcije/TRIG-SV-L05/pitanja/k2/pitanje.tex",
+      "formula": "lekcije/TRIG-SV-L05/pitanja/k2/formula.tex",
+      "vrsta": "number",
+      "tocan_indeks": null,
+      "brojcana_vrijednost": -0.8660254037844386,
+      "opcije": [],
+      "pomoc": "lekcije/TRIG-SV-L05/pitanja/k2/pomoc.tex",
+      "tocno": "lekcije/TRIG-SV-L05/pitanja/k2/tocno.tex",
+      "netocno": "lekcije/TRIG-SV-L05/pitanja/k2/netocno.tex"
+    },
+    {
+      "id": "k3",
+      "pitanje": "lekcije/TRIG-SV-L05/pitanja/k3/pitanje.tex",
+      "formula": null,
+      "vrsta": "choice",
+      "tocan_indeks": 0,
+      "brojcana_vrijednost": null,
+      "opcije": [
+        "lekcije/TRIG-SV-L05/pitanja/k3/opcija-01.tex",
+        "lekcije/TRIG-SV-L05/pitanja/k3/opcija-02.tex",
+        "lekcije/TRIG-SV-L05/pitanja/k3/opcija-03.tex"
+      ],
+      "pomoc": "lekcije/TRIG-SV-L05/pitanja/k3/pomoc.tex",
+      "tocno": "lekcije/TRIG-SV-L05/pitanja/k3/tocno.tex",
+      "netocno": "lekcije/TRIG-SV-L05/pitanja/k3/netocno.tex"
+    }
+  ]
+}

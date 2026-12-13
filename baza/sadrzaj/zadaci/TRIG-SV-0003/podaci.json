@@ -1,0 +1,126 @@
+{
+  "id": "TRIG-SV-0003",
+  "naziv": "Primijeni parnost na zadane vrijednosti",
+  "oznaka_izvora": "3",
+  "izvor_id": "IZV-SV-V3",
+  "stranica": 187,
+  "lekcije": [
+    "TRIG-SV-L01"
+  ],
+  "programi": [],
+  "ishodi": [],
+  "status": "uvezeno_za_provjeru",
+  "objava": "provjeriti",
+  "napomena": null,
+  "vizualizacije": [],
+  "podzadaci": [
+    {
+      "id": "TRIG-SV-0003-P01",
+      "oznaka": "1)",
+      "redoslijed": 1,
+      "tezina": null,
+      "tipovi": [],
+      "zadatak": "zadaci/TRIG-SV-0003/TRIG-SV-0003-P01/zadatak.tex",
+      "uvjeti": [],
+      "napomena": null,
+      "rjesenja": [
+        {
+          "id": "TRIG-SV-0003-P01-R01",
+          "metoda_id": null,
+          "glavno": true,
+          "rezultat": "zadaci/TRIG-SV-0003/TRIG-SV-0003-P01/rezultat.tex",
+          "koraci": [
+            {
+              "id": "TRIG-SV-0003-P01-R01-K01",
+              "redoslijed": 1,
+              "sadrzaj": "zadaci/TRIG-SV-0003/TRIG-SV-0003-P01/rjesenje/korak-01.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TRIG-SV-0003-P02",
+      "oznaka": "2)",
+      "redoslijed": 2,
+      "tezina": null,
+      "tipovi": [],
+      "zadatak": "zadaci/TRIG-SV-0003/TRIG-SV-0003-P02/zadatak.tex",
+      "uvjeti": [],
+      "napomena": null,
+      "rjesenja": [
+        {
+          "id": "TRIG-SV-0003-P02-R01",
+          "metoda_id": null,
+          "glavno": true,
+          "rezultat": "zadaci/TRIG-SV-0003/TRIG-SV-0003-P02/rezultat.tex",
+          "koraci": [
+            {
+              "id": "TRIG-SV-0003-P02-R01-K01",
+              "redoslijed": 1,
+              "sadrzaj": "zadaci/TRIG-SV-0003/TRIG-SV-0003-P02/rjesenje/korak-01.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TRIG-SV-0003-P03",
+      "oznaka": "3)",
+      "redoslijed": 3,
+      "tezina": null,
+      "tipovi": [],
+      "zadatak": "zadaci/TRIG-SV-0003/TRIG-SV-0003-P03/zadatak.tex",
+      "uvjeti": [],
+      "napomena": null,
+      "rjesenja": [
+        {
+          "id": "TRIG-SV-0003-P03-R01",
+          "metoda_id": null,
+          "glavno": true,
+          "rezultat": "zadaci/TRIG-SV-0003/TRIG-SV-0003-P03/rezultat.tex",
+          "koraci": [
+            {
+              "id": "TRIG-SV-0003-P03-R01-K01",
+              "redoslijed": 1,
+              "sadrzaj": "zadaci/TRIG-SV-0003/TRIG-SV-0003-P03/rjesenje/korak-01.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TRIG-SV-0003-P04",
+      "oznaka": "4)",
+      "redoslijed": 4,
+      "tezina": null,
+      "tipovi": [],
+      "zadatak": "zadaci/TRIG-SV-0003/TRIG-SV-0003-P04/zadatak.tex",
+      "uvjeti": [],
+      "napomena": null,
+      "rjesenja": [
+        {
+          "id": "TRIG-SV-0003-P04-R01",
+          "metoda_id": null,
+          "glavno": true,
+          "rezultat": "zadaci/TRIG-SV-0003/TRIG-SV-0003-P04/rezultat.tex",
+          "koraci": [
+            {
+              "id": "TRIG-SV-0003-P04-R01-K01",
+              "redoslijed": 1,
+              "sadrzaj": "zadaci/TRIG-SV-0003/TRIG-SV-0003-P04/rjesenje/korak-01.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

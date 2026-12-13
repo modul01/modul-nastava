@@ -1,0 +1,376 @@
+{
+  "id": "TRIG-SV-0026",
+  "naziv": "Složeniji izrazi: odredi svaku vrijednost zasebno",
+  "oznaka_izvora": "26",
+  "izvor_id": "IZV-SV-V3",
+  "stranica": 189,
+  "lekcije": [
+    "TRIG-SV-L06"
+  ],
+  "programi": [],
+  "ishodi": [],
+  "status": "uvezeno_za_provjeru",
+  "objava": "provjeriti",
+  "napomena": "zadaci/TRIG-SV-0026/napomena.tex",
+  "vizualizacije": [],
+  "podzadaci": [
+    {
+      "id": "TRIG-SV-0026-P01",
+      "oznaka": "1)",
+      "redoslijed": 1,
+      "tezina": null,
+      "tipovi": [],
+      "zadatak": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P01/zadatak.tex",
+      "uvjeti": [],
+      "napomena": null,
+      "rjesenja": [
+        {
+          "id": "TRIG-SV-0026-P01-R01",
+          "metoda_id": null,
+          "glavno": true,
+          "rezultat": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P01/rezultat.tex",
+          "koraci": [
+            {
+              "id": "TRIG-SV-0026-P01-R01-K01",
+              "redoslijed": 1,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P01/rjesenje/korak-01.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0026-P01-R01-K02",
+              "redoslijed": 2,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P01/rjesenje/korak-02.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0026-P01-R01-K03",
+              "redoslijed": 3,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P01/rjesenje/korak-03.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0026-P01-R01-K04",
+              "redoslijed": 4,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P01/rjesenje/korak-04.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0026-P01-R01-K05",
+              "redoslijed": 5,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P01/rjesenje/korak-05.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TRIG-SV-0026-P02",
+      "oznaka": "2)",
+      "redoslijed": 2,
+      "tezina": null,
+      "tipovi": [],
+      "zadatak": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P02/zadatak.tex",
+      "uvjeti": [],
+      "napomena": null,
+      "rjesenja": [
+        {
+          "id": "TRIG-SV-0026-P02-R01",
+          "metoda_id": null,
+          "glavno": true,
+          "rezultat": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P02/rezultat.tex",
+          "koraci": [
+            {
+              "id": "TRIG-SV-0026-P02-R01-K01",
+              "redoslijed": 1,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P02/rjesenje/korak-01.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0026-P02-R01-K02",
+              "redoslijed": 2,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P02/rjesenje/korak-02.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0026-P02-R01-K03",
+              "redoslijed": 3,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P02/rjesenje/korak-03.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0026-P02-R01-K04",
+              "redoslijed": 4,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P02/rjesenje/korak-04.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0026-P02-R01-K05",
+              "redoslijed": 5,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P02/rjesenje/korak-05.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TRIG-SV-0026-P03",
+      "oznaka": "3)",
+      "redoslijed": 3,
+      "tezina": null,
+      "tipovi": [],
+      "zadatak": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P03/zadatak.tex",
+      "uvjeti": [],
+      "napomena": null,
+      "rjesenja": [
+        {
+          "id": "TRIG-SV-0026-P03-R01",
+          "metoda_id": null,
+          "glavno": true,
+          "rezultat": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P03/rezultat.tex",
+          "koraci": [
+            {
+              "id": "TRIG-SV-0026-P03-R01-K01",
+              "redoslijed": 1,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P03/rjesenje/korak-01.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0026-P03-R01-K02",
+              "redoslijed": 2,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P03/rjesenje/korak-02.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0026-P03-R01-K03",
+              "redoslijed": 3,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P03/rjesenje/korak-03.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0026-P03-R01-K04",
+              "redoslijed": 4,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P03/rjesenje/korak-04.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0026-P03-R01-K05",
+              "redoslijed": 5,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P03/rjesenje/korak-05.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TRIG-SV-0026-P04",
+      "oznaka": "4)",
+      "redoslijed": 4,
+      "tezina": null,
+      "tipovi": [],
+      "zadatak": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P04/zadatak.tex",
+      "uvjeti": [],
+      "napomena": null,
+      "rjesenja": [
+        {
+          "id": "TRIG-SV-0026-P04-R01",
+          "metoda_id": null,
+          "glavno": true,
+          "rezultat": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P04/rezultat.tex",
+          "koraci": [
+            {
+              "id": "TRIG-SV-0026-P04-R01-K01",
+              "redoslijed": 1,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P04/rjesenje/korak-01.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0026-P04-R01-K02",
+              "redoslijed": 2,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P04/rjesenje/korak-02.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0026-P04-R01-K03",
+              "redoslijed": 3,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P04/rjesenje/korak-03.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0026-P04-R01-K04",
+              "redoslijed": 4,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P04/rjesenje/korak-04.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0026-P04-R01-K05",
+              "redoslijed": 5,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P04/rjesenje/korak-05.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TRIG-SV-0026-P05",
+      "oznaka": "5)",
+      "redoslijed": 5,
+      "tezina": null,
+      "tipovi": [],
+      "zadatak": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P05/zadatak.tex",
+      "uvjeti": [],
+      "napomena": null,
+      "rjesenja": [
+        {
+          "id": "TRIG-SV-0026-P05-R01",
+          "metoda_id": null,
+          "glavno": true,
+          "rezultat": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P05/rezultat.tex",
+          "koraci": [
+            {
+              "id": "TRIG-SV-0026-P05-R01-K01",
+              "redoslijed": 1,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P05/rjesenje/korak-01.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0026-P05-R01-K02",
+              "redoslijed": 2,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P05/rjesenje/korak-02.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0026-P05-R01-K03",
+              "redoslijed": 3,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P05/rjesenje/korak-03.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0026-P05-R01-K04",
+              "redoslijed": 4,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P05/rjesenje/korak-04.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0026-P05-R01-K05",
+              "redoslijed": 5,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P05/rjesenje/korak-05.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TRIG-SV-0026-P06",
+      "oznaka": "6)",
+      "redoslijed": 6,
+      "tezina": null,
+      "tipovi": [],
+      "zadatak": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P06/zadatak.tex",
+      "uvjeti": [],
+      "napomena": null,
+      "rjesenja": [
+        {
+          "id": "TRIG-SV-0026-P06-R01",
+          "metoda_id": null,
+          "glavno": true,
+          "rezultat": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P06/rezultat.tex",
+          "koraci": [
+            {
+              "id": "TRIG-SV-0026-P06-R01-K01",
+              "redoslijed": 1,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P06/rjesenje/korak-01.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0026-P06-R01-K02",
+              "redoslijed": 2,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P06/rjesenje/korak-02.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0026-P06-R01-K03",
+              "redoslijed": 3,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P06/rjesenje/korak-03.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0026-P06-R01-K04",
+              "redoslijed": 4,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P06/rjesenje/korak-04.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0026-P06-R01-K05",
+              "redoslijed": 5,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P06/rjesenje/korak-05.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0026-P06-R01-K06",
+              "redoslijed": 6,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P06/rjesenje/korak-06.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0026-P06-R01-K07",
+              "redoslijed": 7,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P06/rjesenje/korak-07.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0026-P06-R01-K08",
+              "redoslijed": 8,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P06/rjesenje/korak-08.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0026-P06-R01-K09",
+              "redoslijed": 9,
+              "sadrzaj": "zadaci/TRIG-SV-0026/TRIG-SV-0026-P06/rjesenje/korak-09.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

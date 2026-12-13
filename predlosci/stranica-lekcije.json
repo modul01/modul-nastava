@@ -1,0 +1,7 @@
+{
+  "_opis": "Zajednički redoslijed odjeljaka i broj stupaca pregleda. Izmjene vrijede za sve lekcije.",
+  "redoslijed_sekcija": ["hero", "napomena", "cjeline", "lekcije", "sadrzaj"],
+  "stupci_racunalo": 3,
+  "stupci_tablet": 2,
+  "stupci_mobitel": 2
+}

@@ -1,0 +1,241 @@
+{
+  "id": "TRIG-SV-DODATNO",
+  "naziv": "Uvodni zadaci i pitalice",
+  "uvodni": [
+    {
+      "oznaka": "Uvodni zadatak 1 (str. 179–180)",
+      "sadrzaj": "dodatno/uvodni-01.tex"
+    },
+    {
+      "oznaka": "Uvodni zadatak 2 (str. 181)",
+      "sadrzaj": "dodatno/uvodni-02.tex"
+    },
+    {
+      "oznaka": "Uvodni zadatak 3 (str. 182)",
+      "sadrzaj": "dodatno/uvodni-03.tex"
+    },
+    {
+      "oznaka": "Uvodni zadatak 4 (str. 183)",
+      "sadrzaj": "dodatno/uvodni-04.tex"
+    },
+    {
+      "oznaka": "Uvodni zadatak 5 (str. 184)",
+      "sadrzaj": "dodatno/uvodni-05.tex"
+    },
+    {
+      "oznaka": "Uvodni zadatak 6 (str. 184)",
+      "sadrzaj": "dodatno/uvodni-06.tex"
+    },
+    {
+      "oznaka": "Uvodni zadatak 7 (str. 185)",
+      "sadrzaj": "dodatno/uvodni-07.tex"
+    },
+    {
+      "oznaka": "Dodatak: sekans i kosekans (str. 186)",
+      "sadrzaj": "dodatno/uvodni-08.tex"
+    }
+  ],
+  "pitalice": [
+    {
+      "oznaka": "1",
+      "tvrdnja": "dodatno/pitalica-01-zadatak.tex",
+      "rjesenje": "dodatno/pitalica-01-rjesenje.tex"
+    },
+    {
+      "oznaka": "2",
+      "tvrdnja": "dodatno/pitalica-02-zadatak.tex",
+      "rjesenje": "dodatno/pitalica-02-rjesenje.tex"
+    },
+    {
+      "oznaka": "3",
+      "tvrdnja": "dodatno/pitalica-03-zadatak.tex",
+      "rjesenje": "dodatno/pitalica-03-rjesenje.tex"
+    },
+    {
+      "oznaka": "4",
+      "tvrdnja": "dodatno/pitalica-04-zadatak.tex",
+      "rjesenje": "dodatno/pitalica-04-rjesenje.tex"
+    },
+    {
+      "oznaka": "5",
+      "tvrdnja": "dodatno/pitalica-05-zadatak.tex",
+      "rjesenje": "dodatno/pitalica-05-rjesenje.tex"
+    },
+    {
+      "oznaka": "6",
+      "tvrdnja": "dodatno/pitalica-06-zadatak.tex",
+      "rjesenje": "dodatno/pitalica-06-rjesenje.tex"
+    },
+    {
+      "oznaka": "7",
+      "tvrdnja": "dodatno/pitalica-07-zadatak.tex",
+      "rjesenje": "dodatno/pitalica-07-rjesenje.tex"
+    },
+    {
+      "oznaka": "8",
+      "tvrdnja": "dodatno/pitalica-08-zadatak.tex",
+      "rjesenje": "dodatno/pitalica-08-rjesenje.tex"
+    },
+    {
+      "oznaka": "9",
+      "tvrdnja": "dodatno/pitalica-09-zadatak.tex",
+      "rjesenje": "dodatno/pitalica-09-rjesenje.tex"
+    },
+    {
+      "oznaka": "10",
+      "tvrdnja": "dodatno/pitalica-10-zadatak.tex",
+      "rjesenje": "dodatno/pitalica-10-rjesenje.tex"
+    },
+    {
+      "oznaka": "11",
+      "tvrdnja": "dodatno/pitalica-11-zadatak.tex",
+      "rjesenje": "dodatno/pitalica-11-rjesenje.tex"
+    }
+  ],
+  "kviz": [
+    {
+      "id": "z1",
+      "pitanje": "dodatno/kviz/z1/pitanje.tex",
+      "formula": null,
+      "vrsta": "choice",
+      "tocan_indeks": 1,
+      "brojcana_vrijednost": null,
+      "opcije": [
+        "dodatno/kviz/z1/opcija-01.tex",
+        "dodatno/kviz/z1/opcija-02.tex",
+        "dodatno/kviz/z1/opcija-03.tex"
+      ],
+      "pomoc": "dodatno/kviz/z1/pomoc.tex",
+      "tocno": "dodatno/kviz/z1/tocno.tex",
+      "netocno": "dodatno/kviz/z1/netocno.tex"
+    },
+    {
+      "id": "z2",
+      "pitanje": "dodatno/kviz/z2/pitanje.tex",
+      "formula": "dodatno/kviz/z2/formula.tex",
+      "vrsta": "choice",
+      "tocan_indeks": 1,
+      "brojcana_vrijednost": null,
+      "opcije": [
+        "dodatno/kviz/z2/opcija-01.tex",
+        "dodatno/kviz/z2/opcija-02.tex",
+        "dodatno/kviz/z2/opcija-03.tex"
+      ],
+      "pomoc": "dodatno/kviz/z2/pomoc.tex",
+      "tocno": "dodatno/kviz/z2/tocno.tex",
+      "netocno": "dodatno/kviz/z2/netocno.tex"
+    },
+    {
+      "id": "z3",
+      "pitanje": "dodatno/kviz/z3/pitanje.tex",
+      "formula": "dodatno/kviz/z3/formula.tex",
+      "vrsta": "number",
+      "tocan_indeks": null,
+      "brojcana_vrijednost": 1.5707963267948966,
+      "opcije": [],
+      "pomoc": "dodatno/kviz/z3/pomoc.tex",
+      "tocno": "dodatno/kviz/z3/tocno.tex",
+      "netocno": "dodatno/kviz/z3/netocno.tex"
+    },
+    {
+      "id": "z4",
+      "pitanje": "dodatno/kviz/z4/pitanje.tex",
+      "formula": "dodatno/kviz/z4/formula.tex",
+      "vrsta": "number",
+      "tocan_indeks": null,
+      "brojcana_vrijednost": 2.0943951023931953,
+      "opcije": [],
+      "pomoc": "dodatno/kviz/z4/pomoc.tex",
+      "tocno": "dodatno/kviz/z4/tocno.tex",
+      "netocno": "dodatno/kviz/z4/netocno.tex"
+    },
+    {
+      "id": "z5",
+      "pitanje": "dodatno/kviz/z5/pitanje.tex",
+      "formula": "dodatno/kviz/z5/formula.tex",
+      "vrsta": "choice",
+      "tocan_indeks": 1,
+      "brojcana_vrijednost": null,
+      "opcije": [
+        "dodatno/kviz/z5/opcija-01.tex",
+        "dodatno/kviz/z5/opcija-02.tex"
+      ],
+      "pomoc": "dodatno/kviz/z5/pomoc.tex",
+      "tocno": "dodatno/kviz/z5/tocno.tex",
+      "netocno": "dodatno/kviz/z5/netocno.tex"
+    },
+    {
+      "id": "z6",
+      "pitanje": "dodatno/kviz/z6/pitanje.tex",
+      "formula": "dodatno/kviz/z6/formula.tex",
+      "vrsta": "choice",
+      "tocan_indeks": 0,
+      "brojcana_vrijednost": null,
+      "opcije": [
+        "dodatno/kviz/z6/opcija-01.tex",
+        "dodatno/kviz/z6/opcija-02.tex",
+        "dodatno/kviz/z6/opcija-03.tex"
+      ],
+      "pomoc": "dodatno/kviz/z6/pomoc.tex",
+      "tocno": "dodatno/kviz/z6/tocno.tex",
+      "netocno": "dodatno/kviz/z6/netocno.tex"
+    },
+    {
+      "id": "z7",
+      "pitanje": "dodatno/kviz/z7/pitanje.tex",
+      "formula": "dodatno/kviz/z7/formula.tex",
+      "vrsta": "choice",
+      "tocan_indeks": 2,
+      "brojcana_vrijednost": null,
+      "opcije": [
+        "dodatno/kviz/z7/opcija-01.tex",
+        "dodatno/kviz/z7/opcija-02.tex",
+        "dodatno/kviz/z7/opcija-03.tex",
+        "dodatno/kviz/z7/opcija-04.tex"
+      ],
+      "pomoc": "dodatno/kviz/z7/pomoc.tex",
+      "tocno": "dodatno/kviz/z7/tocno.tex",
+      "netocno": "dodatno/kviz/z7/netocno.tex"
+    },
+    {
+      "id": "z8",
+      "pitanje": "dodatno/kviz/z8/pitanje.tex",
+      "formula": "dodatno/kviz/z8/formula.tex",
+      "vrsta": "number",
+      "tocan_indeks": null,
+      "brojcana_vrijednost": 0.7071067811865476,
+      "opcije": [],
+      "pomoc": "dodatno/kviz/z8/pomoc.tex",
+      "tocno": "dodatno/kviz/z8/tocno.tex",
+      "netocno": "dodatno/kviz/z8/netocno.tex"
+    },
+    {
+      "id": "z9",
+      "pitanje": "dodatno/kviz/z9/pitanje.tex",
+      "formula": "dodatno/kviz/z9/formula.tex",
+      "vrsta": "number",
+      "tocan_indeks": null,
+      "brojcana_vrijednost": -0.25,
+      "opcije": [],
+      "pomoc": "dodatno/kviz/z9/pomoc.tex",
+      "tocno": "dodatno/kviz/z9/tocno.tex",
+      "netocno": "dodatno/kviz/z9/netocno.tex"
+    },
+    {
+      "id": "z10",
+      "pitanje": "dodatno/kviz/z10/pitanje.tex",
+      "formula": "dodatno/kviz/z10/formula.tex",
+      "vrsta": "choice",
+      "tocan_indeks": 1,
+      "brojcana_vrijednost": null,
+      "opcije": [
+        "dodatno/kviz/z10/opcija-01.tex",
+        "dodatno/kviz/z10/opcija-02.tex",
+        "dodatno/kviz/z10/opcija-03.tex"
+      ],
+      "pomoc": "dodatno/kviz/z10/pomoc.tex",
+      "tocno": "dodatno/kviz/z10/tocno.tex",
+      "netocno": "dodatno/kviz/z10/netocno.tex"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "TRIG-SV-0011",
+  "naziv": "Prepoznaj periodičnost na grafu",
+  "oznaka_izvora": "11",
+  "izvor_id": "IZV-SV-V3",
+  "stranica": 187,
+  "lekcije": [
+    "TRIG-SV-L03"
+  ],
+  "programi": [],
+  "ishodi": [],
+  "status": "uvezeno_za_provjeru",
+  "objava": "provjeriti",
+  "napomena": null,
+  "vizualizacije": [
+    {
+      "id": "VIZ-SV-SLIKA",
+      "parametri": {
+        "datoteka": "izvor-11.png"
+      },
+      "pozicija": "zadatak",
+      "redoslijed": 1
+    }
+  ],
+  "podzadaci": [
+    {
+      "id": "TRIG-SV-0011-P01",
+      "oznaka": "1)",
+      "redoslijed": 1,
+      "tezina": null,
+      "tipovi": [],
+      "zadatak": null,
+      "uvjeti": [],
+      "napomena": null,
+      "rjesenja": [
+        {
+          "id": "TRIG-SV-0011-P01-R01",
+          "metoda_id": null,
+          "glavno": true,
+          "rezultat": "zadaci/TRIG-SV-0011/TRIG-SV-0011-P01/rezultat.tex",
+          "koraci": [
+            {
+              "id": "TRIG-SV-0011-P01-R01-K01",
+              "redoslijed": 1,
+              "sadrzaj": "zadaci/TRIG-SV-0011/TRIG-SV-0011-P01/rjesenje/korak-01.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TRIG-SV-0011-P02",
+      "oznaka": "2)",
+      "redoslijed": 2,
+      "tezina": null,
+      "tipovi": [],
+      "zadatak": null,
+      "uvjeti": [],
+      "napomena": null,
+      "rjesenja": [
+        {
+          "id": "TRIG-SV-0011-P02-R01",
+          "metoda_id": null,
+          "glavno": true,
+          "rezultat": "zadaci/TRIG-SV-0011/TRIG-SV-0011-P02/rezultat.tex",
+          "koraci": [
+            {
+              "id": "TRIG-SV-0011-P02-R01-K01",
+              "redoslijed": 1,
+              "sadrzaj": "zadaci/TRIG-SV-0011/TRIG-SV-0011-P02/rjesenje/korak-01.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TRIG-SV-0011-P03",
+      "oznaka": "3)",
+      "redoslijed": 3,
+      "tezina": null,
+      "tipovi": [],
+      "zadatak": null,
+      "uvjeti": [],
+      "napomena": null,
+      "rjesenja": [
+        {
+          "id": "TRIG-SV-0011-P03-R01",
+          "metoda_id": null,
+          "glavno": true,
+          "rezultat": "zadaci/TRIG-SV-0011/TRIG-SV-0011-P03/rezultat.tex",
+          "koraci": [
+            {
+              "id": "TRIG-SV-0011-P03-R01-K01",
+              "redoslijed": 1,
+              "sadrzaj": "zadaci/TRIG-SV-0011/TRIG-SV-0011-P03/rjesenje/korak-01.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TRIG-SV-0011-P04",
+      "oznaka": "4)",
+      "redoslijed": 4,
+      "tezina": null,
+      "tipovi": [],
+      "zadatak": null,
+      "uvjeti": [],
+      "napomena": null,
+      "rjesenja": [
+        {
+          "id": "TRIG-SV-0011-P04-R01",
+          "metoda_id": null,
+          "glavno": true,
+          "rezultat": "zadaci/TRIG-SV-0011/TRIG-SV-0011-P04/rezultat.tex",
+          "koraci": [
+            {
+              "id": "TRIG-SV-0011-P04-R01-K01",
+              "redoslijed": 1,
+              "sadrzaj": "zadaci/TRIG-SV-0011/TRIG-SV-0011-P04/rjesenje/korak-01.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

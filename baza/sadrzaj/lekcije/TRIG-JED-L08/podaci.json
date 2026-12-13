@@ -1,0 +1,15 @@
+{
+  "id": "TRIG-JED-L08",
+  "oznaka": "4.5.8",
+  "cjelina": "4.5",
+  "naziv": "Svođenje na kvadratnu – tangens i kotangens",
+  "redoslijed": 8,
+  "status": "stariji_prototip",
+  "objava": "provjeriti",
+  "uvod": "lekcije/TRIG-JED-L08/uvod.tex",
+  "teorija": null,
+  "podsjetnik": null,
+  "vizualizacija": null,
+  "primjer": null,
+  "pitanja": []
+}

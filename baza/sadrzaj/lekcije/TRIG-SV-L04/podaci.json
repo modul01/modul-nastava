@@ -1,0 +1,65 @@
+{
+  "id": "TRIG-SV-L04",
+  "oznaka": "4.3.4",
+  "cjelina": "4.3",
+  "naziv": "Graf i koeficijenti",
+  "podnaslov": "Očitaj ponavljanje i poveži ga s formulom.",
+  "redoslijed": 4,
+  "status": "uvezeno_za_provjeru",
+  "objava": "provjeriti",
+  "uvod": "lekcije/TRIG-SV-L04/uvod.tex",
+  "teorija": "lekcije/TRIG-SV-L04/teorija.tex",
+  "podsjetnik": "lekcije/TRIG-SV-L04/podsjetnik.tex",
+  "vizualizacija": "period",
+  "primjer": {
+    "naziv": "Najmanja vrijednost −3 i temeljni period 2π/3",
+    "zadatak": "lekcije/TRIG-SV-L04/primjer-zadatak.tex",
+    "rjesenje": "lekcije/TRIG-SV-L04/primjer-rjesenje.tex"
+  },
+  "pitanja": [
+    {
+      "id": "g1",
+      "pitanje": "lekcije/TRIG-SV-L04/pitanja/g1/pitanje.tex",
+      "formula": null,
+      "vrsta": "choice",
+      "tocan_indeks": 1,
+      "brojcana_vrijednost": null,
+      "opcije": [
+        "lekcije/TRIG-SV-L04/pitanja/g1/opcija-01.tex",
+        "lekcije/TRIG-SV-L04/pitanja/g1/opcija-02.tex",
+        "lekcije/TRIG-SV-L04/pitanja/g1/opcija-03.tex"
+      ],
+      "pomoc": "lekcije/TRIG-SV-L04/pitanja/g1/pomoc.tex",
+      "tocno": "lekcije/TRIG-SV-L04/pitanja/g1/tocno.tex",
+      "netocno": "lekcije/TRIG-SV-L04/pitanja/g1/netocno.tex"
+    },
+    {
+      "id": "g2",
+      "pitanje": "lekcije/TRIG-SV-L04/pitanja/g2/pitanje.tex",
+      "formula": "lekcije/TRIG-SV-L04/pitanja/g2/formula.tex",
+      "vrsta": "choice",
+      "tocan_indeks": 1,
+      "brojcana_vrijednost": null,
+      "opcije": [
+        "lekcije/TRIG-SV-L04/pitanja/g2/opcija-01.tex",
+        "lekcije/TRIG-SV-L04/pitanja/g2/opcija-02.tex",
+        "lekcije/TRIG-SV-L04/pitanja/g2/opcija-03.tex"
+      ],
+      "pomoc": "lekcije/TRIG-SV-L04/pitanja/g2/pomoc.tex",
+      "tocno": "lekcije/TRIG-SV-L04/pitanja/g2/tocno.tex",
+      "netocno": "lekcije/TRIG-SV-L04/pitanja/g2/netocno.tex"
+    },
+    {
+      "id": "g3",
+      "pitanje": "lekcije/TRIG-SV-L04/pitanja/g3/pitanje.tex",
+      "formula": "lekcije/TRIG-SV-L04/pitanja/g3/formula.tex",
+      "vrsta": "number",
+      "tocan_indeks": null,
+      "brojcana_vrijednost": 0.3333333333333333,
+      "opcije": [],
+      "pomoc": "lekcije/TRIG-SV-L04/pitanja/g3/pomoc.tex",
+      "tocno": "lekcije/TRIG-SV-L04/pitanja/g3/tocno.tex",
+      "netocno": "lekcije/TRIG-SV-L04/pitanja/g3/netocno.tex"
+    }
+  ]
+}

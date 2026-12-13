@@ -1,0 +1,13 @@
+{
+  "_opis": "Zajednički izgled svih stranica. Uređuje se i kroz MODUL Studio. Boje su HEX, dimenzije u pikselima.",
+  "boja_naglaska": "#5947a8",
+  "boja_pozadine": "#f7f6fc",
+  "boja_teksta": "#242139",
+  "boja_gumba_tekst": "#ffffff",
+  "velicina_teksta": 16,
+  "velicina_matematike": 18,
+  "rub_gumba": 10,
+  "visina_gumba": 44,
+  "razmak": 14,
+  "sirina_stranice": 1180
+}

@@ -1,0 +1,69 @@
+{
+  "id": "TRIG-SV-0020",
+  "naziv": "Najveća vrijednost i temeljni period",
+  "oznaka_izvora": "20",
+  "izvor_id": "IZV-SV-V3",
+  "stranica": 188,
+  "lekcije": [
+    "TRIG-SV-L04"
+  ],
+  "programi": [],
+  "ishodi": [],
+  "status": "uvezeno_za_provjeru",
+  "objava": "provjeriti",
+  "napomena": null,
+  "vizualizacije": [],
+  "podzadaci": [
+    {
+      "id": "TRIG-SV-0020-P01",
+      "oznaka": "",
+      "redoslijed": 1,
+      "tezina": null,
+      "tipovi": [],
+      "zadatak": "zadaci/TRIG-SV-0020/TRIG-SV-0020-P01/zadatak.tex",
+      "uvjeti": [
+        "zadaci/TRIG-SV-0020/TRIG-SV-0020-P01/uvjet-01.tex",
+        "zadaci/TRIG-SV-0020/TRIG-SV-0020-P01/uvjet-02.tex"
+      ],
+      "napomena": "zadaci/TRIG-SV-0020/TRIG-SV-0020-P01/napomena.tex",
+      "rjesenja": [
+        {
+          "id": "TRIG-SV-0020-P01-R01",
+          "metoda_id": null,
+          "glavno": true,
+          "rezultat": "zadaci/TRIG-SV-0020/TRIG-SV-0020-P01/rezultat.tex",
+          "koraci": [
+            {
+              "id": "TRIG-SV-0020-P01-R01-K01",
+              "redoslijed": 1,
+              "sadrzaj": "zadaci/TRIG-SV-0020/TRIG-SV-0020-P01/rjesenje/korak-01.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0020-P01-R01-K02",
+              "redoslijed": 2,
+              "sadrzaj": "zadaci/TRIG-SV-0020/TRIG-SV-0020-P01/rjesenje/korak-02.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0020-P01-R01-K03",
+              "redoslijed": 3,
+              "sadrzaj": "zadaci/TRIG-SV-0020/TRIG-SV-0020-P01/rjesenje/korak-03.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-SV-0020-P01-R01-K04",
+              "redoslijed": 4,
+              "sadrzaj": "zadaci/TRIG-SV-0020/TRIG-SV-0020-P01/rjesenje/korak-04.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
