@@ -11,7 +11,9 @@ def ucitaj():
 def provjeri(p):
     def broj(v,a,b):
         if type(v) is not int or not a<=v<=b: raise ValueError(f'Vrijednost {v} mora biti cijeli broj od {a} do {b}.')
-    d=p['dizajn']; z=p['zadatak']; l=p['lekcija']
+    d=p['dizajn']; d.setdefault('font','system'); z=p['zadatak']; l=p['lekcija']
+    if d['font'] not in ('system','arial','georgia','verdana'):
+        raise ValueError('Odaberi jedan od dostupnih fontova.')
     for k in ('boja_naglaska','boja_pozadine','boja_teksta','boja_gumba_tekst'):
         if not re.fullmatch(r'#[0-9a-fA-F]{6}',d[k]): raise ValueError(f'Neispravna boja: {k}')
     for k,a,b in [('velicina_teksta',12,26),('velicina_matematike',14,32),('rub_gumba',0,30),('visina_gumba',36,80),('razmak',4,40),('sirina_stranice',800,1600)]: broj(d[k],a,b)

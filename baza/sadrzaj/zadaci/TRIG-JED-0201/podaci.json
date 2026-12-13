@@ -1,0 +1,83 @@
+{
+  "id": "TRIG-JED-0201",
+  "naziv": "Zadatak (1)",
+  "oznaka_izvora": "4.5.2 (1)",
+  "izvor_id": "IZV-R03-JED",
+  "stranica": null,
+  "lekcije": [
+    "TRIG-JED-L02"
+  ],
+  "programi": [],
+  "ishodi": [],
+  "status": "uvezeno_za_provjeru",
+  "objava": "provjeriti",
+  "napomena": null,
+  "vizualizacije": [],
+  "podzadaci": [
+    {
+      "id": "TRIG-JED-0201-P01",
+      "oznaka": "",
+      "redoslijed": 1,
+      "tezina": null,
+      "tipovi": [],
+      "zadatak": "zadaci/TRIG-JED-0201/TRIG-JED-0201-P01/zadatak-r03.tex",
+      "uvjeti": [],
+      "napomena": null,
+      "rjesenja": [
+        {
+          "id": "TRIG-JED-0201-P01-R01",
+          "metoda_id": null,
+          "glavno": true,
+          "rezultat": "zadaci/TRIG-JED-0201/TRIG-JED-0201-P01/rezultat-r03.tex",
+          "koraci": [
+            {
+              "id": "TRIG-JED-0201-P01-R01-K01",
+              "redoslijed": 1,
+              "naslov": "Domena",
+              "sadrzaj": "zadaci/TRIG-JED-0201/TRIG-JED-0201-P01/rjesenje/r03-01.tex",
+              "podsjetnik": null,
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-JED-0201-P01-R01-K02",
+              "redoslijed": 2,
+              "naslov": "Pročitaj koordinate na kružnici",
+              "sadrzaj": "zadaci/TRIG-JED-0201/TRIG-JED-0201-P01/rjesenje/r03-02.tex",
+              "podsjetnik": "zadaci/TRIG-JED-0201/TRIG-JED-0201-P01/rjesenje/podsjetnik-r03-02.tex",
+              "vizualizacije": [],
+              "interaktivno": {
+                "tip": "redukcija-zadatak",
+                "varijanta": 1
+              }
+            },
+            {
+              "id": "TRIG-JED-0201-P01-R01-K03",
+              "redoslijed": 3,
+              "naslov": "Provjera i dijeljenje",
+              "sadrzaj": "zadaci/TRIG-JED-0201/TRIG-JED-0201-P01/rjesenje/r03-03.tex",
+              "podsjetnik": "zadaci/TRIG-JED-0201/TRIG-JED-0201-P01/rjesenje/podsjetnik-r03-03.tex",
+              "vizualizacije": [],
+              "provjera": "zadaci/TRIG-JED-0201/TRIG-JED-0201-P01/rjesenje/provjera-03.tex"
+            },
+            {
+              "id": "TRIG-JED-0201-P01-R01-K04",
+              "redoslijed": 4,
+              "naslov": "Granični kut u radijanima",
+              "sadrzaj": "zadaci/TRIG-JED-0201/TRIG-JED-0201-P01/rjesenje/r03-04.tex",
+              "podsjetnik": "zadaci/TRIG-JED-0201/TRIG-JED-0201-P01/rjesenje/podsjetnik-r03-04.tex",
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-JED-0201-P01-R01-K05",
+              "redoslijed": 5,
+              "naslov": "Opća rješenja",
+              "sadrzaj": "zadaci/TRIG-JED-0201/TRIG-JED-0201-P01/rjesenje/r03-05.tex",
+              "podsjetnik": "zadaci/TRIG-JED-0201/TRIG-JED-0201-P01/rjesenje/podsjetnik-r03-05.tex",
+              "vizualizacije": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

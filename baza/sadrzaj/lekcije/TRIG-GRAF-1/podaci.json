@@ -1,0 +1,15 @@
+{
+  "id": "TRIG-GRAF-1",
+  "oznaka": "4.1",
+  "cjelina": "4.1",
+  "naziv": "Sinus i kosinus",
+  "redoslijed": 1,
+  "status": "uvezeno_za_provjeru",
+  "objava": "provjeriti",
+  "uvod": "lekcije/TRIG-GRAF-1/uvod.tex",
+  "teorija": null,
+  "podsjetnik": null,
+  "vizualizacija": "grafovi",
+  "primjer": null,
+  "pitanja": []
+}

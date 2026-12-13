@@ -1,0 +1,794 @@
+[
+  {
+    "id": "MODUL-PRIJENOS-001",
+    "podrucje": "Kontinuitet",
+    "opis": "Jedan referentni original aplikacije i kumulativni registar. Izmjene imaju ID i status prijedlog/odobreno/pripremljeno/ugrađeno-provjereno. Ne stvarati nepovezane nove originale.",
+    "izvor": "sačuvani sažeci razgovora Spajanje rada na MODULu i Nastavak bez Worka",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "nije zasebno potvrđeno"
+  },
+  {
+    "id": "MODUL-PRIJENOS-002",
+    "podrucje": "Prijenos",
+    "opis": "Sačuvati sav dosadašnji dostupni rad, kod, lekcije, interaktivne sadržaje, pravila, ispravke, nedovršeno i ranije verzije. Tijekom izvoza ne redizajnirati, pojednostavljivati ni odbacivati rad.",
+    "izvor": "ovaj razgovor",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "nije zasebno potvrđeno"
+  },
+  {
+    "id": "MODUL-PRIJENOS-003",
+    "podrucje": "Jezik",
+    "opis": "Hrvatski jezik, latinica. Korisnica je više puta izričito odbila odgovore na drugim jezicima. Matematičke oznake π i sl. ostaju matematičke oznake.",
+    "izvor": "ovaj razgovor; spremljeni izvorni MD dokumenti",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "nije zasebno potvrđeno"
+  },
+  {
+    "id": "MODUL-PRIJENOS-004",
+    "podrucje": "Ton",
+    "opis": "Topao, ali čvrst način izražavanja. Strpljiva podrška, konkretan sljedeći korak, mirno i precizno imenovanje pogreške; bez posramljivanja, infantiliziranja i praznih pohvala.",
+    "izvor": "MODUL_nacin_izrazavanja.md; izravna korisnička uputa",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "upute sačuvane; unaprijed pripremljene povratne informacije u v3"
+  },
+  {
+    "id": "MODUL-PRIJENOS-005",
+    "podrucje": "Tempo",
+    "opis": "Graditi malo po malo zajedno s korisnicom. Jasnija objašnjenja i dulje raspisani koraci; ne zatrpavati nepovezanim sadržajem. Materijale prvo isprobati u nastavi, pa prema reakcijama prilagoditi MODUL.",
+    "izvor": "ovaj razgovor",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "nije zasebno potvrđeno"
+  },
+  {
+    "id": "MODUL-PRIJENOS-006",
+    "podrucje": "Baza",
+    "opis": "Sve zadatke iz obrađivanog izvora potpuno riješiti s postupkom u matematičkoj bazi, neovisno o kasnijoj podjeli na obradu, riješene zadatke, vježbu i ostale odjeljke.",
+    "izvor": "sačuvani sažeci drugih MODUL razgovora",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "Svojstva: sačuvana baza. Osnovne jednadžbe 4.5.1: šest zadataka s postupcima, kružnicama i provjerom odgovora. Cijela 4.5 ostaje nedovršena."
+  },
+  {
+    "id": "MODUL-PRIJENOS-007",
+    "podrucje": "Zapis",
+    "opis": "Svaka jednadžba ima jednu lijevu i jednu desnu stranu. Ne nizati a=b=c; svaku sljedeću jednakost pisati u novom retku.",
+    "izvor": "ovaj razgovor; Matematicki_zapis_pravila.md",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "nije zasebno potvrđeno"
+  },
+  {
+    "id": "MODUL-PRIJENOS-008",
+    "podrucje": "Zapis",
+    "opis": "Strelicu i cijeli izraz nakon nje prebaciti u novi redak.",
+    "izvor": "ovaj razgovor; Matematicki_zapis_pravila.md",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "nije zasebno potvrđeno"
+  },
+  {
+    "id": "MODUL-PRIJENOS-009",
+    "podrucje": "Intervali",
+    "opis": "Otvorene intervale pisati kutnim zagradama ⟨a,b⟩. Poluotvorene prilagoditi istom zapisu; zatvoreni intervali ostaju [a,b].",
+    "izvor": "Matematicki_zapis_pravila.md",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "nije zasebno potvrđeno"
+  },
+  {
+    "id": "MODUL-PRIJENOS-010",
+    "podrucje": "Uvjeti",
+    "opis": "Posebno i potpuno raspisati uvjete iz početnog izraza: argumenti i baze logaritma, nenulti nazivnici, korijeni i domene funkcija. Uvjete riješiti do kraja.",
+    "izvor": "Matematicki_zapis_pravila.md; MODUL_Uputa_za_AI_tutora.md",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "nije zasebno potvrđeno"
+  },
+  {
+    "id": "MODUL-PRIJENOS-011",
+    "podrucje": "Kandidati",
+    "opis": "Za svakog kandidata izričito provjeriti pripadnost domeni; jednako postupati sa svim kandidatima. Kod ugniježđenih logaritama može se najavljeno provjeriti svaki kandidat u početnoj jednadžbi umjesto potpunog rješavanja složenog uvjeta.",
+    "izvor": "Matematicki_zapis_pravila.md",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "nije zasebno potvrđeno"
+  },
+  {
+    "id": "MODUL-PRIJENOS-012",
+    "podrucje": "Račun",
+    "opis": "Množenje zagrada raspisati distribucijom bez preskakanja. I pritom slijediti zabranu nizanja jednakosti. U izvornom MD-u postoje ulančani ilustrativni primjeri; nije ih dopušteno prenijeti kao konačni izgled postupka.",
+    "izvor": "Matematicki_zapis_pravila.md, pravila 4 i 7",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "nije zasebno potvrđeno"
+  },
+  {
+    "id": "MODUL-PRIJENOS-013",
+    "podrucje": "Rješenje",
+    "opis": "Na kraju pisati Rješenje: x = …; za više vrijednosti ili grana koristiti jasan zapis. Ne uvoditi S={…} kao zadani završni oblik. Ako nema rješenja, to izričito napisati.",
+    "izvor": "Matematicki_zapis_pravila.md",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "nije zasebno potvrđeno"
+  },
+  {
+    "id": "MODUL-PRIJENOS-014",
+    "podrucje": "Prezentacije",
+    "opis": "Jedan zadatak na jednom slajdu. Ako ne stane u stupac, koristiti dva stupca; ne nastavljati isti zadatak na sljedećem slajdu. Za PDF nije zatraženo da svaki zadatak bude na zasebnoj stranici.",
+    "izvor": "ovaj razgovor i sačuvani sažeci ranijih uputa; Matematicki_zapis_pravila.md",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "nije zasebno potvrđeno"
+  },
+  {
+    "id": "MODUL-PRIJENOS-015",
+    "podrucje": "Kvadratne",
+    "opis": "Prvo izračunati x₁,x₂ ili t₁,t₂. Ne rastavljati kvadratni izraz na faktore prije toga. U nejednadžbama skicirati parabolu i kada nema realnih nultočaka. Sačuvati predznak vodećeg koeficijenta i skicirati izvorni izraz.",
+    "izvor": "sačuvani sažetak Izrada skripte nejednadžbi",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "nije zasebno potvrđeno"
+  },
+  {
+    "id": "MODUL-PRIJENOS-016",
+    "podrucje": "Nejednadžbe",
+    "opis": "Račun lijevo, kompaktne tablice predznaka desno. Posljednji red tablice prikazuje stvarni + ili −; tražene predznake zaokružiti, bez kvačica i križića. Grafički prikazati presjek rješenja s uvjetima.",
+    "izvor": "sačuvani sažetak Izrada skripte nejednadžbi; MODUL_Uputa_za_AI_tutora.md",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "nije zasebno potvrđeno"
+  },
+  {
+    "id": "MODUL-PRIJENOS-017",
+    "podrucje": "Grafovi",
+    "opis": "Bijela pozadina bez vanjskog okvira, osi kroz ishodište, strelice i oznake x,y, proširen raspon. Krivulje označene uz crte, plava/ljubičasta, isprekidane pomoćne crte, pomaci i crveni naglasci za očitavanje rješenja.",
+    "izvor": "Matematicki_zapis_pravila.md; MODUL_prvi_graf_novi_stil.png",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "nije zasebno potvrđeno"
+  },
+  {
+    "id": "MODUL-PRIJENOS-018",
+    "podrucje": "Tekstualni zadaci",
+    "opis": "Jednostavniji jezik i smislen slijed. Najprije objasniti jedan model pa prikazati sve riješene zadatke za taj model. Objašnjavajuće rečenice posebno trebaju pomoći postaviti problem.",
+    "izvor": "sačuvani razgovor Primjene eksponencijalne i logaritamske funkcije",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "nije zasebno potvrđeno"
+  },
+  {
+    "id": "MODUL-PRIJENOS-019",
+    "podrucje": "Osnovna trigonometrija",
+    "opis": "Prvo naučiti kako iz sin x=y, cos x=y, tg x=y i ctg x=y pronaći x. Svako objašnjenje pratiti odgovarajućom brojevnom kružnicom.",
+    "izvor": "ovaj razgovor; v3 dist/jednadzbe",
+    "status_r03": "izrađeno u prototipu",
+    "status_u_izvoru": "ugrađeno/provjereno",
+    "dokaz": "v3"
+  },
+  {
+    "id": "MODUL-PRIJENOS-020",
+    "podrucje": "Podjela kružnice",
+    "opis": "Za kutove oblika kπ/d prikazati cijelu kružnicu s odgovarajućim korakom. Primjer π/3: oznake kπ/3 za k=0,…,6; primjer π/6: k=0,…,12. Naziv koraka ima prednost pred nepreciznim opisom broja dijelova.",
+    "izvor": "ovaj razgovor; odobrena referentna slika; v3",
+    "status_r03": "izrađeno u prototipu",
+    "status_u_izvoru": "ugrađeno/provjereno",
+    "dokaz": "v3 za ponuđene primjere"
+  },
+  {
+    "id": "MODUL-PRIJENOS-021",
+    "podrucje": "Koordinate",
+    "opis": "Na obje osi jasno označiti pozitivne i negativne vrijednosti sinusa i kosinusa potrebne za prikazane kutove. Koristiti točne razlomke i korijene.",
+    "izvor": "ovaj razgovor; v3",
+    "status_r03": "izrađeno u prototipu",
+    "status_u_izvoru": "ugrađeno/provjereno",
+    "dokaz": "v3"
+  },
+  {
+    "id": "MODUL-PRIJENOS-022",
+    "podrucje": "Kalkulator",
+    "opis": "Prvo rješenje dobivamo kalkulatorom u RAD. Objasniti SHIFT pa sin/cos/tan, odgovarajući inverzni unos i rezultat. Ne naglašavati da učenik mora tablicu znati napamet.",
+    "izvor": "ovaj razgovor; v3",
+    "status_r03": "izrađeno u prototipu",
+    "status_u_izvoru": "ugrađeno/provjereno",
+    "dokaz": "v3"
+  },
+  {
+    "id": "MODUL-PRIJENOS-023",
+    "podrucje": "Prvi kut",
+    "opis": "Na kružnici i u računu prvi kut pisati točno kako ga vraća kalkulator, uključujući negativan kut. Npr. sin⁻¹(−1/2)=−π/6, tan⁻¹(1/(−√3/3))=−π/3; prvi kut ne zamijeniti oznakom 11π/6 ili 5π/3. Drugi kut izvodi se zasebno.",
+    "izvor": "izričita posljednja korisnička ispravka; v3",
+    "status_r03": "izrađeno u prototipu",
+    "status_u_izvoru": "ugrađeno/provjereno",
+    "dokaz": "v3"
+  },
+  {
+    "id": "MODUL-PRIJENOS-024",
+    "podrucje": "Rasponi kalkulatora",
+    "opis": "sin⁻¹ daje kut iz [−π/2,π/2], cos⁻¹ iz [0,π], tan⁻¹ iz ⟨−π/2,π/2⟩. Krajeve pravilno uključiti/isključiti. Decimalni prikaz može zamijeniti točan oblik ovisno o modelu/postavci.",
+    "izvor": "provjereni Casio izvori u ovom razgovoru; v3",
+    "status_r03": "izrađeno u prototipu",
+    "status_u_izvoru": "ugrađeno/provjereno",
+    "dokaz": "v3"
+  },
+  {
+    "id": "MODUL-PRIJENOS-025",
+    "podrucje": "Kotangens",
+    "opis": "Za ctg x=y, y≠0, koristiti tan⁻¹(1/y). Za ctg x=0 ne dijeliti s nulom; izravno odrediti π/2 i pripadnu obitelj rješenja.",
+    "izvor": "ovaj razgovor; v3",
+    "status_r03": "izrađeno u prototipu",
+    "status_u_izvoru": "ugrađeno/provjereno",
+    "dokaz": "v3"
+  },
+  {
+    "id": "MODUL-PRIJENOS-026",
+    "podrucje": "Period i domena",
+    "opis": "Sinus/kosinus: dodavati 2kπ; tangens/kotangens: kπ; k∈ℤ. Tangens nije definiran za π/2+kπ, kotangens za kπ. Krajnje vrijednosti sinusa/kosinusa ne stvaraju dvije različite točke.",
+    "izvor": "v3 i objašnjenja u ovom razgovoru",
+    "status_r03": "izrađeno u prototipu",
+    "status_u_izvoru": "ugrađeno/provjereno",
+    "dokaz": "v3"
+  },
+  {
+    "id": "MODUL-PRIJENOS-027",
+    "podrucje": "Koraci sučelja",
+    "opis": "Tri koraka: Vrijednost + kalkulator, Točke, Sva rješenja. Objašnjenje kalkulatora premjestiti u prvi korak.",
+    "izvor": "označena korisnička slika; v3",
+    "status_r03": "izrađeno u prototipu",
+    "status_u_izvoru": "ugrađeno/provjereno",
+    "dokaz": "v3"
+  },
+  {
+    "id": "MODUL-PRIJENOS-028",
+    "podrucje": "Odabir vrijednosti",
+    "opis": "Ukloniti odvojeni odabir predznaka; izravno ponuditi pozitivne i negativne vrijednosti. Nula samo jednom. Uz vrijednost navesti naziv funkcije (npr. vrijednost kotangensa).",
+    "izvor": "označena korisnička slika; v3",
+    "status_r03": "izrađeno u prototipu",
+    "status_u_izvoru": "ugrađeno/provjereno",
+    "dokaz": "v3"
+  },
+  {
+    "id": "MODUL-PRIJENOS-029",
+    "podrucje": "Isticanje na kružnici",
+    "opis": "Jednadžbu iznad kružnice uokviriti. Zadanu vrijednost označiti jasno uz zelenu točku. Pojačati točke i kutove rješenja, s jasnom pripadnošću oznake točki. Istaknuti pravac kroz ishodište i točku na tangenti.",
+    "izvor": "označena korisnička slika; v3",
+    "status_r03": "izrađeno u prototipu",
+    "status_u_izvoru": "ugrađeno/provjereno",
+    "dokaz": "v3: plavi prvi kut, crveni drugi, zeleno zadano, ljubičasti pravac"
+  },
+  {
+    "id": "MODUL-PRIJENOS-030",
+    "podrucje": "Uvećanje i interaktivnost",
+    "opis": "Sačuvati odabir funkcije/vrijednosti, prolazak kroz korake, povećanje kružnice i promjenu k radi praćenja periodičnosti.",
+    "izvor": "odobreni interaktivni prikaz; v3",
+    "status_r03": "izrađeno u prototipu",
+    "status_u_izvoru": "ugrađeno/provjereno",
+    "dokaz": "v3"
+  },
+  {
+    "id": "MODUL-PRIJENOS-031",
+    "podrucje": "Hijerarhija",
+    "opis": "Jasno vidljiv naslov cjeline, zatim odabir lekcije, pa sadržaj te lekcije. Cjelina prema korisničinoj slici nosi naslov Grafovi trigonometrijskih funkcija.",
+    "izvor": "posljednja uputa za preslagivanje stranice u ovom razgovoru",
+    "status_r03": "izrađeno u prototipu",
+    "status_u_izvoru": "ugrađeno/provjereno",
+    "dokaz": "Kod nakon v3: pregled cjeline 4, šest lekcija 4.1–4.6 i tri odjeljka svake lekcije. Provjereno u pregledniku na širokom i uskom prikazu. Objavu potvrditi zapisom deploymenta."
+  },
+  {
+    "id": "MODUL-PRIJENOS-032",
+    "podrucje": "Lekcije",
+    "opis": "Sačuvati slijed 4.1 grafovi sinusa/kosinusa; 4.2 grafovi tangensa/kotangensa; 4.3 svojstva; 4.4 primjene; 4.5 trigonometrijske jednadžbe; 4.6 trigonometrijske nejednadžbe.",
+    "izvor": "korisničina slika izbornika",
+    "status_r03": "izrađeno u prototipu",
+    "status_u_izvoru": "ugrađeno/provjereno",
+    "dokaz": "Kod nakon v3: pregled cjeline 4, šest lekcija 4.1–4.6 i tri odjeljka svake lekcije. Provjereno u pregledniku na širokom i uskom prikazu. Objavu potvrditi zapisom deploymenta."
+  },
+  {
+    "id": "MODUL-PRIJENOS-033",
+    "podrucje": "Odjeljci lekcije",
+    "opis": "Unutar odabrane lekcije jasno odvojiti Obradu lekcije, Riješene zadatke i Zadatke za vježbu; druge odjeljke dodavati smisleno prema dostupnom sadržaju.",
+    "izvor": "izravna korisnička uputa u ovom razgovoru",
+    "status_r03": "izrađeno u prototipu",
+    "status_u_izvoru": "ugrađeno/provjereno",
+    "dokaz": "Kod nakon v3: pregled cjeline 4, šest lekcija 4.1–4.6 i tri odjeljka svake lekcije. Provjereno u pregledniku na širokom i uskom prikazu. Objavu potvrditi zapisom deploymenta."
+  },
+  {
+    "id": "MODUL-PRIJENOS-034",
+    "podrucje": "Linearni argument",
+    "opis": "Za cijeli linearni argument uvesti t, riješiti osnovnu jednadžbu, zapisati skupine rješenja za t, vratiti supstituciju i paralelno raspisati grane pa opća rješenja za x.",
+    "izvor": "sačuvani sažetak razgovora Spajanje rada na MODULu",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "ugradnja u glavnu aplikaciju nije potvrđena"
+  },
+  {
+    "id": "MODUL-PRIJENOS-035",
+    "podrucje": "Zadani interval",
+    "opis": "Objasniti odabir dopuštenih cijelih brojeva k i provjeriti dobivene kutove u zadanom intervalu, uključujući pripadnost krajnjim točkama.",
+    "izvor": "dostupni sažetak dogovora o linearnom argumentu",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "nije potvrđena ugradnja"
+  },
+  {
+    "id": "MODUL-PRIJENOS-036",
+    "podrucje": "Redukcije – metoda",
+    "opis": "Učenici u lekciji 4.5 još nisu učili adicijske formule. Zadatke poput 4.5.2 rješavati formulama redukcije za sinus/kosinus, uz kružnicu koja prikazuje upravo transformirane argumente i projekcije. Ne koristiti adicijske formule ni pretvorbe zbroja u umnožak.",
+    "izvor": "sačuvani sažetak razgovora Nastavak bez Worka",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "nije potvrđena ugradnja"
+  },
+  {
+    "id": "MODUL-PRIJENOS-037",
+    "podrucje": "Redukcije – osam formula",
+    "opis": "Odobren je konačni interaktivni podsjetnik za dvije skupine formula: π±t i π/2±t. To je odobrenje prototipa; nije dokaz ugradnje u referentni Site.",
+    "izvor": "sačuvani najnoviji sažetak razgovora Nastavak bez Worka",
+    "status_r03": "izrađeno u prototipu",
+    "status_u_izvoru": "pripremljeno",
+    "dokaz": "Novi prikaz izrađen prema sačuvanoj odobrenoj specifikaciji i povezan u lekciju 4.5. Izvorni HTML ranijeg prototipa i njegova vizualna identičnost nisu potvrđeni. Identiteti i stanja T/A/B provjereni su u kodu."
+  },
+  {
+    "id": "MODUL-PRIJENOS-038",
+    "podrucje": "Redukcije – točke",
+    "opis": "Zelena početna točka T(t) uvijek ostaje vidljiva. Tri gumba: Sve tri točke (T+A+B), T i A, T i B. Ne prikazivati izolirano samo A ili B. Primijeniti u obje skupine formula.",
+    "izvor": "sačuvani izričiti dogovori iz drugog razgovora",
+    "status_r03": "izrađeno u prototipu",
+    "status_u_izvoru": "pripremljeno",
+    "dokaz": "Novi prikaz izrađen prema sačuvanoj odobrenoj specifikaciji i povezan u lekciju 4.5. Izvorni HTML ranijeg prototipa i njegova vizualna identičnost nisu potvrđeni. Identiteti i stanja T/A/B provjereni su u kodu."
+  },
+  {
+    "id": "MODUL-PRIJENOS-039",
+    "podrucje": "Redukcije – projekcije",
+    "opis": "Prave ortogonalne projekcije. Sinus i kosinus obojiti na stvarnim koordinatnim osima od ishodišta do projekcije, ne na paralelno pomaknutim osima. Pune obojene odsječke prikazati kao pravokutne trake priljubljene uz os. Oznake uz projekcijske točke i jasno prikazani odnosi koordinata.",
+    "izvor": "sačuvani sažeci ispravaka i odobrenog vizuala",
+    "status_r03": "izrađeno u prototipu",
+    "status_u_izvoru": "pripremljeno",
+    "dokaz": "Novi prikaz izrađen prema sačuvanoj odobrenoj specifikaciji i povezan u lekciju 4.5. Izvorni HTML ranijeg prototipa i njegova vizualna identičnost nisu potvrđeni. Identiteti i stanja T/A/B provjereni su u kodu."
+  },
+  {
+    "id": "MODUL-PRIJENOS-040",
+    "podrucje": "Redukcije – kontrole",
+    "opis": "Zadržati klizač t, izdvajanje prikaza sinusa/kosinusa i mogućnost skrivanja formula. Zadržati odobreni konačni izgled kružnica u budućim prikazima; za identičan kod dopuniti izvorni podsjetnik iz drugog razgovora.",
+    "izvor": "najnoviji sačuvani sažetak odobrenja",
+    "status_r03": "izrađeno u prototipu",
+    "status_u_izvoru": "pripremljeno",
+    "dokaz": "Novi prikaz izrađen prema sačuvanoj odobrenoj specifikaciji i povezan u lekciju 4.5. Izvorni HTML ranijeg prototipa i njegova vizualna identičnost nisu potvrđeni. Identiteti i stanja T/A/B provjereni su u kodu."
+  },
+  {
+    "id": "MODUL-PRIJENOS-041",
+    "podrucje": "Kvadratne trigonometrijske",
+    "opis": "U 4.5.7–4.5.9 t označava vrijednost trigonometrijske funkcije: sin x=t ili sin(3x)=t. Kod složenog argumenta dodatni u označava cijeli argument: 3x=u, 2x=u, x/2=u, x/3=u. Ne zamijeniti ta značenja.",
+    "izvor": "noviji sačuvani dogovor i MODUL_4.5.7-4.5.9.html",
+    "status_r03": "izrađeno u prototipu",
+    "status_u_izvoru": "ugrađeno/provjereno",
+    "dokaz": "Najnoviji izvor v2 povezan u lekciju 4.5. Matematički provjereni postupci 4.5.7–4.5.13 i konačni brojevi presjeka 4.5.26. Vizualni pregled spajanja nije dovršen; vidi SPOJENI_SADRZAJI_2026-12-12.md."
+  },
+  {
+    "id": "MODUL-PRIJENOS-042",
+    "podrucje": "Kvadratne – provjera t",
+    "opis": "Za sinus/kosinus vrijedi t∈[−1,1], pa neprihvatljive korijene odbaciti prije inverzne funkcije. Za tg/ctg slijediti domenu izvornog izraza; kod recipročnog izraza t≠0. Raspisati povratak supstitucije i sve dopuštene grane.",
+    "izvor": "MODUL_4.5.7-4.5.9.html; ranija opća pravila",
+    "status_r03": "izrađeno u prototipu",
+    "status_u_izvoru": "ugrađeno/provjereno",
+    "dokaz": "Najnoviji izvor v2 povezan u lekciju 4.5. Matematički provjereni postupci 4.5.7–4.5.13 i konačni brojevi presjeka 4.5.26. Vizualni pregled spajanja nije dovršen; vidi SPOJENI_SADRZAJI_2026-12-12.md."
+  },
+  {
+    "id": "MODUL-PRIJENOS-043",
+    "podrucje": "Video",
+    "opis": "Za probnu videolekciju odabran stil C: digitalna ploča/rukopis s grafičkim animacijama. Dugoročno željen strukturirani mini-tečaj (stil D), zasad odgođen.",
+    "izvor": "sačuvani sažetak razgovora Izrada AI videolekcija",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "demo i upute sačuvani; završni sustav nije potvrđen"
+  },
+  {
+    "id": "MODUL-PRIJENOS-044",
+    "podrucje": "Novi video",
+    "opis": "Korisnica je naknadno zatražila nova videoobjašnjenja bez korištenja stare snimke i poveznicu za isprobavanje. Postojeći demo sa starim govorom nije potvrda ispunjenja tog zahtjeva.",
+    "izvor": "sačuvani razgovor Korištenje snimki u nastavi; izvorni MODUL_Uputa_za_AI_tutora.md",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "nije potvrđeno dovršenje"
+  },
+  {
+    "id": "MODUL-PRIJENOS-045",
+    "podrucje": "Granice AI",
+    "opis": "Ogledna v3 koristi pripremljena pitanja i povratne informacije; nije otvoreni razgovorni generativni AI niti potvrđen model glasa nastavnice.",
+    "izvor": "MODUL_nacin_izrazavanja.md; pregled izvornog koda",
+    "status_r03": "izrađeno u prototipu",
+    "status_u_izvoru": "ugrađeno/provjereno",
+    "dokaz": "činjenica o opsegu verzije 3"
+  },
+  {
+    "id": "MODUL-PRIJENOS-046",
+    "podrucje": "Poslovni plan",
+    "opis": "Sačuvan je raniji MODUL AI Akademija Masterplan s razvojnim programom i ciljevima. Njegove planirane automatizacije, agenti, KPI-jevi i beta-protokol ne smiju se bez provjere označiti kao ostvarene funkcionalnosti aplikacije.",
+    "izvor": "MODUL_AI_Akademija_Masterplan.docx",
+    "status_r03": "izrađeno u prototipu",
+    "status_u_izvoru": "pripremljeno",
+    "dokaz": "raniji plan, nije dokaz implementacije"
+  },
+  {
+    "id": "MODUL-PRIJENOS-047",
+    "podrucje": "Reference",
+    "opis": "Znamto.hr i professorvmath.com navedeni su kao reference/inspiracija u razgovorima. Ne pripisivati im gotovu usporedbu ili provjerene komercijalne tvrdnje koje nisu dokumentirane.",
+    "izvor": "korisničini raniji linkovi",
+    "status_r03": "prijedlog",
+    "status_u_izvoru": "prijedlog",
+    "dokaz": "nije potvrđena zasebna analiza u ovom paketu"
+  },
+  {
+    "id": "MODUL-PRIJENOS-048",
+    "podrucje": "Arhivska potpunost",
+    "opis": "Izvorni dokumenti i stare verzije čuvaju se bez retroaktivnog ispravljanja. Sadržajne pogreške, proturječja i nepotvrđeni statusi navode se uz njih. Ne tvrditi da su nedostupni razgovori izvezeni u cijelosti.",
+    "izvor": "zahtjev za prijenos i stvarna dostupnost izvora",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "ovaj izvoz"
+  },
+  {
+    "id": "MODUL-PRIJENOS-049",
+    "podrucje": "Nastavak razvoja",
+    "opis": "U lekciji 4.5 dostupni su šest izvornih osnovnih zadataka s detaljnim postupkom i kružnicom te samostalna provjera odabira svih rješenja. Sačuvati prvi kut kako ga daje kalkulator.",
+    "izvor": "Korisničina uputa za organizaciju i odobrenje nastavka u ovom razgovoru; izvorni zadatak 4.5.1.",
+    "status_r03": "ugrađeno u glavni MODUL",
+    "status_u_izvoru": "ugrađeno/provjereno",
+    "dokaz": "Šest postupaka i 18 odgovora u bazi. Napredak kviza u R03 traje dok je stranica otvorena."
+  },
+  {
+    "id": "MODUL-PRIJENOS-050",
+    "podrucje": "Spajanje priprema",
+    "opis": "U isti referentni MODUL spojiti sve pronađene pripremljene jednadžbe i nejednadžbe uz očuvanje ranijih pravila i izvora.",
+    "izvor": "Izričite korisničine upute iz ovog razgovora 12.12.2026.; pronađene datoteke i snimka; sačuvani odobreni sažeci.",
+    "status_r03": "testirano i potvrđeno",
+    "status_u_izvoru": "ugrađeno/provjereno",
+    "dokaz": "46 + 19 postupaka otvara se u zajedničkom prikazu. Prošli su svi strukturirani koraci."
+  },
+  {
+    "id": "MODUL-PRIJENOS-051",
+    "podrucje": "Nejednadžbe – redoslijed",
+    "opis": "Zadržati sedam skupina, postupke i kružnice iz snimke 35511.mp4, uz dogovorene supstitucije t/u i točno označene rubove.",
+    "izvor": "Izričite korisničine upute iz ovog razgovora 12.12.2026.; pronađene datoteke i snimka; sačuvani odobreni sažeci.",
+    "status_r03": "ugrađeno u glavni MODUL",
+    "status_u_izvoru": "pripremljeno",
+    "dokaz": "Sedam dijelova, 19 postupaka i devet zapisa s tekstom za obradu."
+  },
+  {
+    "id": "MODUL-PRIJENOS-052",
+    "podrucje": "Poslani neobrađeni zadaci",
+    "opis": "Dodati i sve pronađene poslane neobrađene zadatke iz obje lekcije. Status za obradu odvojiti od pripremljenog postupka.",
+    "izvor": "Izričite korisničine upute iz ovog razgovora 12.12.2026.; pronađene datoteke i snimka; sačuvani odobreni sažeci.",
+    "status_r03": "izrađeno u prototipu",
+    "status_u_izvoru": "ugrađeno/provjereno",
+    "dokaz": "21 jednadžba i 16 nejednadžbi označene su za obradu, s brojevima i izvornim redoslijedom. Ukupni inventar prepoznatih priloga: 101 podzadatak, 64 s pripremljenim postupkom i 37 za obradu."
+  },
+  {
+    "id": "MODUL-PRIJENOS-053",
+    "podrucje": "Interaktivna nejednadžba",
+    "opis": "Sačuvati odabir funkcije, znaka i klizač granične vrijednosti; prikazati lukove, prazne i pune točke te domenu tangensa i kotangensa.",
+    "izvor": "Izričite korisničine upute iz ovog razgovora 12.12.2026.; pronađene datoteke i snimka; sačuvani odobreni sažeci.",
+    "status_r03": "izrađeno u prototipu",
+    "status_u_izvoru": "ugrađeno/provjereno",
+    "dokaz": "Povezan novi analitički interaktivni prikaz, uključujući apsolutnu vrijednost, točne vrijednosti, kalkulator i uvećanje. Provjereno 270688 usporedbi skupova s izvornim funkcijama; vizualna provjera još nije dovršena."
+  },
+  {
+    "id": "MODUL-PRIJENOS-054",
+    "podrucje": "Granice potvrde",
+    "opis": "Spajanje treba razlikovati izvorni sačuvani kod, kod prilagođen za integraciju i novo izrađen prikaz prema sačuvanoj specifikaciji.",
+    "izvor": "Izričite korisničine upute iz ovog razgovora 12.12.2026.; pronađene datoteke i snimka; sačuvani odobreni sažeci.",
+    "status_r03": "izrađeno u prototipu",
+    "status_u_izvoru": "ugrađeno/provjereno",
+    "dokaz": "Izvorni HTML-ovi sačuvani su uz SHA-256. Rekonstrukcija podsjetnika označena je u dokumentaciji. Ograničenja pristupa drugim razgovorima i lokalnom pregledu ostaju zabilježena."
+  },
+  {
+    "id": "MODUL-PRIJENOS-055",
+    "podrucje": "Odvojeni koraci nejednadžbi",
+    "opis": "Nejednadžbe moraju imati jasno odvojene korake kao jednadžbe. Postupak otvarati postupno; sačuvati račun, objašnjenja i pripadajuće kružnice.",
+    "izvor": "Korisničina primjedba u ovom razgovoru 12.12.2026.: zašto nejednadžbe nemaju lijepo odvojene korake kao jednadžbe.",
+    "status_r03": "testirano i potvrđeno",
+    "status_u_izvoru": "ugrađeno/provjereno",
+    "dokaz": "Koraci, prethodni/sljedeći korak, prikaži sve, ponovno od početka, slika izvornog postupka. Automatski obuhvat koraka i ručna provjera prikaza svih koraka."
+  },
+  {
+    "id": "CHAT45-001",
+    "podrucje": "Jednadžbe",
+    "opis": "Učeniku objašnjavati zašto radimo svaki nejasan korak, prirodno i toplo, ne samo nabrajati formule. Hrvatski, latinica.",
+    "izvor": "Dopuna 4.5 / DOPUNA_REGISTRA.md",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": ""
+  },
+  {
+    "id": "CHAT45-002",
+    "podrucje": "Jednadžbe",
+    "opis": "Bilježnički prikaz: Sljedeći korak dodaje korak ispod prethodnih; automatski glatki scroll; prethodni koraci ostaju dostupni običnim scrollom. Ne skrivati niti zamjenjivati prethodno.",
+    "izvor": "Dopuna 4.5 / DOPUNA_REGISTRA.md",
+    "status_r03": "testirano i potvrđeno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "Preglednik je otvorio svih 794 koraka; broj vidljivih koraka raste bez uklanjanja ranijih."
+  },
+  {
+    "id": "CHAT45-003",
+    "podrucje": "Jednadžbe",
+    "opis": "Kružnica: T(t) zelena, A plava, B narančasta. Ortonormirana geometrija, puni obojeni pravokutni odsječci od O do stvarne projekcije, priljubljeni uz os sa strane kvadranta; sinus lijevo/desno y-osi prema x-koordinati točke; kosinus iznad/ispod x-osi prema y-koordinati. Nema izmjeničnog/isprekidanog bojanja preklopa. Tanke pomoćne ortogonalne projekcije smiju biti isprekidane. Oznake cos A, sin A itd. neposredno uz kraj projekcije, u boji točke. Obojeni kutovi od pozitivne x-poluosi, matematički točni.",
+    "izvor": "Dopuna 4.5 / DOPUNA_REGISTRA.md",
+    "status_r03": "ugrađeno u glavni MODUL",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "Kružnica iscrtava pune projekcije i oznake uz osi. Vizualni rubni slučajevi ostaju otvoreni."
+  },
+  {
+    "id": "CHAT45-004",
+    "podrucje": "Jednadžbe",
+    "opis": "Redukcije: dvije skupine π±t i π/2±t, ukupno 8 formula. Kontrole Sve tri točke, T i A, T i B, T uvijek vidljiva; klizač t, izdvajanje sinusa/kosinusa, skrivanje formula. Pri podudaranju T i A na π/4 ne izgubiti oznaku ni boju; prikaz na istoj strani osi pažljivo razdvojiti bez odmicanja od zajedničke trake.",
+    "izvor": "Dopuna 4.5 / DOPUNA_REGISTRA.md",
+    "status_r03": "testirano i potvrđeno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "Testirani odabir skupine, T i A, izdvajanje sinusa, sakrivanje formula i uvećanje. Prvi odobreni prototip nije dostupan za potpunu vizualnu usporedbu."
+  },
+  {
+    "id": "CHAT45-005",
+    "podrucje": "Jednadžbe",
+    "opis": "4.5.2: prvo jedna kružnica s T i oba stvarna argumenta, ne dvije kružnice i ne unaprijed reducirana jednadžba. Učenik iščitava formule iz geometrije. Ne koristiti adicijske formule ni pretvorbe zbroja u umnožak (nisu obrađene). Za 2π i 3π/2 upotrijebiti periodičnost i poznate redukcije. Zatim provjera prije dijeljenja, osnovna jednadžba, RAD, rješenja na kružnici.",
+    "izvor": "Dopuna 4.5 / DOPUNA_REGISTRA.md",
+    "status_r03": "ugrađeno u glavni MODUL",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "Četiri zadatka s kružnicom stvarnih argumenata, redukcijom i provjerom prije dijeljenja. Tri točke potvrđene u 4.5.2 (4)."
+  },
+  {
+    "id": "CHAT45-006",
+    "podrucje": "Jednadžbe",
+    "opis": "Prvi kut iz kalkulatora u RAD, zadržati njegov predznak; sin⁻¹, cos⁻¹, tg⁻¹; za ctg koristiti tg⁻¹(1/y) kad y≠0, posebno y=0. Ne zamjenjivati negativan kut pozitivnom glavnom mjerom. Prikazati standardne kutove i točne vrijednosti na osima.",
+    "izvor": "Dopuna 4.5 / DOPUNA_REGISTRA.md",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": ""
+  },
+  {
+    "id": "CHAT45-007",
+    "podrucje": "Jednadžbe",
+    "opis": "Linearni argument: t označava cijeli argument, najprije riješiti za t, zatim vratiti supstituciju i paralelno raspisati sve grane.",
+    "izvor": "Dopuna 4.5 / DOPUNA_REGISTRA.md",
+    "status_r03": "ugrađeno u glavni MODUL",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "Zadaci 4.5.4–6 s oznakom t gdje je argument složen."
+  },
+  {
+    "id": "CHAT45-008",
+    "podrucje": "Jednadžbe",
+    "opis": "Zadani interval: klizač k, tablica k,x₁,x₂ s označenim dopuštenim rješenjima, točne radijanske vrijednosti uz pomične točke na stvarnom brojevnom pravcu; provjera rubova intervala.",
+    "izvor": "Dopuna 4.5 / DOPUNA_REGISTRA.md",
+    "status_r03": "ugrađeno u glavni MODUL",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "Zadatak TRIG-JED-0606: klizač, tablica i brojevni pravac."
+  },
+  {
+    "id": "CHAT45-009",
+    "podrucje": "Jednadžbe",
+    "opis": "Kvadratne (4.5.7–9 i dalje): t = vrijednost funkcije, npr. sin(3x)=t; u = cijeli složeni argument, npr. 3x=u. Provjeriti domenu i raspon t prije povratka supstitucije. Pun obrazac t₁,₂=(-b±√(b²−4ac))/(2a), pa konkretno uvrštavanje i odvojene grane, bez nizanja jednakosti.",
+    "izvor": "Dopuna 4.5 / DOPUNA_REGISTRA.md",
+    "status_r03": "ugrađeno u glavni MODUL",
+    "status_u_izvoru": "odobreno",
+    "dokaz": "Preuzeti koraci i grane. Zasebna matematička provjera V6 prošla na izvornom kodu."
+  },
+  {
+    "id": "CHAT45-010",
+    "podrucje": "Jednadžbe",
+    "opis": "4.5.10: bikvadratna, npr. cos²x=t, t∈[0,1]; za tg² t≥0, nakon povratka obuhvatiti ±√t i izbjegavati duplikate. 4.5.11 homogene; 4.5.12–13 faktoriziranje i jednadžbe višeg stupnja; 4.5.26 grafičko određivanje broja rješenja.",
+    "izvor": "Dopuna 4.5 / DOPUNA_REGISTRA.md",
+    "status_r03": "ugrađeno u glavni MODUL",
+    "status_u_izvoru": "pripremljeno",
+    "dokaz": "26 naprednih zadataka iz 4.5.10–13 i 4.5.26."
+  },
+  {
+    "id": "CHAT45-011",
+    "podrucje": "Jednadžbe",
+    "opis": "Odvojena provjera prije dijeljenja: objasniti čime želimo dijeliti i zašto; uvjet izraz≠0; ispitati izraz=0 u izvornoj jednadžbi; sačuvati eventualna rješenja; tek onda nastaviti dijeljenje u glavnom računu. Vizualno izdvojiti pomoćni račun. U najnovijem HTML-u ljubičasta provjera u svih 7 homogenih zadataka; primijeniti i na 4.5.2 i sve ostale relevantne zadatke.",
+    "izvor": "Dopuna 4.5 / DOPUNA_REGISTRA.md",
+    "status_r03": "testirano i potvrđeno",
+    "status_u_izvoru": "odobreno načelo; ljubičasta predložena i pripremljena u HTML-u",
+    "dokaz": "Ljubičasta provjera ugrađena za 4.5.2, 4.5.11 i 4.6.5 (6). Vidljivost okvira provjerena u 4.5.11 (1)."
+  },
+  {
+    "id": "CHAT45-012",
+    "podrucje": "Jednadžbe",
+    "opis": "Tangensna os x=1; kotangensna os y=1; stvarna projekcija pravca kroz ishodište, predznak i razmjer; prikaz prilagoditi i velikim vrijednostima.",
+    "izvor": "Dopuna 4.5 / DOPUNA_REGISTRA.md",
+    "status_r03": "izrađeno u prototipu",
+    "status_u_izvoru": "pripremljeno",
+    "dokaz": ""
+  },
+  {
+    "id": "CHAT45-013",
+    "podrucje": "Jednadžbe",
+    "opis": "Svi zadaci u bazi s potpunim rješenjima; tek nakon toga odabir za nastavu, domaći, vježbu. Ne uklanjati sadržaj zbog organizacije prikaza.",
+    "izvor": "Dopuna 4.5 / DOPUNA_REGISTRA.md",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno",
+    "dokaz": ""
+  },
+  {
+    "id": "CHAT45-014",
+    "podrucje": "Jednadžbe",
+    "opis": "Načini rada: Učim, Rješavam uz pomoć, Rješavam samostalno, Provjeravam znanje; nastavnički odabiri za nastavu/domaći. Ne tretirati kao odobreno ili implementirano.",
+    "izvor": "Dopuna 4.5 / DOPUNA_REGISTRA.md",
+    "status_r03": "prijedlog",
+    "status_u_izvoru": "prijedlog",
+    "dokaz": ""
+  },
+  {
+    "id": "CHAT45-015",
+    "podrucje": "Jednadžbe",
+    "opis": "Za duže zadatke kumulativni podsjetnik Dosad smo dobili: desktop/tablet 75:25, mobitel postupak gore 70%, podsjetnik dolje 30%; rezultat se dodaje istovremeno s otvaranjem koraka. Ovo je dodatni zahtjev, ne tvrdnja da ga HTML već sadrži.",
+    "izvor": "Dopuna 4.5 / DOPUNA_REGISTRA.md",
+    "status_r03": "testirano i potvrđeno",
+    "status_u_izvoru": "odobreno prema novijim projektnim dogovorima",
+    "dokaz": "Izmjereno 75:25 na 1366 i 900 px te 70:30 na 390 px. Testiran prikaz podsjetnika kad korak ima označen sažetak."
+  },
+  {
+    "id": "MODUL-R03-MAT-001",
+    "podrucje": "Zapis",
+    "opis": "Otvoreni intervali ⟨ ⟩, zatvoreni [ ], parametar k ∈ ℤ, izdvoji završni skup rješenja.",
+    "izvor": "Paket 4.6 / DOGOVORI.md; trenutni zahtjev",
+    "status_r03": "ugrađeno u glavni MODUL",
+    "status_u_izvoru": "odobreno ili sačuvana korisnička uputa",
+    "dokaz": "Prikaz MathJaxa prošao. Pojedinačni raniji zapisi traže sadržajnu reviziju."
+  },
+  {
+    "id": "MODUL-R03-MAT-002",
+    "podrucje": "Nejednadžbe",
+    "opis": "Osnovna bez supstitucije, t za cijeli složeni argument. Kod kvadratne t je vrijednost, u je složeni argument kad se trebaju obje zamjene. Domenu i presjek zadržati.",
+    "izvor": "Paket 4.6 / DOGOVORI.md; 35511.mp4",
+    "status_r03": "ugrađeno u glavni MODUL",
+    "status_u_izvoru": "odobreno ili sačuvana korisnička uputa",
+    "dokaz": "19 postupaka iz zasebnog paketa, dopunjena domena i 8 punih formula."
+  },
+  {
+    "id": "MODUL-R03-MAT-003",
+    "podrucje": "Predznak",
+    "opis": "Nultočke punom formulom pa uvrštavanje, bez naknadnog faktoriziranja kvadratnog izraza. Zadrži izvornu parabolu i kompaktnu tablicu s pravim i zaokruženim predznacima rješenja.",
+    "izvor": "Korisničine upute o skripti nejednadžbi; paket 4.6",
+    "status_r03": "ugrađeno u glavni MODUL",
+    "status_u_izvoru": "odobreno ili sačuvana korisnička uputa",
+    "dokaz": "Sačuvani grafovi i tablica za 4.6.6 (4). Opće pravilo za sve buduće zadatke."
+  },
+  {
+    "id": "MODUL-R03-MAT-004",
+    "podrucje": "Geometrija",
+    "opis": "Označi točne projekcije i granične točke. Razlikuj otvorene i zatvorene rubove intervala. Zadrži predznak i stvarnu parabolu.",
+    "izvor": "Paket 4.6 / DOGOVORI.md; snimka",
+    "status_r03": "ugrađeno u glavni MODUL",
+    "status_u_izvoru": "odobreno ili sačuvana korisnička uputa",
+    "dokaz": "Tehnički test kružnice prošao; pojedinačne parabole još nemaju zasebnu vizualnu potvrdu."
+  },
+  {
+    "id": "MODUL-R03-MAT-005",
+    "podrucje": "Zapis",
+    "opis": "Svaka jednadžba ima dvije strane. Nakon strelice novi red. Obvezno raspisati uvjete i presjek s uvjetima.",
+    "izvor": "Matematicki_zapis_pravila.md; trenutni zahtjev",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno ili sačuvana korisnička uputa",
+    "dokaz": "Naslijeđeni uvoz još čeka pojedinačnu uredničku provjeru."
+  },
+  {
+    "id": "MODUL-R03-MET-001",
+    "podrucje": "Objašnjenja",
+    "opis": "Uz novi pojam, svojstvo, formulu, odabir metode ili neočiti korak objasni zašto, toplim profesorskim tonom.",
+    "izvor": "AI tutor za trigonometriju; trenutni zahtjev",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno ili sačuvana korisnička uputa",
+    "dokaz": "Primijenjeno u novim prijelaznim objašnjenjima. Potrebna urednička provjera cijelog starog uvoza."
+  },
+  {
+    "id": "MODUL-R03-UX-001",
+    "podrucje": "Parnost",
+    "opis": "Prikaži f(x) i f(−x) na kružnici i grafu, objasni simetriju i daj povratnu informaciju.",
+    "izvor": "MODUL_parnost_nadogradnja.zip",
+    "status_r03": "testirano i potvrđeno",
+    "status_u_izvoru": "odobreno ili sačuvana korisnička uputa",
+    "dokaz": "Odabir funkcije i odgovor o neparnosti provjeren u pregledniku."
+  },
+  {
+    "id": "MODUL-R03-UX-002",
+    "podrucje": "Uvećanje",
+    "opis": "Omogući veći prikaz kružnica uz postupke i u obradi.",
+    "izvor": "Trenutni zahtjev; V6",
+    "status_r03": "testirano i potvrđeno",
+    "status_u_izvoru": "odobreno ili sačuvana korisnička uputa",
+    "dokaz": "Otvoren modal u obradi redukcija."
+  },
+  {
+    "id": "MODUL-R03-UX-003",
+    "podrucje": "Grafovi",
+    "opis": "Zadrži široku prikazanu domenu i vidljive osi. Objasni prekide i period tangensa/kotangensa.",
+    "izvor": "Plan pripreme za trigonometriju; PDF 4.2",
+    "status_r03": "testirano i potvrđeno",
+    "status_u_izvoru": "odobreno ili sačuvana korisnička uputa",
+    "dokaz": "Promjenom funkcije precrtan graf kotangensa i prikazano objašnjenje asimptota."
+  },
+  {
+    "id": "MODUL-R03-TEH-001",
+    "podrucje": "Arhitektura",
+    "opis": "Jedna nastavna aplikacija. Zadrži ID-eve, relacijski katalog, LaTeX datoteke, odvojene parametre vizualizacije i proširivost za maturu i AI tutor.",
+    "izvor": "R02; trenutni zahtjev",
+    "status_r03": "testirano i potvrđeno",
+    "status_u_izvoru": "odobreno ili sačuvana korisnička uputa",
+    "dokaz": "SQLite integrity_check i foreign_key_check. Posebne relacije za grane, tablice i provjere. Integracije s maturom i tutorom odgođene."
+  },
+  {
+    "id": "MODUL-R03-TEH-002",
+    "podrucje": "Studio",
+    "opis": "Uređivanje dizajna i predložaka po uređaju, LaTeXa, koraka, provjera, podsjetnika, vizualizacija i iznimaka. Pregled i lokalno trajno spremanje.",
+    "izvor": "R02; trenutni zahtjev",
+    "status_r03": "testirano i potvrđeno",
+    "status_u_izvoru": "odobreno ili sačuvana korisnička uputa",
+    "dokaz": "Test lokalnog API-ja, fizičkih datoteka, restarta i povrata nakon pogreške. Napredni rasporedi i vizualizacije uređuju se kroz JSON i kod."
+  },
+  {
+    "id": "MODUL-R03-TEH-003",
+    "podrucje": "GitHub",
+    "opis": "Uporabi postojeći modul-nastava i postojeći Python; probne lokalne izmjene iz Studija ne uključiti. Odvojiti lokalno spremanje, commit, push i produkcijsku objavu.",
+    "izvor": "Trenutni zahtjev",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno ili sačuvana korisnička uputa",
+    "dokaz": "Izgrađeno iz čistog priloženog R02. Pripremljene upute."
+  },
+  {
+    "id": "MODUL-R03-TEH-004",
+    "podrucje": "Statusi",
+    "opis": "Kumulativni registar sa stabilnim ID-evima, izvorima, korisničkim odobrenjem, stanjem prototipa, ugradnje i stvarnog testa.",
+    "izvor": "R02; glavni registar; trenutni zahtjev",
+    "status_r03": "ugrađeno u glavni MODUL",
+    "status_u_izvoru": "odobreno ili sačuvana korisnička uputa",
+    "dokaz": "Ovaj dokument, strojno čitljivi registar i izvorni registri."
+  },
+  {
+    "id": "MODUL-R03-TEH-005",
+    "podrucje": "Prioritet",
+    "opis": "Nastavni rad ima prioritet. Komercijalizacija, naplata i potpuni AI tutor odgođeni.",
+    "izvor": "Trenutni zahtjev",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno ili sačuvana korisnička uputa",
+    "dokaz": "Lokalni pregled je u paketu."
+  },
+  {
+    "id": "MODUL-R03-NAST-001",
+    "podrucje": "Materijali",
+    "opis": "Posebna obrada tangensa i kotangensa za srednju školu.",
+    "izvor": "Plan pripreme za trigonometriju",
+    "status_r03": "ugrađeno u glavni MODUL",
+    "status_u_izvoru": "odobreno ili sačuvana korisnička uputa",
+    "dokaz": "4.2 i pronađeni PDF."
+  },
+  {
+    "id": "MODUL-R03-NAST-002",
+    "podrucje": "Materijali",
+    "opis": "Za zadatke s primjenom prvo zasebno objasni model, zatim grupiraj riješene zadatke istog modela. Jednostavan jezik pri postavljanju problema.",
+    "izvor": "Izrada skripte eksponencijalnih i logaritamskih funkcija",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno ili sačuvana korisnička uputa",
+    "dokaz": "Uputa za kasniji prijenos."
+  },
+  {
+    "id": "MODUL-R03-NAST-003",
+    "podrucje": "Materijali",
+    "opis": "Jedan zadatak po slajdu. Ako sadržaj zahtijeva više prostora, koristi dva stupca.",
+    "izvor": "Izrada vizualne skripte",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno ili sačuvana korisnička uputa",
+    "dokaz": "Uputa za slajdove."
+  },
+  {
+    "id": "MODUL-R03-NAST-004",
+    "podrucje": "Materijali",
+    "opis": "PDF obrada, zadaci i detaljna rješenja po mogućnosti odvojeni za matematički i opći smjer.",
+    "izvor": "Plan pripreme za trigonometriju, pronađeni sažetak",
+    "status_r03": "dogovoreno",
+    "status_u_izvoru": "odobreno ili sačuvana korisnička uputa",
+    "dokaz": "Za buduće nastavne izvoze."
+  }
+]

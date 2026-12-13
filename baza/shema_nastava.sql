@@ -19,3 +19,12 @@ CREATE TABLE zadaci_vizualizacije(zadatak_id TEXT REFERENCES zadaci(id), redosli
 CREATE TABLE koraci_vizualizacije(korak_id TEXT REFERENCES koraci(id), redoslijed INTEGER NOT NULL, vizualizacija_id TEXT NOT NULL REFERENCES vizualizacije(id), pozicija TEXT NOT NULL, parametri_json TEXT NOT NULL, PRIMARY KEY(korak_id,redoslijed));
 CREATE INDEX zadaci_lekcije_po_lekciji ON zadaci_lekcije(lekcija_id);
 -- Programi/ishodi, bodovanje, testovi i naplata ostaju dio ER nacrta, nisu implementirani u ovom radnom katalogu.
+
+-- Dodatni metodički dijelovi koraka, s posebnim izvorima za Studio.
+CREATE TABLE koraci_pomoc (
+    korak_id TEXT NOT NULL REFERENCES koraci(id),
+    vrsta TEXT NOT NULL CHECK(vrsta IN ('provjera','tablica','grana')),
+    redoslijed INTEGER NOT NULL,
+    sadrzaj_id TEXT NOT NULL REFERENCES sadrzaji(id),
+    PRIMARY KEY (korak_id,vrsta,redoslijed)
+);

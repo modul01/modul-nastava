@@ -1,8 +1,38 @@
 [
- {"id":"4.1","naziv":"Grafovi funkcija sinus i kosinus","redoslijed":1,"status":"za_prijenos"},
- {"id":"4.2","naziv":"Grafovi funkcija tangens i kotangens","redoslijed":2,"status":"materijal_dostupan"},
- {"id":"4.3","naziv":"Svojstva trigonometrijskih funkcija","redoslijed":3,"status":"uvoz_v3"},
- {"id":"4.4","naziv":"Primjeri primjene trigonometrijskih funkcija","redoslijed":4,"status":"za_prijenos"},
- {"id":"4.5","naziv":"Trigonometrijske jednadžbe","redoslijed":5,"status":"djelomicni_uvoz"},
- {"id":"4.6","naziv":"Trigonometrijske nejednadžbe","redoslijed":6,"status":"ceka_izvoz_v6"}
+  {
+    "id": "4.1",
+    "naziv": "Grafovi funkcija sinus i kosinus",
+    "redoslijed": 1,
+    "status": "uvezeno_za_provjeru"
+  },
+  {
+    "id": "4.2",
+    "naziv": "Grafovi funkcija tangens i kotangens",
+    "redoslijed": 2,
+    "status": "uvezeno_za_provjeru"
+  },
+  {
+    "id": "4.3",
+    "naziv": "Svojstva trigonometrijskih funkcija",
+    "redoslijed": 3,
+    "status": "uvoz_v3"
+  },
+  {
+    "id": "4.4",
+    "naziv": "Primjeri primjene trigonometrijskih funkcija",
+    "redoslijed": 4,
+    "status": "za_prijenos"
+  },
+  {
+    "id": "4.5",
+    "naziv": "Trigonometrijske jednadžbe",
+    "redoslijed": 5,
+    "status": "uvezeno_za_provjeru"
+  },
+  {
+    "id": "4.6",
+    "naziv": "Trigonometrijske nejednadžbe",
+    "redoslijed": 6,
+    "status": "uvezeno_za_provjeru"
+  }
 ]

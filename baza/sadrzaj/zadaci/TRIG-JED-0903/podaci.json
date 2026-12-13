@@ -1,17 +1,17 @@
 {
   "id": "TRIG-JED-0903",
-  "naziv": "Zadatak 9. (3)",
-  "oznaka_izvora": "4.5.9. (3)",
-  "izvor_id": "IZV-JED-STARI",
+  "naziv": "Zadatak (3)",
+  "oznaka_izvora": "4.5.9 (3)",
+  "izvor_id": "IZV-R03-JED",
   "stranica": null,
   "lekcije": [
     "TRIG-JED-L09"
   ],
   "programi": [],
   "ishodi": [],
-  "status": "stariji_prototip",
+  "status": "uvezeno_za_provjeru",
   "objava": "provjeriti",
-  "napomena": "zadaci/TRIG-JED-0903/napomena.tex",
+  "napomena": null,
   "vizualizacije": [],
   "podzadaci": [
     {
@@ -20,7 +20,7 @@
       "redoslijed": 1,
       "tezina": null,
       "tipovi": [],
-      "zadatak": "zadaci/TRIG-JED-0903/TRIG-JED-0903-P01/zadatak.tex",
+      "zadatak": "zadaci/TRIG-JED-0903/TRIG-JED-0903-P01/zadatak-r03.tex",
       "uvjeti": [],
       "napomena": null,
       "rjesenja": [
@@ -28,10 +28,91 @@
           "id": "TRIG-JED-0903-P01-R01",
           "metoda_id": null,
           "glavno": true,
-          "rezultat": "zadaci/TRIG-JED-0903/TRIG-JED-0903-P01/rezultat.tex",
+          "rezultat": "zadaci/TRIG-JED-0903/TRIG-JED-0903-P01/rezultat-r03.tex",
           "koraci": [
             {
               "id": "TRIG-JED-0903-P01-R01-K01",
+              "redoslijed": 1,
+              "naslov": "Uvjeti",
+              "sadrzaj": "zadaci/TRIG-JED-0903/TRIG-JED-0903-P01/rjesenje/r03-01.tex",
+              "podsjetnik": "zadaci/TRIG-JED-0903/TRIG-JED-0903-P01/rjesenje/podsjetnik-r03-01.tex",
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-JED-0903-P01-R01-K02",
+              "redoslijed": 2,
+              "naslov": "Uvodimo supstituciju",
+              "sadrzaj": "zadaci/TRIG-JED-0903/TRIG-JED-0903-P01/rjesenje/r03-02.tex",
+              "podsjetnik": "zadaci/TRIG-JED-0903/TRIG-JED-0903-P01/rjesenje/podsjetnik-r03-02.tex",
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-JED-0903-P01-R01-K03",
+              "redoslijed": 3,
+              "naslov": "Rješavamo kvadratnu jednadžbu",
+              "sadrzaj": "zadaci/TRIG-JED-0903/TRIG-JED-0903-P01/rjesenje/r03-03.tex",
+              "podsjetnik": "zadaci/TRIG-JED-0903/TRIG-JED-0903-P01/rjesenje/podsjetnik-r03-03.tex",
+              "vizualizacije": [],
+              "grane": [
+                "zadaci/TRIG-JED-0903/TRIG-JED-0903-P01/rjesenje/grana-03-01.tex",
+                "zadaci/TRIG-JED-0903/TRIG-JED-0903-P01/rjesenje/grana-03-02.tex"
+              ]
+            },
+            {
+              "id": "TRIG-JED-0903-P01-R01-K04",
+              "redoslijed": 4,
+              "naslov": "Provjeravamo dobivene vrijednosti",
+              "sadrzaj": "zadaci/TRIG-JED-0903/TRIG-JED-0903-P01/rjesenje/r03-04.tex",
+              "podsjetnik": "zadaci/TRIG-JED-0903/TRIG-JED-0903-P01/rjesenje/podsjetnik-r03-04.tex",
+              "vizualizacije": [
+                {
+                  "id": "VIZ-R03-SVG",
+                  "pozicija": "uz_korak",
+                  "redoslijed": 1,
+                  "parametri": {
+                    "datoteka": "vizualizacije/r03/TRIG-JED-0903-04-01.svg"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "TRIG-JED-0903-P01-R01-K05",
+              "redoslijed": 5,
+              "naslov": "Vraćamo supstituciju i rješavamo osnovne jednadžbe",
+              "sadrzaj": "zadaci/TRIG-JED-0903/TRIG-JED-0903-P01/rjesenje/r03-05.tex",
+              "podsjetnik": "zadaci/TRIG-JED-0903/TRIG-JED-0903-P01/rjesenje/podsjetnik-r03-05.tex",
+              "vizualizacije": [
+                {
+                  "id": "VIZ-R03-SVG",
+                  "pozicija": "uz_korak",
+                  "redoslijed": 1,
+                  "parametri": {
+                    "datoteka": "vizualizacije/r03/TRIG-JED-0903-05-01.svg"
+                  }
+                }
+              ],
+              "grane": [
+                "zadaci/TRIG-JED-0903/TRIG-JED-0903-P01/rjesenje/grana-05-01.tex"
+              ]
+            },
+            {
+              "id": "TRIG-JED-0903-P01-R01-K06",
+              "redoslijed": 6,
+              "naslov": "Konačno rješenje",
+              "sadrzaj": "zadaci/TRIG-JED-0903/TRIG-JED-0903-P01/rjesenje/r03-06.tex",
+              "podsjetnik": "zadaci/TRIG-JED-0903/TRIG-JED-0903-P01/rjesenje/podsjetnik-r03-06.tex",
+              "vizualizacije": []
+            }
+          ]
+        },
+        {
+          "id": "TRIG-JED-0903-P01-R01-R02",
+          "metoda_id": null,
+          "glavno": false,
+          "rezultat": "zadaci/TRIG-JED-0903/TRIG-JED-0903-P01/rezultat.tex",
+          "koraci": [
+            {
+              "id": "TRIG-JED-0903-P01-R01-R02-K01",
               "redoslijed": 1,
               "naslov": "Uvjeti",
               "sadrzaj": "zadaci/TRIG-JED-0903/TRIG-JED-0903-P01/rjesenje/korak-01.tex",
@@ -39,7 +120,7 @@
               "vizualizacije": []
             },
             {
-              "id": "TRIG-JED-0903-P01-R01-K02",
+              "id": "TRIG-JED-0903-P01-R01-R02-K02",
               "redoslijed": 2,
               "naslov": "Uvodimo supstituciju",
               "sadrzaj": "zadaci/TRIG-JED-0903/TRIG-JED-0903-P01/rjesenje/korak-02.tex",
@@ -47,7 +128,7 @@
               "vizualizacije": []
             },
             {
-              "id": "TRIG-JED-0903-P01-R01-K03",
+              "id": "TRIG-JED-0903-P01-R01-R02-K03",
               "redoslijed": 3,
               "naslov": "Rješavamo kvadratnu jednadžbu",
               "sadrzaj": "zadaci/TRIG-JED-0903/TRIG-JED-0903-P01/rjesenje/korak-03.tex",
@@ -55,7 +136,7 @@
               "vizualizacije": []
             },
             {
-              "id": "TRIG-JED-0903-P01-R01-K04",
+              "id": "TRIG-JED-0903-P01-R01-R02-K04",
               "redoslijed": 4,
               "naslov": "Provjeravamo dobivene vrijednosti",
               "sadrzaj": "zadaci/TRIG-JED-0903/TRIG-JED-0903-P01/rjesenje/korak-04.tex",
@@ -72,7 +153,7 @@
               ]
             },
             {
-              "id": "TRIG-JED-0903-P01-R01-K05",
+              "id": "TRIG-JED-0903-P01-R01-R02-K05",
               "redoslijed": 5,
               "naslov": "Vraćamo supstituciju i rješavamo osnovne jednadžbe",
               "sadrzaj": "zadaci/TRIG-JED-0903/TRIG-JED-0903-P01/rjesenje/korak-05.tex",
@@ -89,7 +170,7 @@
               ]
             },
             {
-              "id": "TRIG-JED-0903-P01-R01-K06",
+              "id": "TRIG-JED-0903-P01-R01-R02-K06",
               "redoslijed": 6,
               "naslov": "Konačno rješenje",
               "sadrzaj": "zadaci/TRIG-JED-0903/TRIG-JED-0903-P01/rjesenje/korak-06.tex",

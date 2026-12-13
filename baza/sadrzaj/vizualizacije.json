@@ -1,6 +1,36 @@
 [
- {"id":"VIZ-SV-SLIKA","vrsta":"slika","verzija":1,"komponenta":"slika","opis":"Izvorni graf iz V3. Prije objave provjera prava."},
- {"id":"VIZ-JED-SVG","vrsta":"svg","verzija":1,"komponenta":"slika","opis":"Sačuvani grafički prikaz starijeg prototipa."},
- {"id":"VIZ-KRUZNICA-V3","vrsta":"interaktivna","verzija":3,"komponenta":"prikazi/v3/jednadzbe/index.html","opis":"Izvorna interaktivna brojevna kružnica V3, četiri funkcije, kalkulator u RAD, pomak k."},
- {"id":"VIZ-SVOJSTVA-V3","vrsta":"interaktivna","verzija":3,"komponenta":"prikazi/v3/index.html","opis":"Izvorni interaktivni prikaz svojstava V3: parnost, kvadranti, periodičnost."}
+  {
+    "id": "VIZ-SV-SLIKA",
+    "vrsta": "slika",
+    "verzija": 1,
+    "komponenta": "slika",
+    "opis": "Izvorni graf iz V3. Prije objave provjera prava."
+  },
+  {
+    "id": "VIZ-JED-SVG",
+    "vrsta": "svg",
+    "verzija": 1,
+    "komponenta": "slika",
+    "opis": "Sačuvani grafički prikaz starijeg prototipa."
+  },
+  {
+    "id": "VIZ-KRUZNICA-V3",
+    "vrsta": "interaktivna",
+    "verzija": 3,
+    "komponenta": "prikazi/v3/jednadzbe/index.html",
+    "opis": "Izvorna interaktivna brojevna kružnica V3, četiri funkcije, kalkulator u RAD, pomak k."
+  },
+  {
+    "id": "VIZ-SVOJSTVA-V3",
+    "vrsta": "interaktivna",
+    "verzija": 3,
+    "komponenta": "prikazi/v3/index.html",
+    "opis": "Izvorni interaktivni prikaz svojstava V3: parnost, kvadranti, periodičnost."
+  },
+  {
+    "id": "VIZ-R03-SVG",
+    "vrsta": "svg",
+    "verzija": 1,
+    "komponenta": "slika"
+  }
 ]

@@ -21,6 +21,63 @@ def sigurna_tex(rel):
     if not p.is_relative_to(BASE.resolve()): raise ValueError('Neispravna putanja.')
     return p
 
+def datoteka_zadatka(zid):
+    if not isinstance(zid,str) or not re.fullmatch(r'[A-Za-z0-9-]+',zid):
+        raise ValueError('Neispravan ID zadatka.')
+    path=(BASE/'zadaci'/zid/'podaci.json').resolve()
+    if not path.is_relative_to((BASE/'zadaci').resolve()) or not path.is_file():
+        raise ValueError('Nepoznat zadatak.')
+    return path
+
+def azuriraj_zadatak(data, backups):
+    path=datoteka_zadatka(data['id'])
+    zadatak=json_read(path)
+    naziv=data['naziv'].strip()
+    if not naziv or len(naziv)>200:
+        raise ValueError('Naziv treba imati od 1 do 200 znakova.')
+    zadatak['naziv']=naziv
+    postavke=data.get('iznimke',{})
+    if set(postavke)-{'racunalo','tablet','mobitel'}:
+        raise ValueError('Nepoznat uređaj.')
+    za_provjeru=ucitaj()
+    for uredaj, vrijednosti in postavke.items():
+        if set(vrijednosti)-{'udio_postupka','podsjetnik','navigacija'}:
+            raise ValueError('Nepoznata postavka predloška.')
+        za_provjeru['zadatak'][uredaj].update(vrijednosti)
+    provjeri(za_provjeru)
+    zadatak['iznimke']=postavke
+    korak_id=data.get('korak')
+    if korak_id:
+        korak=next((k for p in zadatak['podzadaci'] for r in p['rjesenja']
+                    for k in r['koraci'] if k['id']==korak_id),None)
+        if korak is None:
+            raise ValueError('Nepoznat korak.')
+        naslov=data['naslov'].strip()
+        if not naslov or len(naslov)>150:
+            raise ValueError('Naslov koraka treba imati od 1 do 150 znakova.')
+        korak['naslov']=naslov
+        for polje in ('sadrzaj','podsjetnik','provjera'):
+            vrijednost=data[polje]
+            if not isinstance(vrijednost,str):
+                raise ValueError('Očekuje se LaTeX tekst.')
+            if not vrijednost.strip() and polje!='sadrzaj':
+                korak[polje]=None
+                continue
+            if korak.get(polje):
+                odrediste=sigurna_tex(korak[polje])
+            else:
+                odrediste=path.parent/f'{korak_id}-{polje}.tex'
+                korak[polje]=odrediste.relative_to(BASE).as_posix()
+            backups[odrediste]=odrediste.read_bytes() if odrediste.exists() else None
+            odrediste.write_text(vrijednost,encoding='utf8')
+        viz=data.get('vizualizacije',[])
+        if not isinstance(viz,list) or any(not isinstance(v,dict) or
+                not {'id','pozicija','redoslijed','parametri'} <= v.keys() for v in viz):
+            raise ValueError('Očekuje se popis vizualizacija s parametrima.')
+        korak['vizualizacije']=viz
+    backups[path]=path.read_bytes()
+    json_write(path,zadatak)
+
 class Handler(SimpleHTTPRequestHandler):
     def __init__(self,*a,**kw):super().__init__(*a,directory=str(ROOT),**kw)
     def response_json(self,obj,status=200):
@@ -30,6 +87,12 @@ class Handler(SimpleHTTPRequestHandler):
         if not self.valid_host():self.send_error(403);return
         u=urllib.parse.urlsplit(self.path); path=u.path
         if path=='/api/katalog': self.response_json({**katalog(),'token':TOKEN});return
+        if path=='/api/zadatak':
+            try:
+                item=json_read(datoteka_zadatka(urllib.parse.parse_qs(u.query)['id'][0]))
+                self.response_json(item)
+            except Exception as e:self.response_json({'pogreska':str(e)},400)
+            return
         if path=='/api/tex':
             try:self.response_json({'tekst':sigurna_tex(urllib.parse.parse_qs(u.query)['putanja'][0]).read_text(encoding='utf8')})
             except Exception as e:self.response_json({'pogreska':str(e)},400)
@@ -72,6 +135,7 @@ class Handler(SimpleHTTPRequestHandler):
                         kid=rid+'-K-'+uuid4().hex; broj=max([k['redoslijed'] for k in r['koraci']]+[0])+1
                         dest=p.parent/(kid+'.tex'); dest.write_text('% Upiši postupak i objasni zašto radimo ovaj korak.\n',encoding='utf8');backups[dest]=None;backups[p]=p.read_bytes()
                         r['koraci'].append({'id':kid,'redoslijed':broj,'naslov':naziv,'sadrzaj':dest.relative_to(BASE).as_posix(),'podsjetnik':None,'vizualizacije':[]});json_write(p,row)
+                    elif self.path=='/api/zadatak':azuriraj_zadatak(d,backups)
                     elif self.path=='/api/izgradi':pass
                     else:raise ValueError('Nepoznata radnja.')
                     izgradi()

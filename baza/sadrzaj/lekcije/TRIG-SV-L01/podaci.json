@@ -10,7 +10,7 @@
   "uvod": "lekcije/TRIG-SV-L01/uvod.tex",
   "teorija": "lekcije/TRIG-SV-L01/teorija.tex",
   "podsjetnik": "lekcije/TRIG-SV-L01/podsjetnik.tex",
-  "vizualizacija": "parity",
+  "vizualizacija": "parnost",
   "primjer": {
     "naziv": "Dva pravila u istom izrazu",
     "zadatak": "lekcije/TRIG-SV-L01/primjer-zadatak.tex",

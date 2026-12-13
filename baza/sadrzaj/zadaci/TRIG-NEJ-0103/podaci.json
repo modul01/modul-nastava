@@ -1,0 +1,71 @@
+{
+  "id": "TRIG-NEJ-0103",
+  "naziv": "Zadatak (3)",
+  "oznaka_izvora": "4.6.1 (3)",
+  "izvor_id": "IZV-R03-NEJ",
+  "stranica": null,
+  "lekcije": [
+    "TRIG-NEJ-L01"
+  ],
+  "programi": [],
+  "ishodi": [],
+  "status": "uvezeno_za_provjeru",
+  "objava": "provjeriti",
+  "napomena": null,
+  "vizualizacije": [],
+  "podzadaci": [
+    {
+      "id": "TRIG-NEJ-0103-P01",
+      "oznaka": "",
+      "redoslijed": 1,
+      "tezina": null,
+      "tipovi": [],
+      "zadatak": "zadaci/TRIG-NEJ-0103/TRIG-NEJ-0103-P01/zadatak-r03.tex",
+      "uvjeti": [],
+      "napomena": null,
+      "rjesenja": [
+        {
+          "id": "TRIG-NEJ-0103-P01-R01",
+          "metoda_id": null,
+          "glavno": true,
+          "rezultat": "zadaci/TRIG-NEJ-0103/TRIG-NEJ-0103-P01/rezultat-r03.tex",
+          "koraci": [
+            {
+              "id": "TRIG-NEJ-0103-P01-R01-K01",
+              "redoslijed": 1,
+              "naslov": "Domena",
+              "sadrzaj": "zadaci/TRIG-NEJ-0103/TRIG-NEJ-0103-P01/rjesenje/r03-01.tex",
+              "podsjetnik": "zadaci/TRIG-NEJ-0103/TRIG-NEJ-0103-P01/rjesenje/podsjetnik-r03-01.tex",
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-NEJ-0103-P01-R01-K02",
+              "redoslijed": 2,
+              "naslov": "Granični kutovi",
+              "sadrzaj": "zadaci/TRIG-NEJ-0103/TRIG-NEJ-0103-P01/rjesenje/r03-02.tex",
+              "podsjetnik": "zadaci/TRIG-NEJ-0103/TRIG-NEJ-0103-P01/rjesenje/podsjetnik-r03-02.tex",
+              "vizualizacije": []
+            },
+            {
+              "id": "TRIG-NEJ-0103-P01-R01-K03",
+              "redoslijed": 3,
+              "naslov": "Brojevna kružnica",
+              "sadrzaj": "zadaci/TRIG-NEJ-0103/TRIG-NEJ-0103-P01/rjesenje/r03-03.tex",
+              "podsjetnik": "zadaci/TRIG-NEJ-0103/TRIG-NEJ-0103-P01/rjesenje/podsjetnik-r03-03.tex",
+              "vizualizacije": [
+                {
+                  "id": "VIZ-R03-SVG",
+                  "pozicija": "uz_korak",
+                  "redoslijed": 1,
+                  "parametri": {
+                    "datoteka": "vizualizacije/r03/TRIG-NEJ-0103-03-01.svg"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

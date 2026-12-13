@@ -1,0 +1,329 @@
+{
+  "equations": [
+    {
+      "group": "2",
+      "number": 1,
+      "statement": "sin(π − x) = cos(π + x)",
+      "status": "za_obradu",
+      "source": "1796992362183.webp"
+    },
+    {
+      "group": "2",
+      "number": 2,
+      "statement": "sin(π/2 − x) = cos(π/2 + x)",
+      "status": "za_obradu",
+      "source": "1796992362183.webp"
+    },
+    {
+      "group": "2",
+      "number": 3,
+      "statement": "2 sin(2π − x) = 3 cos(2π + x)",
+      "status": "za_obradu",
+      "source": "1796992362183.webp"
+    },
+    {
+      "group": "2",
+      "number": 4,
+      "statement": "sin(3π/2 + x) = cos(3π/2 − x)",
+      "status": "za_obradu",
+      "source": "1796992362183.webp"
+    },
+    {
+      "group": "4",
+      "number": 1,
+      "statement": "2 cos(x/2) − 1 = 0",
+      "status": "za_obradu",
+      "source": "1796990284494.webp"
+    },
+    {
+      "group": "4",
+      "number": 2,
+      "statement": "sin(3x) − 1 = 0",
+      "status": "za_obradu",
+      "source": "1796990284494.webp"
+    },
+    {
+      "group": "4",
+      "number": 3,
+      "statement": "3 cos(2x) + 4 = 0",
+      "status": "za_obradu",
+      "source": "1796990284494.webp"
+    },
+    {
+      "group": "4",
+      "number": 4,
+      "statement": "√3 tg(x/3) + 1 = 0",
+      "status": "za_obradu",
+      "source": "1796990284494.webp"
+    },
+    {
+      "group": "4",
+      "number": 5,
+      "statement": "3 ctg(2x/3) − √3 = 0",
+      "status": "za_obradu",
+      "source": "1796990284494.webp"
+    },
+    {
+      "group": "4",
+      "number": 6,
+      "statement": "√3 tg(3x) + 1 = 0",
+      "status": "za_obradu",
+      "source": "1796990284494.webp"
+    },
+    {
+      "group": "5",
+      "number": 1,
+      "statement": "3 sin(2x) + 2 = 0",
+      "status": "za_obradu",
+      "source": "1796990284494.webp"
+    },
+    {
+      "group": "5",
+      "number": 2,
+      "statement": "2 cos(x/2) − 0,5 = 0",
+      "status": "za_obradu",
+      "source": "1796990284494.webp"
+    },
+    {
+      "group": "5",
+      "number": 3,
+      "statement": "(1/2) tg(2x) + 2/3 = 0",
+      "status": "za_obradu",
+      "source": "1796990284494.webp"
+    },
+    {
+      "group": "5",
+      "number": 4,
+      "statement": "0,6 ctg(x/3) − 0,1 = 0",
+      "status": "za_obradu",
+      "source": "1796990284494.webp"
+    },
+    {
+      "group": "5",
+      "number": 5,
+      "statement": "4 sin(3x) + 1 = 0",
+      "status": "za_obradu",
+      "source": "1796990284494.webp"
+    },
+    {
+      "group": "5",
+      "number": 6,
+      "statement": "√3 tg(x) − 2√3 = 0",
+      "status": "za_obradu",
+      "source": "1796990284494.webp"
+    },
+    {
+      "group": "6",
+      "number": 1,
+      "statement": "sin(x/2 + π/6) = −1",
+      "status": "za_obradu",
+      "source": "1796990284494.webp"
+    },
+    {
+      "group": "6",
+      "number": 2,
+      "statement": "√2 cos(2x − π/5) − 1 = 0",
+      "status": "za_obradu",
+      "source": "1796990284494.webp"
+    },
+    {
+      "group": "6",
+      "number": 3,
+      "statement": "2 sin(x − π/3) = √3",
+      "status": "za_obradu",
+      "source": "1796990284494.webp"
+    },
+    {
+      "group": "6",
+      "number": 4,
+      "statement": "3 tg(x − π/6) = −√3",
+      "status": "za_obradu",
+      "source": "1796990284494.webp"
+    },
+    {
+      "group": "6",
+      "number": 5,
+      "statement": "√3 ctg(π/4 − x/3) − 1 = 0",
+      "status": "za_obradu",
+      "source": "1796990284494.webp"
+    }
+  ],
+  "inequalities": [
+    {
+      "group": "1",
+      "number": 1,
+      "statement": "sin x < −√3/2",
+      "status": "za_obradu",
+      "source": "35511.mp4",
+      "timestamp_window": [
+        0,
+        2.5
+      ]
+    },
+    {
+      "group": "1",
+      "number": 2,
+      "statement": "cos x ≥ 1/2",
+      "status": "za_obradu",
+      "source": "35511.mp4",
+      "timestamp_window": [
+        0,
+        2.5
+      ]
+    },
+    {
+      "group": "1",
+      "number": 3,
+      "statement": "tg x ≤ −1",
+      "status": "za_obradu",
+      "source": "35511.mp4",
+      "timestamp_window": [
+        0,
+        2.5
+      ]
+    },
+    {
+      "group": "1",
+      "number": 4,
+      "statement": "ctg x > √3",
+      "status": "za_obradu",
+      "source": "35511.mp4",
+      "timestamp_window": [
+        0,
+        2.5
+      ]
+    },
+    {
+      "group": "2",
+      "number": 1,
+      "statement": "sin(2x) < √2/2",
+      "status": "za_obradu",
+      "source": "35511.mp4",
+      "timestamp_window": [
+        2.5,
+        10
+      ]
+    },
+    {
+      "group": "2",
+      "number": 2,
+      "statement": "cos(x/2) ≥ −√3/2",
+      "status": "za_obradu",
+      "source": "35511.mp4",
+      "timestamp_window": [
+        2.5,
+        10
+      ]
+    },
+    {
+      "group": "2",
+      "number": 3,
+      "statement": "cos(3x) < 1/2",
+      "status": "za_obradu",
+      "source": "35511.mp4",
+      "timestamp_window": [
+        2.5,
+        10
+      ]
+    },
+    {
+      "group": "2",
+      "number": 4,
+      "statement": "−√3 tg x ≤ 3",
+      "status": "za_obradu",
+      "source": "35511.mp4",
+      "timestamp_window": [
+        2.5,
+        10
+      ]
+    },
+    {
+      "group": "2",
+      "number": 5,
+      "statement": "−3 ctg x ≥ √3",
+      "status": "za_obradu",
+      "source": "35511.mp4",
+      "timestamp_window": [
+        2.5,
+        10
+      ]
+    },
+    {
+      "group": "3",
+      "number": 1,
+      "statement": "|sin(2x)| > √3/2",
+      "status": "za_obradu",
+      "source": "35511.mp4",
+      "timestamp_window": [
+        10,
+        12.5
+      ]
+    },
+    {
+      "group": "3",
+      "number": 2,
+      "statement": "|tg(x/2)| ≤ √3",
+      "status": "za_obradu",
+      "source": "35511.mp4",
+      "timestamp_window": [
+        10,
+        12.5
+      ]
+    },
+    {
+      "group": "3",
+      "number": 3,
+      "statement": "|cos(πx)| > 1/2",
+      "status": "za_obradu",
+      "source": "35511.mp4",
+      "timestamp_window": [
+        10,
+        12.5
+      ]
+    },
+    {
+      "group": "4",
+      "number": 1,
+      "statement": "2 sin(x/2 − π/4) ≥ −1",
+      "status": "za_obradu",
+      "source": "35511.mp4",
+      "timestamp_window": [
+        12.5,
+        17.5
+      ]
+    },
+    {
+      "group": "4",
+      "number": 2,
+      "statement": "2 cos(3x − π/3) < √3",
+      "status": "za_obradu",
+      "source": "35511.mp4",
+      "timestamp_window": [
+        12.5,
+        17.5
+      ]
+    },
+    {
+      "group": "4",
+      "number": 3,
+      "statement": "√3 tg(x/3 + π/6) − 1 ≥ 0",
+      "status": "za_obradu",
+      "source": "35511.mp4",
+      "timestamp_window": [
+        12.5,
+        17.5
+      ]
+    },
+    {
+      "group": "4",
+      "number": 4,
+      "statement": "ctg(3π/2 + x/2) − 1 ≤ 0",
+      "status": "za_obradu",
+      "source": "35511.mp4",
+      "timestamp_window": [
+        12.5,
+        17.5
+      ]
+    }
+  ]
+}

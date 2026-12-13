@@ -1,0 +1,107 @@
+{
+  "id": "TRIG-JED-L01",
+  "oznaka": "4.5.1",
+  "cjelina": "4.5",
+  "naziv": "Osnovne trigonometrijske jednadžbe",
+  "redoslijed": 1,
+  "status": "uvezeno_za_provjeru",
+  "objava": "provjeriti",
+  "uvod": null,
+  "teorija": null,
+  "podsjetnik": null,
+  "vizualizacija": "osnovne",
+  "primjer": null,
+  "pitanja": [
+    {
+      "id": "JED-Q01",
+      "vrsta": "choice",
+      "pitanje": "lekcije/TRIG-JED-L01/pitalica-1-tekst.tex",
+      "formula": "zadaci/TRIG-JED-0101/TRIG-JED-0101-P01/zadatak-r03.tex",
+      "opcije": [
+        "lekcije/TRIG-JED-L01/pitalica-1-odgovor-1.tex",
+        "lekcije/TRIG-JED-L01/pitalica-1-odgovor-2.tex",
+        "lekcije/TRIG-JED-L01/pitalica-1-odgovor-3.tex"
+      ],
+      "tocan_indeks": 0,
+      "tocno": "lekcije/TRIG-JED-L01/pitalica-1-tocno.tex",
+      "netocno": "lekcije/TRIG-JED-L01/pitalica-1-netocno.tex",
+      "pomoc": "lekcije/TRIG-JED-L01/pitalica-1-pomoc.tex"
+    },
+    {
+      "id": "JED-Q02",
+      "vrsta": "choice",
+      "pitanje": "lekcije/TRIG-JED-L01/pitalica-2-tekst.tex",
+      "formula": "zadaci/TRIG-JED-0102/TRIG-JED-0102-P01/zadatak-r03.tex",
+      "opcije": [
+        "lekcije/TRIG-JED-L01/pitalica-2-odgovor-1.tex",
+        "lekcije/TRIG-JED-L01/pitalica-2-odgovor-2.tex",
+        "lekcije/TRIG-JED-L01/pitalica-2-odgovor-3.tex"
+      ],
+      "tocan_indeks": 2,
+      "tocno": "lekcije/TRIG-JED-L01/pitalica-2-tocno.tex",
+      "netocno": "lekcije/TRIG-JED-L01/pitalica-2-netocno.tex",
+      "pomoc": "lekcije/TRIG-JED-L01/pitalica-2-pomoc.tex"
+    },
+    {
+      "id": "JED-Q03",
+      "vrsta": "choice",
+      "pitanje": "lekcije/TRIG-JED-L01/pitalica-3-tekst.tex",
+      "formula": "zadaci/TRIG-JED-0103/TRIG-JED-0103-P01/zadatak-r03.tex",
+      "opcije": [
+        "lekcije/TRIG-JED-L01/pitalica-3-odgovor-1.tex",
+        "lekcije/TRIG-JED-L01/pitalica-3-odgovor-2.tex",
+        "lekcije/TRIG-JED-L01/pitalica-3-odgovor-3.tex"
+      ],
+      "tocan_indeks": 1,
+      "tocno": "lekcije/TRIG-JED-L01/pitalica-3-tocno.tex",
+      "netocno": "lekcije/TRIG-JED-L01/pitalica-3-netocno.tex",
+      "pomoc": "lekcije/TRIG-JED-L01/pitalica-3-pomoc.tex"
+    },
+    {
+      "id": "JED-Q04",
+      "vrsta": "choice",
+      "pitanje": "lekcije/TRIG-JED-L01/pitalica-4-tekst.tex",
+      "formula": "zadaci/TRIG-JED-0104/TRIG-JED-0104-P01/zadatak-r03.tex",
+      "opcije": [
+        "lekcije/TRIG-JED-L01/pitalica-4-odgovor-1.tex",
+        "lekcije/TRIG-JED-L01/pitalica-4-odgovor-2.tex",
+        "lekcije/TRIG-JED-L01/pitalica-4-odgovor-3.tex"
+      ],
+      "tocan_indeks": 0,
+      "tocno": "lekcije/TRIG-JED-L01/pitalica-4-tocno.tex",
+      "netocno": "lekcije/TRIG-JED-L01/pitalica-4-netocno.tex",
+      "pomoc": "lekcije/TRIG-JED-L01/pitalica-4-pomoc.tex"
+    },
+    {
+      "id": "JED-Q05",
+      "vrsta": "choice",
+      "pitanje": "lekcije/TRIG-JED-L01/pitalica-5-tekst.tex",
+      "formula": "zadaci/TRIG-JED-0105/TRIG-JED-0105-P01/zadatak-r03.tex",
+      "opcije": [
+        "lekcije/TRIG-JED-L01/pitalica-5-odgovor-1.tex",
+        "lekcije/TRIG-JED-L01/pitalica-5-odgovor-2.tex",
+        "lekcije/TRIG-JED-L01/pitalica-5-odgovor-3.tex"
+      ],
+      "tocan_indeks": 2,
+      "tocno": "lekcije/TRIG-JED-L01/pitalica-5-tocno.tex",
+      "netocno": "lekcije/TRIG-JED-L01/pitalica-5-netocno.tex",
+      "pomoc": "lekcije/TRIG-JED-L01/pitalica-5-pomoc.tex"
+    },
+    {
+      "id": "JED-Q06",
+      "vrsta": "choice",
+      "pitanje": "lekcije/TRIG-JED-L01/pitalica-6-tekst.tex",
+      "formula": "zadaci/TRIG-JED-0106/TRIG-JED-0106-P01/zadatak-r03.tex",
+      "opcije": [
+        "lekcije/TRIG-JED-L01/pitalica-6-odgovor-1.tex",
+        "lekcije/TRIG-JED-L01/pitalica-6-odgovor-2.tex",
+        "lekcije/TRIG-JED-L01/pitalica-6-odgovor-3.tex"
+      ],
+      "tocan_indeks": 1,
+      "tocno": "lekcije/TRIG-JED-L01/pitalica-6-tocno.tex",
+      "netocno": "lekcije/TRIG-JED-L01/pitalica-6-netocno.tex",
+      "pomoc": "lekcije/TRIG-JED-L01/pitalica-6-pomoc.tex"
+    }
+  ],
+  "materijal": "vizualizacije/materijali/v6/Trigonometrijske_jednadzbe_od_vrijednosti_do_kuta.pdf"
+}

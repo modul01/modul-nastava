@@ -1,11 +1,12 @@
 {
   "cjeline": 6,
-  "lekcije": 9,
-  "zadaci": 46,
-  "podzadaci": 95,
-  "rjesenja": 95,
-  "koraci": 329,
-  "sadrzaji": 823,
+  "lekcije": 30,
+  "zadaci": 128,
+  "podzadaci": 177,
+  "rjesenja": 188,
+  "koraci": 794,
+  "sadrzaji": 2098,
   "zadaci_vizualizacije": 3,
-  "koraci_vizualizacije": 42
+  "koraci_vizualizacije": 186,
+  "koraci_pomoc": 205
 }

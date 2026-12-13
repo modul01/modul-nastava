@@ -15,6 +15,12 @@ const vals = {
 const names={sin:'sinus',cos:'kosinus',tg:'tangens',ctg:'kotangens'};
 const defaults={sin:'half',cos:'half',tg:'one',ctg:'rt3third'};
 const state={fn:'ctg',value:'rt3third',sign:-1,step:0,k:0,range:true,animation:0,animatedAngle:null};
+const initialParams=new URLSearchParams(location.search);
+if(['sin','cos','tg','ctg'].includes(initialParams.get('fn')))state.fn=initialParams.get('fn');
+const allowedValues=state.fn==='sin'||state.fn==='cos'?['half','rt2half','rt3half','one','zero','two']:['one','rt3third','rt3','zero'];
+state.value=allowedValues.includes(initialParams.get('value'))?initialParams.get('value'):defaults[state.fn];
+if(initialParams.has('sign'))state.sign=initialParams.get('sign')==='-1'?-1:1;
+if(initialParams.has('step'))state.step=Math.max(0,Math.min(2,Number(initialParams.get('step'))||0));
 const norm = a => ((a % TAU) + TAU) % TAU;
 const near = (a,b) => Math.abs(a-b)<EPS;
 const esc = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -304,7 +310,7 @@ $('#prev').addEventListener('click',()=>navigateStep(Math.max(0,state.step-1)));
 $('#next').addEventListener('click',()=>navigateStep(Math.min(2,state.step+1)));
 $('#period').addEventListener('input',e=>change(()=>state.k=+e.target.value));
 $('#show-range').addEventListener('change',e=>change(()=>state.range=e.target.checked));
-$('#enlarge').addEventListener('click',()=>{fillDialog();$('#circle-dialog').showModal();});
+$('#enlarge').addEventListener('click',()=>{if(window.MODUL_EMBED){parent.postMessage({type:'modul-circle-open',state:{fn:state.fn,value:state.value,sign:state.sign,step:state.step}},location.origin);return;}fillDialog();$('#circle-dialog').showModal();});
 $('#close-dialog').addEventListener('click',()=>$('#circle-dialog').close());
 $('#animate').addEventListener('click',()=>{
   if(state.animation){stopAnimation();render();return;}

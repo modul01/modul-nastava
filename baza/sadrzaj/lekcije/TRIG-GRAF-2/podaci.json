@@ -1,0 +1,16 @@
+{
+  "id": "TRIG-GRAF-2",
+  "oznaka": "4.2",
+  "cjelina": "4.2",
+  "naziv": "Tangens i kotangens",
+  "redoslijed": 1,
+  "status": "materijal_dostupan",
+  "objava": "provjeriti",
+  "uvod": "lekcije/TRIG-GRAF-2/uvod.tex",
+  "teorija": "lekcije/TRIG-GRAF-2/teorija.tex",
+  "podsjetnik": null,
+  "vizualizacija": "grafovi",
+  "primjer": null,
+  "pitanja": [],
+  "materijal": "vizualizacije/materijali/Grafovi_tangensa_i_kotangensa.pdf"
+}

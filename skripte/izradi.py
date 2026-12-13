@@ -62,11 +62,16 @@ def main():
                     for k in r['koraci']:
                         insert('koraci',k['id'],r['id'],k['redoslijed'],k.get('naslov'),ref(k['sadrzaj']),ref(k.get('podsjetnik')))
                         vlinks('koraci_vizualizacije',k['id'],k.get('vizualizacije',[]))
+                        for vrsta in ('provjera','tablica'):
+                            if k.get(vrsta):
+                                insert('koraci_pomoc',k['id'],vrsta,1,ref(k[vrsta]))
+                        for redoslijed, grana in enumerate(k.get('grane',[]),1):
+                            insert('koraci_pomoc',k['id'],'grana',redoslijed,ref(grana))
         # Učitava i provjerava svaki .tex na koji upućuju lekcije, pitalice i kvizovi.
         data={'cjeline':cj,'lekcije':resolve(lek),'zadaci':resolve(zad),'dodatno':resolve(extra),'vizualizacije':viz,'objava':args.objava,'broj_zadataka':len(zad),'postavke':ucitaj()}
         fk=db.execute('PRAGMA foreign_key_check').fetchall();assert not fk,fk
         assert db.execute('PRAGMA integrity_check').fetchone()[0]=='ok'
-        counts={t:db.execute(f'SELECT COUNT(*) FROM {t}').fetchone()[0] for t in ['cjeline','lekcije','zadaci','podzadaci','rjesenja','koraci','sadrzaji','zadaci_vizualizacije','koraci_vizualizacije']}
+        counts={t:db.execute(f'SELECT COUNT(*) FROM {t}').fetchone()[0] for t in ['cjeline','lekcije','zadaci','podzadaci','rjesenja','koraci','sadrzaji','zadaci_vizualizacije','koraci_vizualizacije','koraci_pomoc']}
         db.commit();db.close()
         if args.objava:
             # Javni build je namjerno konzervativan. Bez potvrđenih prava ništa iz uvoza ne objavljujemo.

@@ -1,4 +1,29 @@
 [
- {"id":"IZV-SV-V3","naziv":"Svojstva trigonometrijskih funkcija – izvoz V3","vrsta":"uvoz","napomena":"Izvorni PDF, otisnute stranice 178–189. Provjeriti autorska prava na sadržaj i skenirane grafove prije javne objave."},
- {"id":"IZV-JED-STARI","naziv":"MODUL_4.5.7-4.5.9.html","vrsta":"prototip","napomena":"Starija verzija od 20 podzadataka; usporediti s V6 i odobrenom novijom verzijom od 46 zadataka. Oznake izvora čuvamo radi deduplikacije."}
+  {
+    "id": "IZV-SV-V3",
+    "naziv": "Svojstva trigonometrijskih funkcija – izvoz V3",
+    "vrsta": "uvoz",
+    "napomena": "Izvorni PDF, otisnute stranice 178–189. Provjeriti autorska prava na sadržaj i skenirane grafove prije javne objave."
+  },
+  {
+    "id": "IZV-JED-STARI",
+    "naziv": "MODUL_4.5.7-4.5.9.html",
+    "vrsta": "prototip",
+    "napomena": "Starija verzija od 20 podzadataka; usporediti s V6 i odobrenom novijom verzijom od 46 zadataka. Oznake izvora čuvamo radi deduplikacije."
+  },
+  {
+    "id": "IZV-R03-JED",
+    "naziv": "Dopuna 4.5, v2 i zapis 4.5.2–6",
+    "vrsta": "uvoz"
+  },
+  {
+    "id": "IZV-R03-NEJ",
+    "naziv": "Paket 4.6, 19 postupaka",
+    "vrsta": "uvoz"
+  },
+  {
+    "id": "IZV-R03-V6",
+    "naziv": "Spremljeni izvoz objavljenog V6",
+    "vrsta": "uvoz"
+  }
 ]

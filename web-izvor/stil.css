@@ -24,3 +24,34 @@ button.active,.primary,.brand b{color:var(--gumb-tekst,#fff)}
 :root[data-vizualizacija="ispod_koraka"] .korak-viz{grid-template-columns:1fr}
 @media(max-width:1024px){#cjeline{grid-template-columns:repeat(var(--stupci-tablet,2),minmax(0,1fr))}}
 @media(max-width:680px){#cjeline{grid-template-columns:repeat(var(--stupci-mobitel,2),minmax(0,1fr))}.task-grid:not(.bez-podsjetnika){height:70dvh;max-height:70dvh;gap:0}.task-grid>.postupak{flex:1;min-height:0;overflow:auto}.task-grid>.reminder{flex:0 0 var(--udio-podsjetnik,30%);height:var(--udio-podsjetnik,30%);overflow:auto}.korak-viz{grid-template-columns:1fr}}
+
+/* R03: usporedni račun, pomoćne provjere i pomični panel postupka. */
+.task-grid:not(.bez-podsjetnika){height:min(76dvh,780px);overflow:hidden;align-items:stretch}
+.task-grid>.postupak,.task-grid>.reminder{min-height:0;overflow:auto}
+.task-grid>.reminder{position:static;overflow-wrap:anywhere}
+.division-check{padding:14px;border:2px solid #8a67c7;border-radius:12px;background:#f6efff;margin:10px 0}
+.grane{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:10px;margin:10px 0}
+.grane>div{min-width:0;background:#f4f6fd;border:1px solid #e2e5f3;padding:10px;border-radius:8px}
+.step-visual{margin:0 0 12px;text-align:center}
+.visual-dialog{width:min(94vw,900px);max-height:92dvh;border:1px solid #e3e0ee;border-radius:12px}
+.visual-dialog::backdrop{background:#242139aa}
+.visual-dialog img,.visual-dialog svg{display:block;width:100%;max-height:75dvh}
+.interactive-card{border:1px solid var(--linija);border-radius:12px;padding:14px}
+.interactive-card select,.grafovi select,.visual-views select{padding:6px;max-width:100%;font:inherit}
+.interactive-canvas svg,.graf-crtez svg,.interval-values svg{display:block;width:100%;max-height:420px}
+.visual-controls,.visual-functions,.formula-grid{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.visual-slider{display:block}.visual-slider input{display:block;width:100%}
+.visual-functions [aria-pressed=true]{background:var(--naglasak);color:white}
+.circle-frame{width:100%;height:720px;border:0}
+.interval-values td,.interval-values th{padding:3px 7px;text-align:left}
+@media(max-width:680px){
+  .task-grid:not(.bez-podsjetnika){height:100dvh;max-height:100dvh;gap:0}
+  .task-grid>.postupak{flex:1}
+  .task-grid>.reminder{flex:0 0 var(--udio-podsjetnik,30%);height:var(--udio-podsjetnik,30%)}
+}
+.sign-table{overflow:auto;max-width:100%}
+.sign-table mjx-container[display=true]{text-align:right}
+.svg-halo{paint-order:stroke;stroke:white;stroke-width:4px;stroke-linejoin:round}
+.task-reduction{margin:8px 0 16px}
+
+body{font-family:var(--font-obitelj,system-ui,sans-serif)}
